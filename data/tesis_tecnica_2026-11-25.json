@@ -1,0 +1,86 @@
+{
+  "fecha": "2026-11-25",
+  "regimen_macro_aplicado": "GOLDILOCKS",
+  "contexto_tecnico_global": "El tape tecnico contradice parcialmente el regimen macro GOLDILOCKS: VIX spot en 28.2 contra VIX 3M en 26.35 marca BACKWARDATION (vix_term_struct), es decir stress agudo y no condiciones normales de contango, mientras el VRP en -124.9 es profundamente negativo, lo que segun Bollerslev et al. 2009 implica que la volatilidad realizada supera ampliamente a la implicita (shock ya materializado, no complacencia) y es un contexto bearish/defensivo para equities. El breadth esta en 66% sobre 200DMA (pct_sobre_200), zona normal (30-70%) y relativamente resiliente, pero SPY (-1.96% vs 200DMA), QQQ (-7.27%) y TLT (-0.23%) estan los tres BAJO su media de 200 dias, lo que activa la regla universal de Tudor Jones: zona prohibida para LONG en indices. En options flow, el spread VIX 9D (29.76) vs VIX 6M (26.93) es de +2.83 puntos: curva invertida en el tramo corto, el miedo inmediato supera al estructural (no hay cobertura lejana dominante, es un evento de corto plazo), y el VIX IV percentile a 1 ano esta en 98.0, es decir el VIX cotiza practicamente en su maximo anual, zona historicamente de fear extremo y contrarian-buy una vez que la curva vuelva a contango. La divergencia clave: IV percentile en 98 (panico maximo) con spread 9D-6M chico (+2.83) sugiere un spike de volatilidad concentrado en el corto plazo mas que un deterioro estructural, lo cual encaja con un susto dentro de un regimen Goldilocks, pero exige esperar la reconquista del 200DMA antes de reactivar momentum largo en equities.",
+  "senales": [
+    {
+      "activo": "SPY",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "SPY en 716.48 contra 200DMA de 730.77, -1.96% debajo (pct_sobre_dma) con cruce_dma = BAJO_DMA: la regla de Tudor Jones prohibe LONG. Sin embargo el momentum 12M sigue positivo en +7.29% (momentum_12m) con vol_12m de 14.93%, dando momentum ajustado de 0.488 (momentum_ajust), zona ambigua (-0.5 a +1.5) segun Barroso & Santa-Clara. No hay senal de SHORT porque el momentum ajustado no es negativo. La distancia al 200DMA es minima (-1.96%), por lo que un rebote puede revertir el cruce rapido.",
+      "indicador_clave": "cruce_dma = BAJO_DMA con momentum_ajust 0.488 (ambiguo)",
+      "interaccion_macro": "GOLDILOCKS habilitaria momentum full sizing (Cooper et al. 2004, +0.93%/mes en UP markets), pero el filtro de 200DMA es binario y manda: no se abre LONG hasta recuperar 730.77. El regimen macro justifica NO abrir SHORT y mantener polvora seca para comprar el cruce alcista."
+    },
+    {
+      "activo": "QQQ",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "QQQ en 632.91 vs 200DMA 682.54, -7.27% debajo (pct_sobre_dma), bastante mas deteriorado que SPY (-1.96%). Momentum 12M de +4.43% con vol_12m de 23.31% deja momentum ajustado en apenas 0.19 (momentum_ajust), zona de senal ambigua / sin edge. Combinacion de precio bajo 200DMA + vol 23.31% (la mas alta del complejo equity) justifica NEUTRAL con sesgo defensivo, no LONG.",
+      "indicador_clave": "pct_sobre_dma -7.27% (mayor deterioro relativo vs SPY)",
+      "interaccion_macro": "En GOLDILOCKS el tech-momentum suele ser el trade estrella, pero el regimen no anula el filtro de tendencia. La divergencia QQQ (-7.27%) vs SPY (-1.96%) muestra rotacion fuera de growth; priorizar beta amplio sobre Nasdaq si el mercado recupera el 200DMA."
+    },
+    {
+      "activo": "GLD",
+      "direccion": "SHORT",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 6,
+      "razonamiento": "GLD en 325.55 contra 200DMA de 403.82: -19.38% debajo (pct_sobre_dma), la mayor desviacion negativa del universo, con cruce_dma = BAJO_DMA. Momentum 12M en -14.35% (momentum_12m) y vol_12m de 29.48% dan momentum ajustado -0.487 (momentum_ajust), justo en el borde del umbral bajista de -0.5. Precio bajo 200DMA + momentum negativo = condiciones de SHORT segun el framework, aunque la magnitud de la sobreextension (-19.38%) advierte riesgo de rebote tecnico violento.",
+      "indicador_clave": "pct_sobre_dma -19.38% con momentum_ajust -0.487",
+      "interaccion_macro": "GOLDILOCKS es el peor regimen para oro (no hay prima de inflacion ni de stress macro sostenido), lo que refuerza el SHORT. Contrapeso: el VIX en percentil 98 y backwardation podrian generar demanda de refugio tactica, por eso tamano reducido y no conviccion maxima."
+    },
+    {
+      "activo": "TLT",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 4,
+      "razonamiento": "TLT en 82.39 contra 200DMA de 82.58: -0.23% (pct_sobre_dma), practicamente sobre la media, con cruce_dma = BAJO_DMA pero sin separacion significativa. Momentum 12M de -4.41% y vol_12m de 9.84% dan momentum ajustado -0.448 (momentum_ajust), por encima del umbral de -0.5, es decir ambiguo. Sin edge direccional: es el activo mas indeciso del snapshot.",
+      "indicador_clave": "pct_sobre_dma -0.23% (indecision total en el 200DMA)",
+      "interaccion_macro": "En GOLDILOCKS los bonos largos no son el trade preferido (el carry de riesgo esta en equity/credito). Sin senal tecnica clara y sin viento de cola macro, mantener flat."
+    },
+    {
+      "activo": "USO",
+      "direccion": "LONG",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 8,
+      "razonamiento": "La senal mas limpia del snapshot: USO en 139.47 sobre 200DMA de 130.07, +7.23% arriba (pct_sobre_dma, cruce_dma = SOBRE_DMA), habilitando LONG por la regla de Tudor Jones. Momentum 12M extraordinario de +101.4% (momentum_12m) con vol_12m de 51.2% da momentum ajustado de 1.98 (momentum_ajust), por encima del umbral de +1.5 de Barroso & Santa-Clara: momentum fuerte con alta conviccion incluso tras ajustar por la volatilidad elevada.",
+      "indicador_clave": "momentum_ajust 1.98 (unico activo sobre +1.5) con precio sobre 200DMA",
+      "interaccion_macro": "GOLDILOCKS permite sizing pleno de momentum. Advertencia: un crudo con +101.4% a 12M es tipicamente un input inflacionario que puede empujar el regimen hacia REFLACION/STAGFLATION; mientras eso no ocurra, el trend-following en real assets funciona en ambos escenarios, lo que hace de USO la posicion mas robusta del libro. Position size ajustada por vol_12m de 51.2%."
+    },
+    {
+      "activo": "DXY",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 5,
+      "razonamiento": "DXY en 103.64 sobre 200DMA de 100.11, +3.53% arriba (pct_sobre_dma, cruce_dma = SOBRE_DMA): zona habilitada para LONG. Momentum 12M de +4.0% con vol_12m baja de 5.25% da momentum ajustado 0.761 (momentum_ajust), positivo pero dentro de la zona ambigua (-0.5 a +1.5), por lo que la conviccion es media-baja. La tendencia esta intacta pero sin la fuerza de un momentum ajustado >1.5.",
+      "indicador_clave": "cruce_dma = SOBRE_DMA con momentum_ajust 0.761",
+      "interaccion_macro": "Un dolar fuerte es la pieza menos coherente con GOLDILOCKS puro (normalmente risk-on debilita al USD); aqui probablemente refleja el bid defensivo consistente con la BACKWARDATION del VIX y el VIX IV percentile 98. Tratarlo como hedge tactico del libro, no como conviccion macro direccional."
+    }
+  ],
+  "alertas_tecnicas": [
+    "SPY a solo -1.96% del 200DMA (716.48 vs 730.77): cruce bajista reciente y aun reversible. Es el nivel pivote del libro completo; su recuperacion reactiva el momentum equity en GOLDILOCKS.",
+    "DIVERGENCIA CRITICA: el regimen macro es GOLDILOCKS pero la term structure del VIX esta en BACKWARDATION (28.2 spot vs 26.35 3M) y el VIX IV percentile esta en 98.0 (maximo anual). Macro y tape no coinciden: uno de los dos esta por ajustar.",
+    "VRP en -124.9, extremadamente negativo: la vol realizada excede masivamente a la implicita. Senal de que el shock ya ocurrio y esta en precio; historicamente estos niveles anteceden normalizacion, pero exigen no agregar riesgo hasta ver el VIX comprimir.",
+    "Divergencia breadth vs indices: 66% de las acciones sobre su 200DMA (pct_sobre_200) mientras SPY y QQQ estan debajo del suyo. El deterioro esta concentrado en mega-caps (QQQ -7.27% vs SPY -1.96%), no es un derrumbe generalizado. Constructivo a medio plazo.",
+    "USO sobreextendido: +101.4% de momentum 12M y vol_12m de 51.2%. Riesgo de reversion violenta tipico del crash de momentum en commodities; usar stops por volatilidad, no por porcentaje fijo.",
+    "GLD a -19.38% de su 200DMA: nivel de sobreextension bajista donde los rebotes contra-tendencia son frecuentes. SHORT valido pero con tamano reducido.",
+    "El spread VIX 9D (29.76) - VIX 6M (26.93) = +2.83 confirma inversion solo en el tramo corto: el mercado precia un evento inmediato, no un deterioro estructural de 6 meses."
+  ],
+  "invalidadores_tecnicos": [
+    "SPY recupera y cierra sostenidamente sobre su 200DMA de 730.77 (cruce alcista): invalida el NEUTRAL en equities y habilita LONG con sizing pleno dado el regimen GOLDILOCKS.",
+    "El VIX vuelve a CONTANGO (spot por debajo del 3M de 26.35 y del 6M de 26.93) con el IV percentile cayendo desde 98: elimina el filtro de stress y valida el risk-on tactico.",
+    "El VRP pasa de -124.9 a territorio positivo: confirma normalizacion de la vol realizada y da luz verde al momentum equity.",
+    "USO pierde su 200DMA de 130.07 o el momentum ajustado cae bajo +1.5: invalida el LONG de mayor conviccion del libro y senalaria crash de momentum en commodities.",
+    "GLD recupera el 200DMA de 403.82 o el momentum ajustado sube sobre -0.5 de forma sostenida: cierra el SHORT inmediatamente.",
+    "DXY pierde el 200DMA de 100.11: cancela el LONG dolar y, por la relacion inversa, seria confirmacion adicional de risk-on consistente con GOLDILOCKS.",
+    "Breadth (pct_sobre_200) cae de 66% a menos de 30%: cambia el diagnostico de 'correccion concentrada en mega-caps' a 'liquidacion generalizada' y obliga a revisar todo el libro hacia defensivo."
+  ],
+  "confianza_general": 62,
+  "metadata": {
+    "timestamp": "2026-11-25T20:05:49.359850",
+    "modelo": "claude-opus-5",
+    "activos_analizados": 6,
+    "regimen_macro": "GOLDILOCKS"
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "fecha": "2026-11-25",
+  "regimen": {
+    "clasificacion": "GOLDILOCKS",
+    "confianza": 62,
+    "razonamiento": "El crecimiento sigue firme: jobless_claims en 189.000 (FRED:ICSA, 4 días), unemployment 4.1% (FRED:UNRATE) y sahm_rule en 0.00 (FRED:SAHMREALTIME) — ninguna señal de recesión inminente. La curva 10Y-3M está positiva en +0.74% (calculado:10Y-3M, 10Y 4.92% FRED:DGS10 vs 3M 4.18% FRED:DTB3), es decir desinvertida y con pendiente positiva, consistente con expansión tardía. Las expectativas de inflación de mercado están ancladas: breakeven_5y5y en 2.13% (FRED:T5YIFR). El crédito no muestra estrés: hy_spread en 3.72% (FRED:BAMLH0A0HYM2), nivel históricamente tight. Eso valida el régimen GOLDILOCKS del motor. PERO bajo con confianza desde 'alta' a 62 por tres fricciones: (1) VIX en 28.19 (yfinance:^VIX) es incompatible con un Goldilocks limpio y es la única señal de riesgo que marca el régimen pre-calculado; (2) el yield real a 10 años es 2.79% (FRED:DFII10), un nivel genuinamente restrictivo que comprime múltiplos de duración larga; (3) michigan_inflation_exp en 4.7% (FRED:MICH, publicación 2026-10-01, 55 días de antigüedad) diverge fuertemente del breakeven de mercado 2.13% — el consumidor percibe inflación que el mercado de bonos no pricea. Esa divergencia es el riesgo de cola hacia STAGFLATION si se confirma en el próximo dato."
+  },
+  "senales": [
+    {
+      "activo": "SPY",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "El ancla de la tesis es el crédito: hy_spread en 3.72% (FRED:BAMLH0A0HYM2) no valida un evento sistémico, y sin ampliación de spreads las caídas de equity tienden a ser correcciones de posicionamiento, no de régimen. Fundamentos de ciclo intactos: claims 189.000 (FRED:ICSA), sahm_rule 0.00, unemployment 4.1%. SPY en 716.53 (yfinance:SPY). El freno es el VIX en 28.19 (yfinance:^VIX) y el real yield de 2.79% (FRED:DFII10): no es un entorno para apalancar. Long con tamaño reducido, no conviction trade.",
+      "dato_clave": "hy_spread = 3.72% (FRED:BAMLH0A0HYM2)"
+    },
+    {
+      "activo": "QQQ",
+      "direccion": "NEUTRAL",
+      "horizonte": "SEMANAL",
+      "conviccion": 6,
+      "razonamiento": "QQQ en 633.05 (yfinance:QQQ). Dos fuerzas opuestas de corto plazo: el real yield a 10Y en 2.79% (FRED:DFII10) es el peor entorno de descuento posible para activos de duración larga, y el flujo de noticias confirma digestión del rally (WSJ: 'Tech Stocks Slide Back After Epic Rally'; MarketWatch reporta Nasdaq en baja un día después del +31% de Nvidia). Por otro lado el 10Y de mercado en 4.844% (yfinance:^TNX) ya está 8bp por debajo del print de FRED en 4.92% (FRED:DGS10), un alivio marginal de tasas. Con VIX en 28.19 y señales cruzadas, convicción direccional insuficiente para la semana: neutral táctico, preferir SPY sobre QQQ en el margen.",
+      "dato_clave": "tips_yield_10y = 2.79% (FRED:DFII10)"
+    },
+    {
+      "activo": "GLD",
+      "direccion": "LONG",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 6,
+      "razonamiento": "GLD en 325.45 (yfinance:GLD). El caso alcista no es de tasas — el real yield en 2.79% (FRED:DFII10) es un viento en contra clásico y hay que reconocerlo — sino de cobertura ante la brecha entre michigan_inflation_exp 4.7% (FRED:MICH) y breakeven_5y5y 2.13% (FRED:T5YIFR), más el VIX en 28.19 (yfinance:^VIX) como demanda de hedge. El hecho de que el oro sostenga estos niveles CON reales en 2.79% es en sí mismo informativo: la demanda es estructural, no de tasas. Nota: michigan_inflation_exp tiene 55 días de antigüedad, lo cual reduce el peso de esa pata.",
+      "dato_clave": "spread michigan_inflation_exp 4.7% vs breakeven_5y5y 2.13%"
+    },
+    {
+      "activo": "TLT",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 5,
+      "razonamiento": "TLT en 82.38 (yfinance:TLT), nivel deprimido consistente con 10Y en 4.92% (FRED:DGS10). El carry nominal y el real de 2.79% (FRED:DFII10) son atractivos en términos absolutos, pero falta el catalizador: con claims en 189.000 (FRED:ICSA), sahm_rule en 0.00 y unemployment en 4.1% no hay deterioro laboral que fuerce recortes, y la curva ya está positiva en +0.74% (calculado:10Y-3M) — es decir, el bull-steepening fácil ya ocurrió por el lado corto. Neutral: cobrar carry sin direccionalidad hasta ver el próximo dato de empleo.",
+      "dato_clave": "jobless_claims = 189.000 (FRED:ICSA)"
+    },
+    {
+      "activo": "DXY",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 5,
+      "razonamiento": "DXY en 103.648 (yfinance:DX-Y.NYB), EURUSD en 1.0983 (yfinance:EURUSD=X). El diferencial de tasas sigue favoreciendo al dólar con 3M en 4.18% (FRED:DTB3) y 10Y en 4.92% (FRED:DGS10). USDJPY en 159.20 (yfinance:USDJPY=X) confirma que el carry trade sigue plenamente activo y financiado en yen. El riesgo es asimétrico y conocido: si el VIX en 28.19 (yfinance:^VIX) escala, el unwind de carry fortalece al JPY violentamente y puede arrastrar al DXY. Long moderado, con stop conceptual en USDJPY.",
+      "dato_clave": "usdjpy = 159.20 (yfinance:USDJPY=X)"
+    },
+    {
+      "activo": "USO",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 1,
+      "razonamiento": "No hay ningún indicador de crudo, inventarios ni energía en el JSON recibido. Convicción insuficiente — no emito señal direccional sobre un activo del que no tengo un solo dato.",
+      "dato_clave": "sin dato disponible"
+    }
+  ],
+  "tesis_principal": "El cuadrante macro de hoy es crecimiento sólido con inflación de mercado anclada — Goldilocks de manual en los fundamentals, pero con un sistema de transmisión financiera tensionado. Del lado del crecimiento, la evidencia es inequívoca: jobless_claims en 189.000 (FRED:ICSA, 4 días de antigüedad), unemployment en 4.1% (FRED:UNRATE) y sahm_rule exactamente en 0.00 (FRED:SAHMREALTIME) — no hay ni el primer indicio del gatillo recesivo. Del lado de la inflación, el breakeven_5y5y está en 2.13% (FRED:T5YIFR), por debajo del objetivo implícito del 2% + prima, lo que significa que el mercado de bonos ha ganado la discusión sobre desinflación. El crédito corrobora: hy_spread en 3.72% (FRED:BAMLH0A0HYM2) es un nivel de complacencia, no de estrés; históricamente, los quiebres de régimen en equity vienen precedidos por ampliación de spreads, y eso no está ocurriendo.\n\nLa tensión está en el precio del dinero. El yield real a 10 años es 2.79% (FRED:DFII10) con el nominal en 4.92% (FRED:DGS10) — matemáticamente, breakeven implícito de ~2.13% consistente con T5YIFR. Un real de 2.79% es restrictivo en cualquier marco histórico y explica por qué TLT cotiza en 82.38 (yfinance:TLT) y por qué el liderazgo de duración larga —QQQ en 633.05 (yfinance:QQQ)— se agota tras cada impulso. La curva 10Y-3M en +0.74% (calculado:10Y-3M, 3M en 4.18% según FRED:DTB3) ya no está invertida, lo que elimina la señal recesiva clásica pero también implica que el mercado no espera recortes agresivos. Dato táctico relevante: el 10Y de mercado está en 4.844% (yfinance:^TNX) vs el 4.92% del print de FRED de hace 2 días — hay un rally de bonos de ~8bp en curso que es el verdadero soporte de los índices hoy.\n\nEl desalineamiento más incómodo del tablero es VIX 28.19 (yfinance:^VIX) conviviendo con hy_spread 3.72%. Equity vol dice miedo, crédito dice calma. Esa divergencia normalmente se resuelve hacia el crédito (es decir, el VIX colapsa) cuando la causa es de posicionamiento, y el flujo de noticias apoya esa lectura: la rotación post-Nvidia (WSJ, MarketWatch) y la desaparición de la euforia AI (Barron's sobre Micron) son eventos de flujo, no de solvencia; mientras tanto CNBC reporta consumo resiliente en earnings de retail, consistente con claims en 189.000. El segundo desalineamiento es inflacionario: michigan_inflation_exp en 4.7% (FRED:MICH) contra breakeven_5y5y en 2.13% — un gap de 257bp entre percepción del hogar y pricing del bono. Ambos no pueden tener razón. Mientras el breakeven mande, el régimen es Goldilocks; si el Michigan empieza a filtrarse a salarios y a los breakevens, el régimen migra a STAGFLATION y la señal long GLD pasa de hedge táctico a core. En FX, USDJPY en 159.20 (yfinance:USDJPY=X) con DXY en 103.648 y USDCNY en 6.6747 señala un carry trade global plenamente financiado — es la mayor fuente de riesgo de cola apalancado del sistema, y la razón por la que no se sube el tamaño de los longs de equity con VIX en 28.",
+  "invalidadores": [
+    "hy_spread (FRED:BAMLH0A0HYM2) ampliándose desde 3.72% por encima de 4.50%: sería la confirmación de que el VIX en 28.19 tenía razón y el crédito estaba equivocado. Esto invalida el long SPY de forma inmediata.",
+    "USDJPY (yfinance:USDJPY=X) rompiendo por debajo de ~153 desde 159.20 en pocas sesiones: unwind desordenado del carry trade, que históricamente golpea QQQ y activos de riesgo global con independencia de los fundamentals macro. También invalidaría el long DXY.",
+    "jobless_claims (FRED:ICSA) subiendo de 189.000 hacia 240.000+ o sahm_rule (FRED:SAHMREALTIME) despegando de 0.00 por encima de 0.30: el pilar de crecimiento de la tesis se rompe, el régimen migra a DESACELERACIÓN, TLT pasa de NEUTRAL a LONG con convicción alta.",
+    "breakeven_5y5y (FRED:T5YIFR) subiendo desde 2.13% por encima de 2.45% convergiendo hacia michigan_inflation_exp de 4.7%: el régimen migra a REFLACIÓN/STAGFLATION, se invalida el long SPY y se eleva GLD a posición core.",
+    "yield_10y (FRED:DGS10) superando 5.25% desde 4.92%, o tips_yield_10y (FRED:DFII10) superando 3.10% desde 2.79%: el shock de tasas reales comprime múltiplos y arrastra a QQQ (633.05) y SPY (716.53) con independencia del ciclo; TLT en 82.38 haría nuevos mínimos."
+  ],
+  "alertas": [
+    "DIVERGENCIA CRÍTICA — VIX en 28.19 (yfinance:^VIX) vs hy_spread en 3.72% (FRED:BAMLH0A0HYM2). Volatilidad de equity de régimen de estrés con crédito en niveles de complacencia. Una de las dos señales está mal valuada; históricamente converge hacia el crédito, pero si converge hacia el VIX la corrección es rápida.",
+    "DIVERGENCIA INFLACIONARIA — michigan_inflation_exp en 4.7% (FRED:MICH) vs breakeven_5y5y en 2.13% (FRED:T5YIFR): gap de 257bp entre expectativa del consumidor y pricing de mercado. El dato de Michigan tiene 55 días de antigüedad, lo cual reduce su peso, pero es la principal fuente de riesgo de migración a STAGFLATION.",
+    "YIELD REAL RESTRICTIVO — tips_yield_10y en 2.79% (FRED:DFII10). Es un nivel que históricamente genera accidentes en sectores apalancados y en duración larga. Compatible con equity alto solo mientras las ganancias crezcan; no deja margen de error.",
+    "CARRY TRADE EXTENDIDO — USDJPY en 159.20 (yfinance:USDJPY=X). El financiamiento en yen a estos niveles es el mayor apalancamiento oculto del sistema. Cualquier sorpresa de política monetaria japonesa es un evento de riesgo global no priceado en el hy_spread de 3.72%.",
+    "INCONSISTENCIA DE FUENTES DE TASAS — yield_10y en 4.92% (FRED:DGS10, 2 días) vs yield_10y_mkt en 4.844% (yfinance:^TNX, hoy). No es un error, es un rally de ~8bp en curso; pero cualquier cálculo de breakeven o de real yield con el dato de FRED está ligeramente desactualizado al alza."
+  ],
+  "datos_insuficientes": [
+    "No hay ningún indicador de crudo, energía ni commodities en el JSON — la señal USO se emite como NEUTRAL por convicción insuficiente, no por análisis.",
+    "cpi (337.476, FRED:CPIAUCSL) y pce_core (131.312, FRED:PCEPILFE) vienen como niveles de índice con fecha de publicación 2026-10-01 (55 días): sin la serie histórica no puedo calcular la tasa interanual ni el momentum secuencial. Uso breakeven_5y5y (2.13%) como proxy de inflación en tiempo real.",
+    "michigan_inflation_exp (4.7%), unemployment (4.1%) y sahm_rule (0.00) tienen 55 días de antigüedad (publicación 2026-10-01). Están marcados es_fresco=true por el motor, pero en términos de ciclo son datos de hace casi dos meses — bajo el peso de la pata laboral e inflacionaria del análisis y me apoyo en jobless_claims (4 días) como el único dato laboral de alta frecuencia.",
+    "No hay datos de posicionamiento, flujos, breadth de mercado ni earnings agregados — la lectura de 'rotación táctica vs. cambio de régimen' en tech se apoya en noticias, no en datos del JSON.",
+    "No hay serie de balance de la Fed ni de reservas bancarias: la evaluación de liquidez se limita a hy_spread (3.72%) y VIX (28.19)."
+  ],
+  "eventos_clave": [
+    "[The Wall Street Journal] 'Stock Market Today: Tech Stocks Slide Back After Epic Rally' — confirma que el movimiento en QQQ (633.05) es digestión de un rally previo, no deterioro macro. Consistente con hy_spread intacto en 3.72%: es rotación de flujo, no evento de crédito. Justifica el NEUTRAL en QQQ y el sesgo a preferir SPY sobre QQQ.",
+    "[MarketWatch] 'Dow up 350 points, S&P 500 and Nasdaq decline a día del +31% de Nvidia; Dell results on tap' — divergencia Dow/Nasdaq clásica de rotación value-over-growth, exactamente lo que predice un yield real de 2.79% (FRED:DFII10). Los resultados de Dell son el catalizador de corto plazo para si el trade de AI se estabiliza o extiende la corrección.",
+    "[Barron's] 'Micron Stock Is Counting on a Buyback Bounce. Why It's No Slam Dunk — la euforia AI ya se está desvaneciendo' — señal de que el liderazgo de mercado necesita un catalizador nuevo. Con VIX en 28.19, un vacío de catalizadores en semis es el riesgo táctico principal para QQQ esta semana.",
+    "[CNBC] 'Retail turnarounds are taking hold just in time for the holiday season — consumidor resiliente' — corrobora directamente el pilar de crecimiento: claims en 189.000 (FRED:ICSA), unemployment 4.1% y sahm_rule 0.00. Es la evidencia micro que sostiene la clasificación GOLDILOCKS y el long SPY.",
+    "[BBC News] 'Businesses supporting Ukraine told to act now to protect against Russian sabotage' — riesgo geopolítico de cola que ayuda a explicar por qué VIX está en 28.19 pese a hy_spread en 3.72%, y por qué GLD sostiene 325.45 con reales en 2.79%. Prima de riesgo, no fundamental."
+  ],
+  "confianza_general": 61,
+  "metadata": {
+    "timestamp": "2026-11-25T20:04:37.126133",
+    "datos_usados": 25,
+    "datos_totales": 25,
+    "validacion_ok": true
+  }
+}
