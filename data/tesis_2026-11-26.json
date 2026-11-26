@@ -1,0 +1,91 @@
+{
+  "fecha": "2026-11-26",
+  "regimen": {
+    "clasificacion": "REFLACION",
+    "confianza": 68,
+    "razonamiento": "Disiento parcialmente del régimen pre-calculado (GOLDILOCKS). El eje de crecimiento es inequívocamente fuerte: jobless_claims en 189.000 (FRED:ICSA, 5 días), unemployment en 4,1% (FRED:UNRATE), sahm_rule en 0,0 (FRED:SAHMREALTIME) y el PIB del 3T revisado a 4,3% según Axios. Pero el eje de inflación NO está benigno: michigan_inflation_exp en 4,7% (FRED:MICH) es un nivel muy por encima del target, el titular de ABC News indica que el gauge preferido de la Fed subió 'ahead of possible rate hike', y el mercado de bonos lo valida con yield_10y en 4,91% (FRED:DGS10) y, sobre todo, tips_yield_10y en 2,79% (FRED:DFII10) — un rendimiento real de 10 años extraordinariamente alto, compatible con un mercado que descuenta política monetaria más restrictiva, no más laxa. La yield_curve en +0,73% (calculado:10Y-3M) con yield_3m en 4,18% describe un bear steepening: la parte larga sube más rápido que la corta, firma típica de reflación/prima de término, no de desaceleración. El contrapunto es breakeven_5y5y en 2,11% (FRED:T5YIFR), que está anclado y contradice la señal de Michigan: esa divergencia (expectativas de consumidores 4,7% vs. expectativas de mercado 2,11%) es la razón por la que no clasifico STAGFLATION y por la que la confianza no supera 70. Limitación explícita: cpi (337,476) y pce_core (131,312) están disponibles solo como niveles índice, no como tasas interanuales, por lo que no puedo cuantificar la inflación corriente — convicción insuficiente sobre la magnitud exacta del repunte inflacionario.",
+    "detalle_adicional": "Crecimiento ALTO + Inflación AL ALZA = cuadrante reflacionario de Dalio, con el matiz de que el VIX en 26,8 (yfinance:^VIX) señala estrés de posicionamiento en equities, no estrés de crédito."
+  },
+  "senales": [
+    {
+      "activo": "TLT",
+      "direccion": "SHORT",
+      "horizonte": "MENSUAL",
+      "conviccion": 7,
+      "razonamiento": "La duración larga es el activo peor posicionado en reflación. yield_10y en 4,91% (FRED:DGS10, 2 días) y yield_10y_mkt en 4,848% (yfinance:^TNX, 1 día) confirman niveles altos sin señal de reversión; tips_yield_10y en 2,79% (FRED:DFII10) muestra que la presión es de tasa real, no de prima inflacionaria (breakeven_5y5y 2,11%), lo que significa crecimiento nominal fuerte y/o prima de término — ambos negativos para TLT, que cotiza en 82,24 (yfinance:TLT). La yield_curve en +0,73% empinándose desde yield_3m 4,18% refuerza el bear steepening. El riesgo de esta señal es el bid de refugio si el desarme del trade de AI se acelera (Nasdaq -3% según WSJ); por eso no voy a convicción 8+.",
+      "dato_clave": "tips_yield_10y = 2,79% (FRED:DFII10)"
+    },
+    {
+      "activo": "QQQ",
+      "direccion": "SHORT",
+      "horizonte": "SEMANAL",
+      "conviccion": 6,
+      "razonamiento": "QQQ en 633,93 (yfinance:QQQ, 1 día de antigüedad — el dato NO refleja la sesión de hoy descrita por WSJ como apertura -3%, así que el nivel del JSON está desactualizado respecto del precio spot). La combinación de tips_yield_10y 2,79% (tasa de descuento real elevada para activos de duración larga en equity) + vix 26,8 (yfinance:^VIX, fresco) + el desarme narrativo del trade de AI (WSJ, Yahoo Finance: 'el rally de $2 billones en chips se está borrando') justifica sesgo corto táctico. Atenúa la convicción que hy_spread está en 3,72 (FRED:BAMLH0A0HYM2): el crédito NO confirma estrés sistémico, lo que sugiere corrección de posicionamiento más que inicio de bear market.",
+      "dato_clave": "vix = 26,8 con hy_spread = 3,72 (estrés de equity sin estrés de crédito)"
+    },
+    {
+      "activo": "SPY",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 5,
+      "razonamiento": "Señales genuinamente mixtas. A favor: macro de crecimiento sólido (jobless_claims 189.000, sahm_rule 0,0, unemployment 4,1%) y liquidez de crédito intacta con hy_spread en 3,72 — históricamente no hay bear market sostenido con HY por debajo de 4%. En contra: vix 26,8 y tips_yield_10y 2,79% comprimen múltiplos, y SPY en 716,70 (yfinance:SPY, 1 día) tampoco recoge la caída de hoy. Prefiero expresar el short vía QQQ (beta a tasas reales y a AI) y mantener SPY neutral. Convicción insuficiente para direccionalidad en el índice amplio.",
+      "dato_clave": "hy_spread = 3,72% (FRED:BAMLH0A0HYM2)"
+    },
+    {
+      "activo": "DXY",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "DXY en 103,784 (yfinance:DX-Y.NYB, fresco, 0 días) con diferencial de tasas a favor del dólar: yield_10y 4,91% y tips_yield_10y 2,79% frente a un BCE implícito más laxo (eurusd 1,0973). El repricing hacia una posible suba de tasas de la Fed (ABC News) y el episodio de risk-off (vix 26,8) son ambos dólar-positivos. usdjpy en 159,265 (yfinance:USDJPY=X, fresco) confirma que el carry trade sigue operativo y financiado en yenes — mientras eso se mantenga, el dólar tiene soporte estructural.",
+      "dato_clave": "yield_10y = 4,91% vs. eurusd = 1,0973"
+    },
+    {
+      "activo": "GLD",
+      "direccion": "NEUTRAL",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 4,
+      "razonamiento": "Fuerzas opuestas de magnitud similar. Soporte: michigan_inflation_exp 4,7% (FRED:MICH), vix 26,8 y demanda de cobertura ante el desarme de AI. Resistencia: tips_yield_10y 2,79% (costo de oportunidad real altísimo, históricamente el peor entorno para el oro), dxy 103,784 y breakeven_5y5y en apenas 2,11%, que no valida una tesis de inflación desanclada. GLD en 327,45 (yfinance:GLD, 1 día). Sin edge direccional claro: convicción insuficiente para tomar lado.",
+      "dato_clave": "tips_yield_10y = 2,79% vs. michigan_inflation_exp = 4,7%"
+    }
+  ],
+  "tesis_principal": "El mercado está transitando de un régimen Goldilocks a uno reflacionario, y el reprecio se está pagando en el mercado de bonos y en los múltiplos de la tecnología. El lado de crecimiento no admite dudas: jobless_claims en 189.000 (FRED:ICSA) es un nivel de pleno empleo, unemployment en 4,1% (FRED:UNRATE), sahm_rule en 0,0 (FRED:SAHMREALTIME) sin señal recesiva alguna, y la revisión del PIB del 3T a 4,3% (Axios) confirma que la economía tiene más momentum del que se pensaba. El problema es que ese momentum ya no es desinflacionario: michigan_inflation_exp está en 4,7% (FRED:MICH, publicado 2026-10-01, 56 días de antigüedad — dato mensual, válido pero rezagado) y el gauge preferido de la Fed subió, abriendo la discusión sobre una suba de tasas (ABC News). El bono largo ya lo descontó: yield_10y en 4,91% (FRED:DGS10) con tips_yield_10y en 2,79% (FRED:DFII10) implica que casi todo el movimiento es tasa real, no prima inflacionaria — coherente con breakeven_5y5y anclado en 2,11% (FRED:T5YIFR). Una tasa real de 10 años de 2,79% es un nivel restrictivo que comprime mecánicamente toda valuación de duración larga, en renta fija (TLT en 82,24) y en equity de crecimiento.\n\nEl segundo eje es la liquidez, y acá hay una divergencia crítica que define el trade. El VIX está en 26,8 (yfinance:^VIX, fresco de hoy) y el Nasdaq abrió más de 3% abajo con el trade de AI desarmándose (WSJ; Yahoo Finance reporta que el rally de $2 billones en semiconductores quedó borrado dos días después del rebote récord de Nvidia). Pero hy_spread está en 3,72% (FRED:BAMLH0A0HYM2, 2 días) — un nivel históricamente benigno. Esa combinación de volatilidad de equity elevada con crédito tranquilo es la firma de un desarme de posicionamiento concentrado (AI/semis) y no de un evento de liquidez sistémico. La lectura operativa: vender duración y vender concentración tecnológica, pero no vender el ciclo entero. Mientras el HY no rompa 4,5%, cada episodio de este tipo es corrección, no régimen bajista.\n\nEl tercer eje son las monedas, y el carry trade sigue intacto pero tenso. usdjpy en 159,265 (yfinance:USDJPY=X, fresco) es el nivel donde históricamente aparecen tanto el riesgo de intervención del BoJ/MoF como el riesgo de unwind violento si la Fed sorprende. Ese par es el canal de transmisión más peligroso del libro: un movimiento brusco a la baja en USD/JPY forzaría liquidación de riesgo global y haría estallar simultáneamente el short de QQQ a favor y el long de DXY en contra. El complejo emergente no muestra estrés: usdmxn en 19,715, usdbrl en 5,7428 y usdcny en 6,6592 (todos yfinance, 0 días) son consistentes con apetito de riesgo razonable, lo cual refuerza la lectura de que el problema es idiosincrático del sector AI, no macro-global. El DXY en 103,784 con eurusd en 1,0973 tiene soporte por diferencial de tasas. Posicionamiento neto: short duración (TLT), short tech concentrado (QQQ) táctico, long USD, neutral SPY y GLD. Nota de prudencia: SPY (716,70), QQQ (633,93), GLD (327,45) y TLT (82,24) tienen cierre de ayer y no incorporan la sesión de hoy descrita por WSJ, por lo que los niveles de entrada deben recalcularse contra spot.",
+  "invalidadores": [
+    "hy_spread rompe por encima de 4,5-5,0% (desde 3,72%): invalidaría la tesis de 'corrección de posicionamiento sin estrés de crédito' y obligaría a cerrar el short de TLT (los Treasuries se volverían refugio) y a pasar SPY a SHORT.",
+    "USD/JPY rompe decisivamente por debajo de 150 desde 159,265 (intervención del BoJ o giro hawkish japonés): desencadenaría un unwind de carry global que mataría el long DXY y haría overshoot al short de QQQ, con riesgo de gap en todo el libro.",
+    "La Fed comunica pausa o giro dovish en lugar de la suba insinuada por ABC News, y/o el próximo dato de inflación sorprende a la baja: colapsaría tips_yield_10y desde 2,79% e invalidaría tanto el short TLT como el short QQQ en un solo movimiento.",
+    "jobless_claims se deteriora por encima de 250.000 desde 189.000 o sahm_rule sube por encima de 0,30 desde 0,0: el régimen pasaría de REFLACION a DESACELERACION y las señales se invertirían (long TLT, short DXY).",
+    "El VIX colapsa por debajo de 18 desde 26,8 con los semis recuperando: señalaría que el desarme de AI fue un evento de un día y el short QQQ debe cubrirse sin discusión.",
+    "breakeven_5y5y rompe por encima de 2,50% desde 2,11%, convergiendo hacia michigan_inflation_exp (4,7%): confirmaría desanclaje y forzaría a migrar de REFLACION a STAGFLATION, con GLD pasando a LONG agresivo."
+  ],
+  "alertas": [
+    "Divergencia extrema de expectativas de inflación: michigan_inflation_exp en 4,7% (FRED:MICH) contra breakeven_5y5y en 2,11% (FRED:T5YIFR). Un gap de 259 pbs entre consumidores y mercado. O el consumidor está sobrerreaccionando o el mercado de bonos está mal posicionado para el riesgo inflacionario. Es la mayor fuente de incertidumbre del análisis.",
+    "tips_yield_10y en 2,79% es un rendimiento real históricamente restrictivo. Niveles así han precedido accidentes de financiamiento en sectores apalancados (real estate comercial, crédito privado). El hy_spread en 3,72% todavía no lo refleja — vigilar la divergencia.",
+    "Desconexión entre el VIX (26,8, fresco de hoy) y los precios de SPY/QQQ/GLD/TLT en el JSON (cierres del 25/11). Cualquier cálculo de riesgo o sizing basado en esos niveles subestima el drawdown ya realizado hoy.",
+    "Riesgo de gobernanza/política en el mayor componente de los índices: CBS News reporta intervención de la administración Trump para reinstalar a Jensen Huang como CEO de Nvidia. La injerencia política en la gestión de la empresa de mayor peso del Nasdaq introduce una prima de riesgo no modelable por macro y es un argumento adicional para expresar el short vía QQQ y no vía SPY.",
+    "Riesgo geopolítico latente: AP reporta que el ejército libio prometió represalias tras la muerte de dos oficiales navales por un ataque de dron ucraniano contra un buque ruso en puerto libio. Vector de riesgo para el crudo y el Mediterráneo que no tengo cómo cuantificar — no hay dato de USO ni de petróleo en el JSON.",
+    "La yield_curve (+0,73%) se construye con yield_10y de FRED (4,91%, 2 días) y yield_3m (4,18%, 2 días), mientras yield_10y_mkt marca 4,848% (1 día). El empinamiento real hoy puede ser ~6 pbs menor al reportado."
+  ],
+  "datos_insuficientes": [
+    "Todos los 25 indicadores están marcados es_valido=true y es_fresco=true, pero con matices de frecuencia importantes.",
+    "cpi (337,476) y pce_core (131,312) están disponibles solo como NIVELES de índice, sin serie histórica: no puedo calcular la variación interanual ni mensual, por lo que no puedo cuantificar la inflación corriente. Esta es la mayor laguna del análisis y limita la confianza del régimen inflacionario a la evidencia indirecta (Michigan, breakevens, tasas reales, titular de ABC News).",
+    "cpi, pce_core, michigan_inflation_exp, unemployment y sahm_rule tienen 56 días de antigüedad (publicación 2026-10-01). Son series mensuales, así que es normal, pero significa que el lado 'inflación' y 'empleo oficial' del análisis descansa en datos de hace casi dos meses — el único dato laboral de alta frecuencia es jobless_claims (5 días).",
+    "No hay dato de petróleo/USO en el JSON, por lo que no puedo emitir señal sobre energía ni evaluar el impacto del riesgo geopolítico libio/ruso sobre la inflación de bienes.",
+    "No hay dato de tasa de política de la Fed ni de probabilidades implícitas de futuros de fondos federales: la hipótesis de suba de tasas se apoya exclusivamente en el titular de ABC News y en la inferencia desde tips_yield_10y, no en un dato duro del JSON.",
+    "No hay datos de earnings, posicionamiento (COT), ni flujos, que serían críticos para calibrar cuán sobre-extendido estaba el trade de AI que hoy se desarma."
+  ],
+  "eventos_clave": [
+    "[The Wall Street Journal] 'Stock Market Today: Nasdaq Opens Over 3% Lower as Confidence in AI Trade Weakens' — Es el evento dominante del día. Una caída de más de 3% en la apertura del Nasdaq con vix en 26,8 (yfinance:^VIX) confirma desarme de posicionamiento en el trade más concentrado del mercado. Impacto: sostiene el short táctico en QQQ (nivel JSON 633,93, desactualizado al cierre de ayer) y explica por qué el VIX diverge de un hy_spread tranquilo en 3,72%.",
+    "[Yahoo Finance] 'The $2 trillion chip rally is getting wiped out' — Dos días después del rebote récord de Nvidia, los semis volvieron al punto de partida. Impacto: confirma que el rebote previo fue short-covering sin flujo estructural. Valida expresar el riesgo bajista en QQQ y no en SPY (716,70), dado que el crédito no acompaña el estrés.",
+    "[Axios] 'U.S. economy grew at rapid 4.3% pace in third quarter, new estimate shows' — La revisión al alza es el ancla del lado 'crecimiento' del régimen REFLACION y es coherente con jobless_claims en 189.000 y sahm_rule en 0,0. Impacto: elimina el caso recesivo de corto plazo, justifica el short de TLT (82,24) y explica el bear steepening de la yield_curve a +0,73%.",
+    "[ABC News] 'Fed's preferred gauge of inflation climbs ahead of possible rate hike' — El catalizador directo de yield_10y en 4,91% y de tips_yield_10y en 2,79%. Impacto: si se confirma el sesgo de suba, el front-end sube desde yield_3m 4,18% y aplana la curva por el lado corto; es alcista DXY (103,784) y bajista duración y tech. Es también el principal riesgo bidireccional: una desmentida dovish invalida tres de mis cinco señales.",
+    "[CBS News] 'Inside Trump's effort to reinstate Jensen Huang as Nvidia's CEO' — Intervención directa del ejecutivo en la gobernanza de la empresa de mayor ponderación del Nasdaq. Impacto: introduce prima de riesgo político idiosincrática en QQQ y aumenta la volatilidad realizada del índice (consistente con vix 26,8) por una vía que no se puede cubrir con macro.",
+    "[Associated Press] 'Libyan army vows retaliation after 2 naval officers die from Ukrainian drone attack' — Escalada del conflicto Rusia-Ucrania hacia el Mediterráneo con actor estatal norteafricano amenazando represalias. Impacto: riesgo de cola alcista para el crudo y, por transmisión, para breakeven_5y5y (hoy en 2,11%). No puedo cuantificarlo: no hay dato de petróleo en el JSON."
+  ],
+  "confianza_general": 64,
+  "metadata": {
+    "timestamp": "2026-11-26T19:47:26.892340",
+    "datos_usados": 25,
+    "datos_totales": 25,
+    "validacion_ok": true
+  }
+}
