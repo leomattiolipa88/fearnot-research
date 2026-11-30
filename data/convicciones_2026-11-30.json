@@ -1,0 +1,85 @@
+{
+  "fecha": "2026-11-30",
+  "tipo": "WEEKLY",
+  "convicciones": [
+    {
+      "ticker": "USO",
+      "direccion": "LONG",
+      "horizonte": "MONTHS",
+      "conviccion": 8,
+      "position_size": "SMALL",
+      "thesis_three_sentences": [
+        "El desk de energia documenta tightness fisica con datos duros e independientes del precio: wti_calendar_6m en +4.09 USD de backwardation, refinery_utilization en 97.5%, crack_321 en 35.55 (MUY_FUERTE) y 137 dias de exportaciones iranies en cero.",
+        "El agente tecnico, sin mirar ningun dato fisico, llega al mismo lado: USO en 137.47 sobre su 200DMA de 130.67 (+5.20%) con momentum_ajust de 1.824, el unico activo del universo por encima del umbral de +1.5.",
+        "La pieza que ninguno de los dos nombra: si USO mantiene exposicion a futuros de vencimiento cercano (estructura estandar del vehiculo, ASUNCION no verificada en los inputs), una curva backwardated de ~10% anualizado implica roll yield POSITIVO, de modo que la posicion puede ganar incluso con flat price plano."
+      ],
+      "fundamental_case": {
+        "macro_context": "El agente macro clasifica GOLDILOCKS (sahm_rule 0.0, unemployment 4.1%, hy_spread 3.68%, curva +0.77%): no hay destruccion de demanda energetica a la vista. Importante para la honestidad del caso: el macro NO aporta soporte directo al crudo - se abstiene explicitamente con conviccion 1 por falta de datos de commodities. No cuento su abstencion como acuerdo, pero tampoco hay contradiccion macro.",
+        "sectoral_dynamics": "Regimen TIGHT_BACKWARDATED con 72% de confianza. El eje es fisico: backwardation +4.09 (nadie paga prima por el barril prompt si sobra crudo), utilizacion de refino en maximos operativos 97.5%, distillate_inventory en 105,616 kb con crack de destilado ~68 USD/bbl. Del lado de oferta: Iran 137 dias sin exportar, mina naval detonando contra un tanquero al este de Hormuz, OPEC+ manteniendo cuotas Q1 2027 y admitiendo que la guerra debilita su capacidad de estabilizar el mercado. El flat price en 82.41 viene cayendo desde septiembre - esa es la dislocacion que estamos comprando.",
+        "technical_setup": "USO 137.47 vs 200DMA 130.67 (+5.20%, SOBRE_DMA = zona habilitada), momentum_12m +93.43%, vol_12m 51.21%, momentum_ajust 1.824. Es la unica senal del tablero que supera el umbral de alta conviccion de Barroso & Santa-Clara. Breadth de mercado 72% y VIX term structure en CONTANGO_NORMAL descartan stress agudo que obligue a cortar todo el risk-on.",
+        "why_this_expression": "El desk de energia tiene 6 senales LONG en equities de energia - son LA MISMA apuesta direccional y no las voy a multiplicar. Ya tenemos VLO LONG vivo desde el 2026-11-23 (la expresion del crack de destilado) y la tesis no cambio lo suficiente como para re-emitirla. USO es la expresion COMPLEMENTARIA, no duplicada: el refinador compra crudo (short crudo implicito en su margen) mientras USO es largo crudo puro con carry de curva. Ademas es el unico vehiculo donde la backwardation se cobra mecanicamente en lugar de depender de que el equity re-rate. Evito OXY/VIST: el propio desk los marca conv 5 y 4 con riesgo idiosincratico no observable."
+      },
+      "agents_aligned": [
+        "energy_desk: regimen TIGHT_BACKWARDATED 72% - backwardation +4.09, refinery_utilization 97.5%, crack_321 35.55, Iran 137 dias sin exportar, OPEC+ sin aumentar cuotas Q1 2027",
+        "technical: USO LONG conviccion 8 - momentum_ajust 1.824, unico activo sobre +1.5, precio +5.20% sobre 200DMA, senal mas limpia del tablero",
+        "macro (soporte indirecto, no acuerdo): GOLDILOCKS con hy_spread 3.68% y sahm_rule 0.0 = sin destruccion de demanda de combustible; el agente se abstiene explicitamente sobre crudo por falta de datos"
+      ],
+      "entry_strategy": "Entrada escalonada: 60% al precio actual de 137.47, 40% adicional solo en retroceso hacia 132-134 (zona inmediatamente sobre la 200DMA de 130.67). No perseguir sobre 145 - con momentum nominal de +93% el riesgo de comprar el tick alto es material.",
+      "stop_loss_logic": "Stop duro en cierre bajo la 200DMA de 130.67 (-4.9% desde 137.47), que es simultaneamente el invalidador tecnico del framework y el nivel que el agente tecnico define como 'crash de momentum en commodities'. Segundo stop no-de-precio: si wti_calendar_6m colapsa de +4.09 hacia cero, salgo sin esperar al precio, porque la curva es la unica evidencia dura de la tesis.",
+      "profit_target_logic": "Dos vias de retorno: (1) reconvergencia del flat price hacia lo que indica la estructura fisica - el desk no da target de precio, asi que no invento uno; uso trailing stop sobre la 200DMA ascendente. (2) Carry: si la backwardation de ~10% anualizado persiste, el roll aporta retorno sin movimiento de precio. Tomo parciales (1/3) ante cualquier escalada en Hormuz que genere spike vertical - la prima de guerra se desinfla tan rapido como aparece.",
+      "invalidators": [
+        "wti_calendar_6m colapsando desde +4.09 hacia 0 o entrando en contango - invalidador maestro, salida inmediata sin importar titulares geopoliticos",
+        "USO cerrando bajo 130.67 (200DMA) - cierre mecanico del trade por regla de framework",
+        "Levantamiento del bloqueo naval a Iran o alto el fuego Houthi bajo el plan de la ONU que la coalicion saudi esta promoviendo: retorno inmediato de barriles tras 137 dias de ausencia",
+        "Builds en crude_inventory por encima de 418,906 kb durante 3+ semanas consecutivas con refinery_utilization todavia cerca de 97.5% - prueba de que la oferta no-OPEC esta inundando el sistema",
+        "hy_spread ampliandose sobre 4.5% o sahm_rule sobre 0.35: destruccion de demanda de productos, el crack se evapora antes de verse en inventarios"
+      ],
+      "what_we_could_be_wrong_about": "Tres cosas concretas. Primero, el propio desk de energia reconoce que la evidencia de flujos apunta a que la oferta no-OPEC mas Iraq escalando a segundo proveedor de India ya compensaron integramente el barril irani - si eso es cierto, la backwardation es residual de logistica y no de escasez, y el flat price (que lleva meses cayendo) tiene razon y la curva no. Segundo, el desk declara data gaps graves: no tiene 5-year averages de ningun inventario, no tiene los deltas semanales (solo niveles al 2026-11-20, 10 dias viejos), no tiene COT - literalmente no puede decir si estamos en draw o en build, que es el corazon de un analisis fisico. Tercero, un momentum nominal de +93.43% con vol de 51.21% es exactamente el perfil donde los crashes de momentum son mas violentos; comprar el activo mas extendido del tablero es comprar fuerza, no valor. Por eso el sizing es SMALL pese a conviccion 8: con 51% de vol anualizada, una posicion 'standard' en notional seria una posicion concentrada en riesgo. Y agrego: la asuncion de roll yield positivo depende de la estructura interna del ETF, que NO esta en mis inputs."
+    },
+    {
+      "ticker": "TLT",
+      "direccion": "SHORT",
+      "horizonte": "MONTHS",
+      "conviccion": 7,
+      "position_size": "SMALL",
+      "thesis_three_sentences": [
+        "El unico argumento alcista para duracion larga es una recesion que fuerce recortes, y ese argumento hoy no existe en los datos: sahm_rule 0.0, unemployment 4.1%, jobless_claims 189.000, hy_spread 3.68% y curva 10Y-3M positiva en +0.77% y empinandose.",
+        "El tecnico confirma por una via totalmente independiente: TLT en 81.51 bajo su 200DMA de 82.53 con momentum_ajust de -0.546, por debajo del umbral de -0.5 que define momentum bajista pleno.",
+        "La tercera pata la aporta el desk de energia sin saberlo: un crudo con backwardation de +4.09 y momentum de +93% es un impulso inflacionario en formacion, y el canal natural de transmision es el breakeven_5y5y en 2.13% convergiendo hacia el michigan_inflation_exp de 4.7% - eso es term premium al alza y TLT abajo."
+      ],
+      "fundamental_case": {
+        "macro_context": "yield_10y en 4.94% (confirmado por ^TNX en 4.923%), yield_3m en 4.17%, curva positiva +0.77%. tips_yield_10y en 2.79% es un real yield restrictivo que refleja term premium, no expectativa de crecimiento debil. La anomalia central del dia es la brecha de ~2.6 puntos entre lo que esperan los hogares (michigan 4.7%) y lo que cotiza el mercado de bonos (breakeven 2.13%): el riesgo esta asimetricamente sesgado a que el bono este mal posicionado, no el consumidor.",
+        "sectoral_dynamics": "No es un trade sectorial, es el lado corto del mismo motor de reflacion que compramos via USO. El desk de energia lo dice explicitamente: con utilizacion de refino al 97.5% y crack de destilado en ~68 USD/bbl, el costo de la energia para el hemisferio norte en diciembre esta subiendo, no bajando. El tecnico lo anticipa textualmente: 'un USO con momentum +93.43% es tipicamente precursor de presion inflacionaria, lo que seria el mecanismo que rompe el GOLDILOCKS hacia REFLACION'.",
+        "technical_setup": "TLT 81.51 vs 200DMA 82.53 (-1.24%, BAJO_DMA = zona prohibida para LONG), momentum_12m -5.40%, vol_12m 9.88%, momentum_ajust -0.546. Cumple la condicion de precio bajo media + momentum bajista. La vol anualizada de solo 9.88% es lo que hace viable un stop apretado: el 200DMA esta a 1.24% de distancia, es decir ~0.12 desviaciones estandar anuales.",
+        "why_this_expression": "Es la expresion mas barata de la tesis de reflacion porque el stop esta estructuralmente cerca (200DMA a -1.24% del precio) y el activo tiene la vol mas baja del universo (9.88%). Prefiero esto a un short SPY/QQQ (donde macro y tecnico se contradicen) y a un LONG DXY (donde ambos agentes dan conviccion 5 y hay riesgo de cola por intervencion japonesa cerca de usdjpy 160)."
+      },
+      "agents_aligned": [
+        "macro: SHORT TLT conviccion 6 - sin recesion que justifique bajar desde 4.94%, curva positiva +0.77% y empinandose, term premium con michigan 4.7%",
+        "technical: SHORT TLT conviccion 5 - momentum_ajust -0.546 bajo el umbral de -0.5 con precio bajo 200DMA de 82.53",
+        "energy_desk (canal indirecto pero independiente): TIGHT_BACKWARDATED con backwardation +4.09 y crack de destilado ~68 USD/bbl = impulso de precios de energia que presiona breakevens al alza"
+      ],
+      "entry_strategy": "Entrada completa al nivel actual de 81.51, o mejor en cualquier rebote hacia 82.3-82.5 (justo bajo la 200DMA), que ofreceria entrada con stop casi pegado. No perseguir si TLT rompe bajo 79 antes de entrar.",
+      "stop_loss_logic": "Stop en cierre sobre la 200DMA de 82.53 sostenido 2-3 sesiones (~+1.3% desde 81.51). Es un stop estrecho por diseno: el agente tecnico advierte que TLT 'esta pegado a su media y un cruce alcista estaria a un movimiento de distancia', y con vol de 9.88% el riesgo por unidad de notional es bajo. Stop adicional no-de-precio: si hy_spread supera 4.5%, cierro inmediatamente - en ese escenario el bid de refugio gana a cualquier argumento de term premium.",
+      "profit_target_logic": "Objetivo primario: convergencia del breakeven_5y5y desde 2.13% hacia 2.50-2.60% (el propio macro lo lista como escenario de STAGFLATION incipiente), lo que empujaria el 10Y por encima de 5.2% y TLT hacia zona de 77-78. Tomar la mitad si TLT pierde 78. Horizonte de meses, no semanas - el term premium se reprecia lento.",
+      "invalidators": [
+        "sahm_rule subiendo sobre 0.35-0.50 o jobless_claims saltando sobre 250.000: cambia el regimen de GOLDILOCKS a DESACELERACION y da vuelta la tesis completa",
+        "hy_spread ampliandose sobre 4.5-5% (vigilar diario tras la quiebra de United Fidelity Bank reportada por Washington Post): contagio crediticio = bid violento de refugio en duracion",
+        "usdjpy rompiendo 160-162 con intervencion del BoJ o suba de tasas japonesa: desarme del carry trade, VIX sobre 30 y flight-to-quality global hacia Treasuries",
+        "TLT cerrando sobre su 200DMA de 82.53 por 2-3 sesiones: el momentum bajista se invalida mecanicamente",
+        "breakeven_5y5y cayendo bajo 1.90% junto con tips_yield_10y bajo 2.20%: disinflacion real, el short pierde su motor"
+      ],
+      "what_we_could_be_wrong_about": "El riesgo principal no es que la tesis sea erronea, es que el timing coincida con un accidente. Hay tres fuentes de cola activas simultaneamente: la mayor quiebra bancaria desde 2024 con hy_spread todavia en 3.68% (o el evento esta contenido, o el credito no lo esta cotizando), usdjpy en 159.608 en zona historica de intervencion, y una audiencia de Jensen Huang ante el Congreso esta semana sobre chips de IA a China con Nvidia como mayor peso del indice. Cualquiera de las tres genera un bid de Treasuries que atropella el argumento de term premium en dias. Segundo problema, grave: el macro senala que unemployment, sahm_rule y michigan tienen vintage 2026-10-01 - hay un hueco de DOS MESES en toda la capa de datos duros de crecimiento. Estoy afirmando 'no hay recesion' con informacion de hace 60 dias. Tercero, el agente tecnico explicitamente califica este short como 'de baja conviccion y mas util como funding/par relativo que como posicion direccional standalone' - lo estoy promoviendo a conviccion 7 solo porque la tercera pata energetica lo refuerza, y si esa pata falla (backwardation colapsa), este trade vuelve a ser un 5."
+    }
+  ],
+  "reasoning_when_no_convictions": "",
+  "synthesis_observations": "La observacion mas valiosa de la semana es una contradiccion que ninguno de los agentes puede resolver solo: el macro pide LONG GLD argumentando que 'el oro se sostiene en zona alta A PESAR de tasas reales de 2.79%', pero el tecnico muestra que GLD esta -17.49% bajo su 200DMA de 402.57 con momentum_12m de -14.37% - la ruptura mas severa del tablero. La premisa factica del macro es simplemente falsa: el oro NO se esta sosteniendo, ya se desplomo. Eso invierte el significado de la tesis: si el bid de debasement existiera realmente, GLD no estaria 17% bajo su media de 200 dias. El mercado ya voto, y voto con el breakeven de 2.13%, no con el michigan de 4.7%. No publico ni LONG ni SHORT en oro - no shorteo porque el riesgo de cola (quiebra de United Fidelity, carry japones en 159.6) es real y no esta cotizado en ningun lado, pero el caso alcista del macro queda neutralizado por el dato.\n\nSegunda observacion, que es el hilo que conecta todo el libro: oro destruido + dolar fuerte (DXY +4.23% sobre 200DMA) es un combo tipicamente desinflacionario y hostil a commodities, y sin embargo el crudo tiene backwardation de +4.09, cracks de refino en maximos de ciclo y momentum de +93%. El complejo energetico se esta desacoplando del resto del espacio de commodities. Eso es exactamente lo que valida que el driver sea FISICO y especifico del sector (Iran 137 dias fuera, Hormuz minado, OPEC+ sin spare capacity desplegable), no monetario. Es la razon por la que compro energia sin comprar oro, pese a que ambos serian 'commodities' en un modelo ingenuo. Advertencia de correlacion explicita: LONG USO y SHORT TLT son parcialmente el mismo trade - ambos ganan si el GOLDILOCKS se rompe hacia REFLACION y pierden si se rompe hacia DESACELERACION. Las dimensiono SMALL y SMALL por esa razon, y mantengo vivo el VLO del 2026-11-23 sin re-emitirlo (la tesis del crack no cambio lo suficiente para justificar nueva conviccion, y re-emitirla seria triplicar la misma apuesta sectorial).\n\nTercera: no tomo exposicion direccional en indices. El tecnico da LONG SPY conv 7 por cruce alcista sobre 200DMA, pero el margen es de +0.23% (un movimiento de -0.25% lo revierte), el VRP esta en -477.1 (vol realizada superando a implicita, lectura bearish) y el macro se declara NEUTRAL por tips_yield_10y en 2.79%. Dos agentes no coinciden, el setup es el mas fragil del tablero y hay evento binario de Nvidia en 3 dias habiles. Filtro 1 no pasa. Lo mismo con DXY: ambos agentes dan conviccion 5 y usdjpy en 159.608 esta en la zona exacta donde historicamente aparece intervencion - eso es asimetria invertida, pequena ganancia contra cola grande. No se paga por eso.",
+  "metadata": {
+    "timestamp": "2026-11-30T23:43:16.020274",
+    "modelo": "claude-opus-5",
+    "agentes_input": [
+      "macro",
+      "technical",
+      "og_energy"
+    ]
+  }
+}
