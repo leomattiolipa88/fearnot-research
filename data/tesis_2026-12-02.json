@@ -1,0 +1,98 @@
+{
+  "fecha": "2026-12-02",
+  "regimen": {
+    "clasificacion": "GOLDILOCKS",
+    "confianza": 58,
+    "razonamiento": "El bloque de crecimiento/empleo es inequívocamente benigno: unemployment en 4.1% (FRED:UNRATE, 62 días de antigüedad pero válido), sahm_rule en 0.00 (FRED:SAHMREALTIME) — cero señal de recesión — y jobless_claims en 189.000 (FRED:ICSA), aunque este último NO es fresco (11 días, es_fresco=false), por lo que lo pondero menos. El bloque de liquidez/riesgo también es benigno: hy_spread en 3.60% (FRED:BAMLH0A0HYM2), nivel históricamente comprimido que no es compatible con estrés de crédito, y vix en 19.26 (yfinance:^VIX), ligeramente elevado pero sin pánico. La yield_curve está positiva en +0.72% (calculado:10Y-3M, 10Y 4.93% vs 3M 4.21%), es decir desinvertida y con pendiente normal. Eso valida el cuadrante de crecimiento positivo. El matiz que me impide dar confianza alta: el lado inflación es ambiguo. breakeven_5y5y está anclado en 2.13% (FRED:T5YIFR), pero michigan_inflation_exp está en 4.7% (FRED:MICH) — una brecha de ~257pb entre expectativas de mercado y expectativas del consumidor que es anómala para un Goldilocks limpio. Además, tips_yield_10y en 2.78% (FRED:DFII10) es un rendimiento real restrictivo. Importante: el JSON solo entrega NIVELES de cpi (337.476) y pce_core (131.312), no tasas interanuales, por lo que NO puedo afirmar si la inflación está acelerando o desacelerando — convicción insuficiente en esa dimensión. Clasifico GOLDILOCKS por el peso de empleo+crédito, pero con cola de REFLACION/STAGFLATION-lite por Michigan 4.7% y el nivel de tasas largas."
+  },
+  "senales": [
+    {
+      "activo": "QQQ",
+      "direccion": "LONG",
+      "horizonte": "SEMANAL",
+      "conviccion": 6,
+      "razonamiento": "QQQ en 670.01 (yfinance:QQQ, 1 día). El contexto de crédito valida tomar riesgo: hy_spread 3.60% (FRED:BAMLH0A0HYM2) y vix 19.26 (yfinance:^VIX). El catalizador es de flujo, no macro: Bloomberg reporta que las acciones asiáticas suben con el rally tech dando un arranque fuerte de diciembre al trade de IA, e Investing.com confirma que la demanda de chips levanta a Corea y Taiwán. Limito la convicción a 6 porque el rendimiento real de 2.78% (FRED:DFII10) es un viento de frente estructural para activos de duración larga de equity, y porque el FT reporta dudas crecientes de inversores de OpenAI sobre valuación y necesidades de caja — ese es el riesgo idiosincrático del complejo IA.",
+      "dato_clave": "hy_spread 3.60% (FRED:BAMLH0A0HYM2)"
+    },
+    {
+      "activo": "SPY",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 5,
+      "razonamiento": "SPY en 739.05 (yfinance:SPY, 1 día). Hay tensión genuina: el régimen de empleo y crédito es soportivo (unemployment 4.1%, sahm_rule 0.0, hy_spread 3.60%), pero el yield_10y_mkt en 5.054% (yfinance:^TNX) está 12pb por encima del dato oficial de FRED de 4.93% al 30-nov — es decir, las tasas largas están subiendo EN TIEMPO REAL mientras el equity está en máximos. Con tips_yield_10y en 2.78% (FRED:DFII10), la prima de riesgo de acciones es mecánicamente delgada. No tengo base para ponerme corto con crédito en 3.60%, pero tampoco para perseguir el índice amplio. Neutral es la posición honesta.",
+      "dato_clave": "yield_10y_mkt 5.054% (yfinance:^TNX) vs yield_10y 4.93% (FRED:DGS10)"
+    },
+    {
+      "activo": "GLD",
+      "direccion": "LONG",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 6,
+      "razonamiento": "GLD en 330.62 (yfinance:GLD, 1 día). Lo relevante no es el nivel sino la divergencia: el oro se sostiene en zona alta PESE a un rendimiento real de 10 años de 2.78% (FRED:DFII10), que bajo el modelo clásico debería aplastarlo. Esa desconexión normalmente indica demanda estructural no sensible a tasas (banca central / cobertura geopolítica / prima fiscal). El soporte narrativo del día: BBC reporta que EE.UU. emitió una advertencia inusual sobre los riesgos de hacer negocios en China, y AP reporta que Kim Jong Un llegó a Beijing en su primera visita de Estado a China — fragmentación geopolítica en el eje Asia. Sumo michigan_inflation_exp en 4.7% (FRED:MICH) como cobertura contra el escenario de desanclaje de expectativas del consumidor. Convicción 6 y no más: con real yields en 2.78% el costo de oportunidad de tenerlo es alto.",
+      "dato_clave": "tips_yield_10y 2.78% (FRED:DFII10) vs GLD 330.62"
+    },
+    {
+      "activo": "TLT",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 4,
+      "razonamiento": "TLT en 79.88 (yfinance:TLT, 1 día), deprimido, consistente con yield_10y_mkt 5.054% (yfinance:^TNX). El caso de valor existe: 2.78% de rendimiento real (FRED:DFII10) con breakeven_5y5y anclado en 2.13% (FRED:T5YIFR) es compensación histórica generosa. Pero el caso en contra es igual de fuerte: sahm_rule 0.0 y unemployment 4.1% significan que no hay motor de recesión que fuerce un rally de duración, y la yield_curve en +0.72% se está empinando por el lado largo (bear steepening), que es el peor régimen para TLT. Sin un dato de inflación interanual computable desde este JSON (solo tengo niveles de cpi 337.476 y pce_core 131.312), no tengo el input que decide esta operación. Convicción insuficiente para direccionalidad.",
+      "dato_clave": "yield_curve +0.72% (calculado:10Y-3M)"
+    },
+    {
+      "activo": "DXY",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 5,
+      "razonamiento": "DXY en 104.70 (yfinance:DX-Y.NYB, mismo día). El diferencial de tasas sigue favoreciendo al dólar: yield_3m en 4.21% (FRED:DTB3) y 10Y de mercado en 5.054% (yfinance:^TNX). El reflejo más claro es usdjpy en 160.89 (yfinance:USDJPY=X, mismo día) — el carry trade financiado en yenes está plenamente vivo y es, hoy, la principal fuente de liquidez marginal para el rally de riesgo. EURUSD en 1.0864 (yfinance:EURUSD=X) confirma dólar firme sin ser extremo. Mantengo convicción en 5 y no más alto porque 160.89 en USDJPY es territorio históricamente asociado a riesgo de intervención/verbal del MoF japonés, y un unwind de carry es un evento de cola que golpea simultáneamente al DXY largo y al QQQ largo — mis dos señales comparten ese factor de riesgo.",
+      "dato_clave": "usdjpy 160.89 (yfinance:USDJPY=X)"
+    },
+    {
+      "activo": "USO",
+      "direccion": "NEUTRAL",
+      "horizonte": "SEMANAL",
+      "conviccion": 2,
+      "razonamiento": "No hay ningún dato de precio de crudo ni de USO en el JSON. Bloomberg menciona que el petróleo subió, pero no puedo cuantificarlo ni verificarlo con los datos entregados. Convicción insuficiente — no emito dirección.",
+      "dato_clave": "ninguno disponible en el JSON"
+    }
+  ],
+  "tesis_principal": "El mercado está operando un Goldilocks de manual en el lado cíclico y un régimen de tasas altas-persistentes en el lado financiero, y la tensión entre ambos es toda la historia de hoy. Por el lado cíclico, nada está roto: unemployment en 4.1% (FRED:UNRATE), sahm_rule exactamente en 0.00 (FRED:SAHMREALTIME) — el indicador de recesión en tiempo real está apagado — y jobless_claims en 189.000 (FRED:ICSA, aunque con 11 días de antigüedad y es_fresco=false, lo que me obliga a descontarlo). El mercado de crédito firma el mismo veredicto: hy_spread en 3.60% (FRED:BAMLH0A0HYM2), un nivel que simplemente no coexiste con estrés sistémico. La yield_curve está en +0.72% (calculado:10Y-3M, 4.93% vs 4.21%), positiva y con pendiente normal. VIX en 19.26 (yfinance:^VIX) está apenas por encima de la media de largo plazo: hay algo de cobertura comprada, no miedo. 24 de 25 series son válidas y frescas, así que la base de datos es sólida.\n\nPero el precio del dinero cuenta otra cosa. El yield_10y_mkt está en 5.054% (yfinance:^TNX, cierre del 1-dic) contra el 4.93% oficial de FRED al 30-nov: las tasas largas se movieron 12pb al alza en el margen más reciente. Y lo crítico es la descomposición — tips_yield_10y en 2.78% (FRED:DFII10) con breakeven_5y5y en 2.13% (FRED:T5YIFR). O sea, la totalidad del nivel de tasas es rendimiento REAL, no prima de inflación. Las expectativas de inflación de mercado están ancladas; lo que está caro es el dinero real. Eso es un régimen de prima de término / oferta de bonos, no de pánico inflacionario. Dos consecuencias: (1) TLT en 79.88 (yfinance:TLT) está deprimido por razones estructurales que un dato débil aislado no revierte; (2) SPY en 739.05 (yfinance:SPY) y QQQ en 670.01 (yfinance:QQQ) están pagando múltiplos contra un costo de capital real de 2.78%, lo que deja la prima de riesgo de equity extremadamente delgada. El rally es sostenible mientras el crédito siga en 3.60% y las ganancias de IA entreguen — no por valuación.\n\nLa pieza que ata todo es el yen. usdjpy en 160.89 (yfinance:USDJPY=X, dato del mismo día) con el 3M americano en 4.21% (FRED:DTB3) describe un carry trade global plenamente apalancado, y ese carry es la liquidez marginal que financia el rally tech que Bloomberg e Investing.com reportan hoy en Asia (chips levantando Corea y Taiwán). DXY en 104.70 y EURUSD en 1.0864 son consistentes. El riesgo no está en el crédito ni en el empleo: está en que 160.89 es un nivel de intervención y un unwind abrupto de carry transmite shock simultáneo a QQQ, DXY y a los EM carry (usdmxn 19.69, usdbrl 5.594, ambos mismo día y estables, lo que confirma que el apetito de riesgo EM sigue intacto por ahora). La segunda anomalía que vigilo es michigan_inflation_exp en 4.7% (FRED:MICH) contra breakeven_5y5y de 2.13%: el consumidor y el mercado de bonos viven en universos distintos, y si la Fed decide creerle al consumidor, todo el trade de duración y de equity largo se recalibra. Posicionamiento: largo táctico de QQQ sobre el impulso IA, largo GLD como cobertura de cola geopolítica/fiscal que está funcionando pese a real yields altos, largo moderado DXY por diferencial, neutral SPY y neutral TLT por falta de catalizador verificable con estos datos.",
+  "invalidadores": [
+    "hy_spread rompiendo por encima de ~4.5-5.0% desde el 3.60% actual (FRED:BAMLH0A0HYM2) — sería la primera evidencia real de que el ciclo de crédito gira y anularía simultáneamente el largo QQQ y la clasificación GOLDILOCKS.",
+    "Intervención del MoF/BoJ o movimiento abrupto de USDJPY desde 160.89 (yfinance:USDJPY=X) hacia 150 o menos: un unwind de carry trade golpearía a la vez el largo QQQ y el largo DXY. Es el riesgo correlacionado más grande del libro.",
+    "sahm_rule saliendo de 0.00 (FRED:SAHMREALTIME) o unemployment subiendo desde 4.1% (FRED:UNRATE) hacia 4.4%+ en la próxima publicación — rotaría el régimen a DESACELERACION y daría vuelta la señal de TLT de NEUTRAL a LONG.",
+    "breakeven_5y5y desanclándose desde 2.13% (FRED:T5YIFR) hacia 2.5%+ convergiendo con michigan_inflation_exp de 4.7% (FRED:MICH) — eso rotaría el régimen a STAGFLATION, invalidaría el largo QQQ y aumentaría fuertemente la convicción en GLD.",
+    "yield_10y_mkt superando ~5.25-5.50% desde 5.054% (yfinance:^TNX) con el real yield subiendo desde 2.78% (FRED:DFII10): a ese nivel el costo de capital real quiebra el múltiplo del equity de duración larga y tanto QQQ como SPY pasan a SHORT.",
+    "Deterioro material de la narrativa IA — el FT ya reporta dudas de inversores de OpenAI sobre valuación y necesidades de caja; una ronda fallida o un recorte de capex anunciado por un hyperscaler invalida directamente el largo QQQ sin cambiar nada del cuadro macro."
+  ],
+  "alertas": [
+    "DIVERGENCIA CRÍTICA: michigan_inflation_exp en 4.7% (FRED:MICH) vs breakeven_5y5y en 2.13% (FRED:T5YIFR). Una brecha de ~257pb entre expectativas del consumidor y del mercado de bonos. Una de las dos está muy equivocada y la resolución es un evento de volatilidad.",
+    "RENDIMIENTO REAL RESTRICTIVO: tips_yield_10y en 2.78% (FRED:DFII10) es un nivel históricamente asociado a tensión en activos de duración larga. Que SPY (739.05) y QQQ (670.01) estén en zona alta con ese costo de capital real implica una prima de riesgo de equity muy comprimida.",
+    "DESFASE DE TASAS INTRADÍA: yield_10y_mkt 5.054% (yfinance:^TNX) está 12pb por encima del yield_10y oficial de 4.93% (FRED:DGS10, 30-nov). El movimiento reciente es al alza en el extremo largo; la yield_curve calculada de +0.72% usa el dato FRED y por lo tanto SUBESTIMA la pendiente actual real.",
+    "USDJPY en 160.89 (yfinance:USDJPY=X) es zona de riesgo de intervención. El carry trade financiado en yenes es la fuente de liquidez marginal del rally de riesgo; su reversión es el principal riesgo de cola no reflejado en VIX 19.26.",
+    "GLD en 330.62 (yfinance:GLD) resistiendo con real yields en 2.78% es una anomalía de régimen. Históricamente eso señala demanda estructural (banca central / cobertura fiscal) que el modelo de tasas no captura — tratarlo como señal, no como ruido.",
+    "El régimen pre-calculado reporta senales_riesgo=0 y senales_inflacion=0 con detalle vacío. Ese cero absoluto es sospechosamente limpio dado Michigan en 4.7% y real yields en 2.78%; no acepto la clasificación con confianza alta."
+  ],
+  "datos_insuficientes": [
+    "jobless_claims: 189.000 (FRED:ICSA) con es_fresco=false y 11 días de antigüedad. Es el único indicador de empleo de alta frecuencia disponible y está rancio — reduce la confiabilidad del pilar de crecimiento del régimen.",
+    "cpi (337.476) y pce_core (131.312) se entregan solo como NIVELES de índice, sin serie histórica. No se puede calcular la variación interanual ni la tendencia, por lo que NO puedo afirmar si la inflación está acelerando o desacelerando. Esta es la laguna más seria del análisis.",
+    "cpi, pce_core, unemployment, sahm_rule y michigan_inflation_exp tienen 62 días de antigüedad (publicación 2026-10-01). Son válidos y frescos según su frecuencia de publicación, pero describen la economía de hace dos meses.",
+    "No hay datos de petróleo/USO en el JSON pese a que Bloomberg menciona alzas en crudo — no se puede emitir señal direccional en energía.",
+    "No hay datos de fed funds rate, balance de la Fed, ni expectativas de política monetaria. El análisis de liquidez se apoya exclusivamente en hy_spread (3.60%) y vix (19.26), que son proxies de mercado, no de política.",
+    "No hay yield_2y, lo que impide medir la pendiente 2s10s y separar expectativas de política de prima de término."
+  ],
+  "eventos_clave": [
+    "[Bloomberg] 'Asian Stocks Poised to Gain as Tech Rally Builds: Markets Wrap' — Sostenida demanda por acciones tech da arranque fuerte de diciembre al trade de IA. Es el catalizador directo del largo QQQ (670.01, yfinance:QQQ) y es coherente con hy_spread en 3.60% y vix en 19.26: el apetito de riesgo se está expandiendo, no contrayendo. El artículo también menciona que el petróleo subió, pero no tengo dato de crudo en el JSON para cuantificarlo.",
+    "[Financial Times] 'OpenAI investor doubts grow over valuation and cash needs' — Dudas de inversores sobre la valuación y necesidades de caja tras recortar el tamaño objetivo de la ronda. Este es el contrapeso directo al rally de Bloomberg: el financiamiento privado del complejo IA se está encareciendo justo cuando tips_yield_10y está en 2.78% (FRED:DFII10). Riesgo idiosincrático principal del largo QQQ y razón por la que limito esa convicción a 6.",
+    "[BBC News] 'US issues rare warning over risks of doing business in China' — Advertencia inusual de EE.UU. sobre riesgos de operar en China, pese a la relación Trump-Xi. Apoya el largo GLD (330.62) vía prima geopolítica y es coherente con que las acciones chinas queden rezagadas mientras Corea y Taiwán suben (Investing.com). usdcny en 6.6573 (yfinance:USDCNY=X) no muestra estrés cambiario todavía — vigilar esa serie como termómetro de escalada.",
+    "[Associated Press] 'North Korean leader Kim Jong Un arrives in Beijing for his first state visit to China' — Primera visita de Estado de Kim a China. Señal de realineamiento del eje asiático que, combinada con la advertencia comercial de EE.UU., refuerza la demanda estructural de oro como cobertura de fragmentación geopolítica — la mejor explicación de por qué GLD en 330.62 resiste con real yields en 2.78%.",
+    "[CNBC] 'Nvidia names new compliance chief role reporting to Jensen Huang' — Nvidia refuerza la supervisión de controles de exportación con un compliance chief reportando directo al CEO. Señal concreta de que el riesgo regulatorio de semiconductores hacia China se está institucionalizando dentro del líder del sector. Es un riesgo de margen de mediano plazo para el trade de IA que hoy sostiene a QQQ (670.01).",
+    "[Investing.com] 'Asian stocks rise as chip demand lifts Korea, Taiwan; China shares lag' — Confirma que el impulso es específicamente de la cadena de semiconductores y que hay bifurcación Asia desarrollada vs China. Valida el sesgo QQQ sobre SPY (739.05) y sugiere que el rally es de factor, no de beta amplia."
+  ],
+  "confianza_general": 58,
+  "metadata": {
+    "timestamp": "2026-12-02T08:11:35.753968",
+    "datos_usados": 24,
+    "datos_totales": 25,
+    "validacion_ok": true
+  }
+}
