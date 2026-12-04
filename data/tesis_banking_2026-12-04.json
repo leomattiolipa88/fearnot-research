@@ -1,0 +1,85 @@
+{
+  "fecha": "2026-12-04",
+  "regimen_credito": {
+    "clasificacion": "EXPANSION",
+    "confianza": 58,
+    "razonamiento": "Lectura con datos FY2025 (desfase de ~11 meses respecto a la fecha de analisis: flag de staleness, no tengo trimestres 2026). Los tres universales con datos completos muestran un cost_of_risk agregado de 0.87% (provisiones 29.3bn sobre loans 3.373tn de JPM+BAC+C), un nivel de mitad de ciclo: muy por encima del piso de complacencia pero muy por debajo de niveles de estres. Dispersion: BAC 0.48%, JPM 0.97%, C 1.30%. Al mismo tiempo el apetito de prestamo es notablemente DEFENSIVO: loan_to_deposit de 52%-65% (C 52.2%, JPM 57.3%, BAC 58.1%, MS 64.7%). Eso NO es euforia crediticia: en euforia los bancos prestan todo lo que pueden y provisionan poco. Aca pasa lo contrario: tienen deposito de sobra (BAC 2.019tn, JPM 2.559tn, WFC 1.426tn) y no lo convierten en credito. Marks: 'cuando nadie quiere prestar suele ser temprano'. Con la macro del fondo en GOLDILOCKS 55% (unemployment 4.1%, sahm 0.00, hy_spread 3.51%, curva +0.8), el credito es coherente: expansion sin exuberancia. La unica pieza que desentona hacia euforia es GS con provision NEGATIVA (-1.113bn = reserve release). Clasifico EXPANSION y no EUFORIA por el LTD deprimido; no clasifico NEUTRAL porque las provisiones no estan en zona de estres y el spread HY lo confirma. Confianza limitada a 58 porque NO tengo serie temporal: no puedo verificar si el cost_of_risk esta SUBIENDO o BAJANDO, que es exactamente la derivada que define la fase."
+  },
+  "tesis_principal": "Los bancos estan diciendo tres cosas, y la tercera es la importante. Primero: no hay estres de credito. Un cost_of_risk blendeado de 0.87% en los universales es consistente con hy_spread 3.51% y sahm 0.00 — el sensor bancario valida el regimen GOLDILOCKS del fondo, no lo contradice. Segundo: tampoco hay euforia. Con loan_to_deposit entre 52% y 58% en los universales, estos balances estan cargados de deposito y vacios de riesgo relativo; eso es underwriting conservador o demanda de credito floja, y en ambos casos significa que NO estamos en el final ebrio del ciclo donde se originan los prestamos que explotan tres anos despues. Tercero, y es la senal incomoda: si el ciclo esta sano y el apetito de prestamo esta bajo, el motor de NII tiene techo. JPM muestra el caso extremo: noninterest_expense 95.64bn vs net_interest_income 95.44bn — el margen de intereses completo se lo come la estructura de costos, la rentabilidad vive del fee business (noninterest_income 87.0bn). Lo mismo amplificado en los investment banks: GS genera 44.7bn de noninterest_income contra 13.6bn de NII, y MS 60.6bn contra 10.0bn. Es decir, el sector hoy es menos una apuesta al ciclo de credito y mas una apuesta a mercados de capitales. Eso conecta directo con el libro tecnico del fondo: SPY LONG pero a 0.95% de su 200DMA y QQQ BAJO la 200DMA — el motor de fees esta en terreno fragil, mientras que TLT SHORT (tasas largas arriba) es el viento de cola para el NII. Traduccion: el riesgo del sector bancario en 2026 no es credito, es revenue mix. La jerarquia que surge de la data es de calidad operativa, no de ciclo: JPM efficiency_ratio 52.4% contra BAC 61.7%, GS 64.4%, C 64.7%, WFC 65.5% y MS 68.4% — 16 puntos de spread entre el mejor y el peor. DATOS FALTANTES que limitan esta lectura y que declaro explicitamente: no tengo ROTCE, no tengo NIM, no tengo CET1/Tier1 (LIMITATIONS #14/#16/#17, requieren parse de 10-K). Sin NIM no puedo descomponer el NII entre volumen y spread; sin CET1 no puedo opinar sobre capacidad de buyback ni sobre colchon ante shock; sin ROTCE no puedo rankear rentabilidad ajustada. Y no tengo NINGUN dato de NU, ni una linea.",
+  "senales": [
+    {
+      "activo": "JPM",
+      "direccion": "LONG",
+      "conviccion": 7,
+      "razonamiento": "Universal bank. El unico que combina provisionamiento creible con eficiencia superior: cost_of_risk 0.97% (el doble que BAC, en el medio del rango sectorial, consistente con un libro de tarjeta real y no maquillado) y efficiency_ratio 52.4%, 9 puntos mejor que el segundo (BAC 61.7%). Loan_to_deposit 57.3% sobre 2.559tn de depositos = poder de fuego sin usar si el ciclo se extiende, y colchon si se da vuelta. En fase de EXPANSION con underwriting conservador, el ganador es el que puede acelerar sin romper nada. Caveat Mayo: noninterest_expense 95.64bn ya supera el NII 95.44bn, asi que el upside depende de que el fee pool (87.0bn de noninterest_income) aguante — y el tablero tecnico del fondo tiene QQQ bajo su 200DMA, lo que no ayuda. Por eso 7 y no 9. Sin ROTCE ni CET1 no puedo validar retorno sobre capital ni capacidad de recompra."
+    },
+    {
+      "activo": "BAC",
+      "direccion": "NEUTRAL",
+      "conviccion": 6,
+      "razonamiento": "Universal bank. Bandera roja de provisionamiento, no de balance. Cost_of_risk 0.48% sobre 1.172tn de loans es la mitad de JPM y 37% del de C, con una franquicia de consumo que no es estructuralmente tres veces mas segura que la de sus pares. Escepticismo Mayo: un cost_of_risk que bajo en un ciclo que ya lleva anos corriendo no es fortaleza, es riesgo diferido — si la normalizacion llega, el delta de provision pega mas fuerte aca que en cualquier otro. Contra eso juega lo bueno: 2.019tn de depositos, loan_to_deposit 58.1% y efficiency_ratio 61.7%, el segundo mejor del grupo. Neutral: no veo tesis corta con hy_spread en 3.51% y sahm en 0.00, pero tampoco pago por un numero de provision que no se defiende solo. Sin NIM no puedo evaluar la sensibilidad del NII (60.1bn) a la curva."
+    },
+    {
+      "activo": "C",
+      "direccion": "NEUTRAL",
+      "conviccion": 5,
+      "razonamiento": "Universal bank. El cost_of_risk mas alto del grupo, 1.30% (9.497bn sobre 733bn de loans), es el mas honesto y a la vez el mas expuesto: refleja mix de tarjeta y EM, no necesariamente deterioro — pero sin desglose por segmento no puedo separar mix de calidad, y no tengo serie temporal para ver si sube o baja. Lo que si puedo juzgar es la operacion: efficiency_ratio 64.7% y, sobre todo, un loan_to_deposit de 52.2%, el mas bajo de los siete. Un banco que sobre 1.404tn de depositos solo presta 733bn esta subutilizando balance o esta deliberadamente retirado del riesgo. En EXPANSION eso es carry perdido. Neutral hasta ver si el LTD se mueve o si la eficiencia converge hacia el grupo. Faltan CET1 y ROTCE, que en esta tesis son justamente las variables de la historia de reestructuracion."
+    },
+    {
+      "activo": "GS",
+      "direccion": "NEUTRAL",
+      "conviccion": 6,
+      "razonamiento": "Investment bank — el cost_of_risk aqui casi no aplica y de hecho no se puede calcular (loans_held_for_investment = not_found, loan_to_deposit = missing_inputs). Lo que SI importa y es la senal mas incomoda del memo: provision_for_credit_losses NEGATIVA de -1.113bn, o sea liberacion de reservas. Eso infla resultado de forma no recurrente y, leido como sensor de ciclo, es la unica pieza de complacencia pura en toda la data: en EXPANSION tardia los liberadores de reservas son los primeros que tienen que volver a construirlas. El motor real es mercados: noninterest_income 44.7bn vs NII 13.6bn, con efficiency_ratio 64.4%. Esa dependencia choca con el tablero tecnico del fondo (QQQ BAJO 200DMA, SPY a solo 0.95% sobre la suya): el fee pool esta en zona fragil. Neutral con conviccion en la neutralidad."
+    },
+    {
+      "activo": "MS",
+      "direccion": "NEUTRAL",
+      "conviccion": 6,
+      "razonamiento": "Investment bank. Cost_of_risk 0.086% sobre 268.7bn de loans — treinta veces menor que el de JPM. Aca NO lo leo como under-provisioning sino como naturaleza del libro: credito colateralizado contra activos de clientes de wealth, no credito al consumo; el sub-tipo manda y no corresponde compararlo con los universales. Loan_to_deposit 64.7%, el mas alto del grupo, consistente con ese modelo de prestamo contra cartera. El problema es otro y es operativo: efficiency_ratio 68.4%, el PEOR de los siete, con 48.3bn de noninterest_expense. Un banco cuyo ingreso es 86% fee (60.6bn noninterest vs 10.0bn NII) y que ademas tiene la peor estructura de costos es un beta a mercados con apalancamiento operativo negativo. Neutral; si el fee pool se enfria con QQQ bajo su 200DMA, es el mas vulnerable del grupo."
+    },
+    {
+      "activo": "WFC",
+      "direccion": "NEUTRAL",
+      "conviccion": 4,
+      "razonamiento": "Universal bank con el peor set de datos entre los grandes de EEUU: loans_held_for_investment = not_found, por lo tanto cost_of_risk = missing_inputs y loan_to_deposit = missing_inputs. No tengo las dos metricas que definen el ciclo para este banco, y no las voy a estimar. Lo que tengo: depositos 1.426tn, NII 47.5bn, provisiones 3.658bn en terminos absolutos (sin denominador no significan nada) y efficiency_ratio 65.5%, tercero peor del grupo y 13 puntos por detras de JPM. Con esa combinacion — opacidad en credito mas eficiencia debil — no puedo construir conviccion en ninguna direccion. Conviccion baja por falta de informacion, no por neutralidad de vista."
+    },
+    {
+      "activo": "NU",
+      "direccion": "NEUTRAL",
+      "conviccion": 1,
+      "razonamiento": "Digital EM (Brasil). NO TENGO NINGUN DATO: deposits, loans, NII, noninterest_income, noninterest_expense y provisiones vienen todos not_found; cost_of_risk, efficiency_ratio y loan_to_deposit son missing_inputs. Cero cobertura. Cualquier afirmacion sobre NU en este memo seria invencion. Senal nula y asi debe tratarla el Synthesizer. Nota de contexto, no de data: es el unico sub-tipo del universo expuesto a credito unsecured en EM, y el DXY LONG del libro tecnico es un viento de cara para activos brasileros — pero eso es macro prestada, no evidencia sectorial."
+    }
+  ],
+  "contradicciones": [
+    "BAC cost_of_risk 0.48% vs C 1.30%: 2.7x de dispersion entre dos universales de consumo estadounidense. El mix de tarjeta y EM de Citi explica parte, pero no un factor de casi tres. O BAC tiene el mejor libro de consumo de la historia moderna, o esta provisionando corto. Mayo diria lo segundo hasta que me muestren el roll-rate de delinquencies.",
+    "GS libera reservas (provision -1.113bn) mientras el regimen macro del fondo es GOLDILOCKS con solo 55% de confianza y curva en +0.8. Una liberacion es un juicio de que el peor escenario ya paso; con 45% de probabilidad asignada a otros regimenes, eso es earnings quality prestada del futuro.",
+    "Expansion de credito con loan_to_deposit de 52%-58% en los universales. No cierra: si el ciclo es sano, el credito deberia estar tomando deposito. Depositos agregados de 2.56tn (JPM) + 2.02tn (BAC) + 1.43tn (WFC) + 1.40tn (C) contra libros de prestamo que apenas superan la mitad. O la demanda de credito es mas floja de lo que sugiere un unemployment de 4.1%, o los bancos ven algo que las provisiones todavia no reflejan.",
+    "JPM: noninterest_expense 95.64bn > net_interest_income 95.44bn. El banco mas eficiente del grupo (52.4%) igualmente consume la totalidad de su margen de intereses en costos operativos. Toda la rentabilidad del sector descansa en fees, justo cuando el libro tecnico del fondo marca QQQ bajo su 200DMA y SPY a menos de 1% de la suya.",
+    "MS tiene el cost_of_risk mas bajo (0.086%) y el efficiency_ratio mas alto (68.4%). Cero riesgo de credito no se tradujo en operacion eficiente: el riesgo no esta en el balance, esta en el P&L.",
+    "WFC reporta 3.658bn de provisiones pero su cartera de prestamos no aparece en XBRL (not_found). No puedo auditar el denominador del banco mas tradicionalmente expuesto a hipotecas y CRE del grupo. La opacidad en si misma es una observacion.",
+    "Toda la lectura es un corte FY2025 sin serie temporal, evaluado en diciembre 2026. El ciclo de credito se lee en DERIVADAS (provisiones subiendo o bajando), no en niveles. Afirmar fase con un solo punto es la debilidad estructural de este memo y debe pesarse asi."
+  ],
+  "eventos_clave": [
+    "Direccion del cost_of_risk en los reportes trimestrales de 2026: necesito la derivada, no el nivel. Especificamente si BAC converge hacia el 0.9%-1.0% de JPM — seria confirmacion de que el 0.48% era provision insuficiente.",
+    "Net charge-offs de tarjeta de credito en JPM, BAC y C: es el canario del consumidor estadounidense y el componente que explica la dispersion de cost_of_risk del grupo.",
+    "Trayectoria del loan_to_deposit en los universales. Si sube desde 52%-58% hacia 65%+, el ciclo pasa de EXPANSION defensiva a EXPANSION plena y los bancos se vuelven apuesta de volumen. Si baja, los bancos estan viendo deterioro antes que la macro.",
+    "Si GS vuelve a liberar reservas o empieza a construirlas: la reversion de provisiones negativas a positivas es el cambio de fase mas limpio que puedo observar en este set.",
+    "Trayectoria de fees / noninterest_income en GS (44.7bn) y MS (60.6bn) contra la accion del SPY/QQQ respecto a sus 200DMA. Es el verdadero driver de estos dos, no el credito.",
+    "Efficiency_ratio de MS (68.4%) y WFC (65.5%): si mejora por crecimiento de ingresos es real, si mejora por recorte de costos es fragil. Hay que verificar el numerador y el denominador por separado.",
+    "Marcas de valuacion en CRE / oficinas, concentradas en WFC y en los libros comerciales de los universales — el segmento que no aparece desagregado en esta data.",
+    "Disponibilidad de ROTCE, NIM y CET1 via parse de 10-K: sin esas tres, la mitad de la tesis bancaria es inobservable.",
+    "Aparicion de cualquier dato de NU: hoy la cobertura es literalmente cero."
+  ],
+  "invalidadores": [
+    "Cost_of_risk blendeado de los universales por encima de 1.3%-1.5%: dejaria de ser EXPANSION y pasaria a CONTRACCION temprana.",
+    "BAC duplicando su cost_of_risk hacia 1%+: confirmaria la tesis de provision diferida y obligaria a revisar la clasificacion del ciclo completo hacia abajo.",
+    "hy_spread (FRED:BAMLH0A0HYM2) por encima de 5.0% desde el 3.51% actual: el mercado de credito se adelantaria a los balances bancarios y la clasificacion EXPANSION quedaria invalidada de inmediato.",
+    "sahm_rule (FRED:SAHMREALTIME) saliendo de 0.00 hacia 0.50, o unemployment (FRED:UNRATE) sobre 4.5%: romperia el regimen GOLDILOCKS del fondo y con el la coherencia macro de este memo.",
+    "Loan_to_deposit agregado subiendo rapido por encima de 70% con cost_of_risk cayendo al mismo tiempo: eso seria EUFORIA, no EXPANSION, y daria vuelta el sesgo de LONG JPM a defensivo.",
+    "Efficiency_ratio de JPM deteriorandose por encima de 58%-60%: muere la unica ventaja medible que sostiene la senal LONG mas fuerte del memo.",
+    "Un nuevo trimestre de reserve releases generalizadas (no solo GS) en todo el grupo: seria la senal clasica de complacencia tardia y moveria la clasificacion hacia EUFORIA.",
+    "Aparicion de datos FY2026 o series trimestrales: todo este memo esta construido sobre un corte FY2025 con ~11 meses de antiguedad y debe reescribirse cuando haya derivadas reales."
+  ],
+  "periodo_analizado": "FY2025",
+  "modelo": "claude-opus-5"
+}

@@ -1,0 +1,84 @@
+{
+  "fecha": "2026-12-04",
+  "periodo_analizado": "CY2026Q3",
+  "regimen_credito": {
+    "clasificacion": "EXPANSION",
+    "direccion_ciclo": "ACELERANDO",
+    "confianza": 66,
+    "razonamiento": "La pendiente domina sobre el nivel y la pendiente dice expansion madura que todavia acelera por el lado del apetito. Apetito: BAC sube loan_to_deposit +11.2% en 10 trimestres con una serie practicamente monotona (0.5462 -> 0.6074, 2 trimestres consecutivos subiendo), JPM +3.5% (0.5415 -> 0.5604), y C y MS estables (-0.3% y +1.8%, dentro del umbral de ruido: eso es ESTABILIDAD, no giro). Crédito: cost_of_risk BAJANDO en los cuatro bancos que lo reportan (BAC -33.1% y en el minimo de su serie 0.001001; C -14.8% con 4 trimestres consecutivos bajando; JPM -25.2%; MS -13.2% sobre niveles triviales de 3bps) y provisiones bajando en los universales (BAC -20.6%, C -6.7% con 3 trimestres consecutivos, WFC -16.7%). Ingreso: net_interest_income subiendo en 6/6 bancos con datos (GS +89.4%, MS +57.2%, BAC +20.0%, JPM +18.9%, C +16.1%, WFC +5.0%). Esa combinacion -- credito en minimos, libro creciendo, NII en maximos -- es la firma de EXPANSION tardia, no de contraccion. Es coherente con el regimen GOLDILOCKS del fondo (hy_spread 3.51%, sahm 0.00, unemployment 4.1%): no hay contradiccion macro-sector y no la voy a inventar. El matiz Marks: el colchon de liberacion de provisiones ya se agoto en el banco mas disciplinado. JPM lleva 2 trimestres consecutivos de provisiones al alza en valor absoluto (2.507e9 -> 2.515e9 -> 2.743e9) con cost_of_risk repuntando (0.001659 -> 0.00176) mientras el resto sigue liberando. Dos trimestres no son tendencia confirmada, por eso mantengo EXPANSION y no DESACELERANDO, pero es el primer dato que no acompana. Califico ACELERANDO porque la metrica de apetito (LTD) y la de ingreso (NII) aceleran en el margen; la calidad del ciclo, en cambio, ya no mejora: se estabilizo en el piso."
+  },
+  "tesis_principal": "Tres tendencias dominan el panel y todas apuntan a lo mismo: estamos tarde en el ciclo, no al final de el. (1) El apetito de prestamo acelera sin freno en BAC -- loan_to_deposit sube en practicamente todos los trimestres de la serie, +11.2% acumulado -- mientras su provision y su cost_of_risk tocan el minimo de 10 trimestres. Marks: cuando el libro crece trimestre tras trimestre y el colchon baja al mismo tiempo, el riesgo se esta acumulando en el balance sin reconocerse en el P&L. (2) El NII es el motor universal: sube en los 6 bancos con datos, liderado por los investment banks (GS +89.4%, MS +57.2%). Esa es una apuesta implicita y unanime a que la estructura de tasas actual persiste -- consistente con la curva positiva +0.8 y el TLT SHORT del libro tecnico, pero es una sola pata y toda la industria esta parada sobre ella. (3) La eficiencia de los universales se deteriora justo cuando el ingreso esta en maximos: JPM +15.2% (0.4763 -> 0.544 en el ultimo trimestre), BAC +2.4% con un salto brutal 0.5902 -> 0.6583, C +5.3% con 2 trimestres consecutivos al alza hasta 0.6965, el peor del panel. Mayo: una eficiencia que empeora con NII record significa que los costos corren mas rapido que un ingreso excepcional; si el ciclo de tasas gira, queda la base de costos inflada sin el ingreso que la tapaba. El espejo es el bloque de investment banks y WFC, donde la eficiencia MEJORA (GS -9.7%, MS -6.8%, WFC -2.2%) -- ahi la mejora es operativa, no contable. Mi lectura neta: el sector sigue siendo invertible en largo por el lado del ingreso y por un regimen de credito que los datos confirman benigno, pero la calidad de la mejora se esta degradando y el primer banco en admitirlo (JPM, reprovisionando) es paradojicamente el mejor senal de disciplina del grupo.",
+  "senales": [
+    {
+      "activo": "JPM",
+      "direccion": "LONG",
+      "conviccion": 6,
+      "razonamiento": "La mejor combinacion de pendientes del panel universal. NII +18.9% en 10 trimestres con aceleracion en el ultimo dato (2.551e10 -> 2.704e10), apetito de prestamo creciendo moderado (+3.5%, sin la agresividad de BAC) y -- clave -- es el UNICO banco que esta reprovisionando contra la corriente: provisiones subiendo 2 trimestres consecutivos (2.507e9 -> 2.515e9 -> 2.743e9) con cost_of_risk repuntando levemente (0.001659 -> 0.00176) mientras BAC, C y WFC siguen liberando. Leo eso como reconocimiento temprano del riesgo, no como deterioro: el cost_of_risk sigue -25.2% sobre la serie completa. El lastre es la eficiencia: +15.2% en 10 trimestres y un salto de 0.4763 a 0.544 en el ultimo trimestre que no puedo explicar con los datos que tengo (sin desglose de costos via XBRL). Convicción capada en 6 por ese punto ciego."
+    },
+    {
+      "activo": "BAC",
+      "direccion": "NEUTRAL",
+      "conviccion": 6,
+      "razonamiento": "Las tendencias de ingreso son las mas limpias del panel (NII +20.0%, 2 trimestres consecutivos subiendo, maximo de serie 1.645e10) pero NO las puedo leer aisladas. La incoherencia es estructural: loan_to_deposit sube de forma casi monotona 10 trimestres (+11.2%) mientras la provision cae -20.6% y el cost_of_risk marca el minimo absoluto de la serie (0.001001). Libro creciendo + colchon cayendo = el riesgo se acumula sin reconocerse. A eso se suma el peor deterioro puntual de eficiencia del panel: 0.5902 -> 0.6583 en un solo trimestre, con el NII en maximo. Si la mejora de eficiencia previa venia del NII y no del control de costos, el ultimo dato lo acaba de confirmar. No es SHORT -- el regimen de credito es benigno y la franquicia de depositos esta intacta (LTD 0.6074 sigue siendo un nivel holgado) -- pero no pago conviccion larga sobre un banco que esta acelerando el apetito y bajando la cobertura al mismo tiempo."
+    },
+    {
+      "activo": "C",
+      "direccion": "NEUTRAL",
+      "conviccion": 5,
+      "razonamiento": "Dos problemas. Primero, de datos: la serie de C termina 3 trimestres antes que la del resto (ultimos 3 slots en n/a), asi que NO tengo lectura de CY2026Q2/Q3 para este banco y no la voy a inventar -- cualquier direccion fuerte seria una afirmacion sobre datos que no tengo. Segundo, de coherencia Mayo sobre lo que si tengo: cost_of_risk bajando 4 trimestres consecutivos (-14.8%) y provisiones bajando 3 consecutivos (-6.7%) desde el nivel de riesgo mas alto del panel (0.0035, casi 3.5x el de BAC), mientras la eficiencia se deteriora 2 trimestres consecutivos hasta 0.6965, la peor del grupo. El P&L se esta sosteniendo con liberacion de credito en el banco con el libro de mayor riesgo, no con control de costos. El NII +16.1% es real y es lo unico que sostiene la tesis constructiva. NEUTRAL hasta tener los dos trimestres faltantes."
+    },
+    {
+      "activo": "GS",
+      "direccion": "LONG",
+      "conviccion": 6,
+      "razonamiento": "Investment bank: lo leo por eficiencia y NII, no por cost_of_risk (sin datos de cost_of_risk ni loan_to_deposit en toda la serie -- no aplica el marco de banca comercial y no voy a forzarlo). NII +89.4% en 10 trimestres, la mayor expansion del panel (1.99e9 -> 3.77e9), y efficiency_ratio bajando -9.7%, o sea mejorando. Dos caveats que capan la conviccion: la serie de eficiencia es ruidosa (0.7226 en un trimestre, 0.574 dos despues, 0.6054 el ultimo) asi que la tendencia es real pero la trayectoria es volatil; y las provisiones 'subiendo +30.5%' estan calculadas sobre una serie que contiene un -2.123e9 anomalo que distorsiona cualquier lectura -- ignoro esa metrica por sucia. Riesgo externo: el contexto tecnico del fondo (SPY apenas +0.95% sobre su 200DMA, QQQ BAJO la 200DMA) no da soporte al ciclo de mercados de capital del que depende este ingreso."
+    },
+    {
+      "activo": "MS",
+      "direccion": "LONG",
+      "conviccion": 6,
+      "razonamiento": "Investment bank con la trayectoria mas consistente del bloque: NII +57.2% con 2 trimestres consecutivos subiendo y un salto final fuerte (2.78e9 -> 3.25e9), y efficiency_ratio bajando -6.8% en 10 trimestres (0.7237 -> 0.6742) con menos ruido que GS -- aunque el ultimo dato repunta desde 0.6512, dato a vigilar. Las provisiones suben +21.2% pero desde una base trivial: el cost_of_risk se mueve en 2-5 puntos basicos, o sea que la prudencia aqui es barata y no indica deterioro de credito. loan_to_deposit ESTABLE (+1.8%, dentro del ruido) con caida en el ultimo trimestre (0.6486 -> 0.6213): sin apetito de prestamo agresivo, que en expansion tardia es una virtud y no un defecto."
+    },
+    {
+      "activo": "WFC",
+      "direccion": "NEUTRAL",
+      "conviccion": 6,
+      "razonamiento": "No tengo cost_of_risk ni loan_to_deposit en ninguno de los 10 trimestres: me faltan las dos metricas centrales del ciclo de credito para un banco comercial, asi que no puedo emitir una direccion con conviccion. Lo que si tengo: el NII mas debil del panel por lejos (+5.0% en 10 trimestres contra +16-20% de sus pares universales) -- este banco no esta capturando el ciclo de tasas como JPM, BAC o C; y una eficiencia que mejora modestamente (-2.2%, 0.6284 el ultimo dato) pero con serie dentada. Las provisiones bajan -16.7% sobre la serie completa pero el ultimo dato repunta (9.14e8 -> 1.029e9) sin que pueda contrastarlo contra un cost_of_risk. Rezagado en ingreso, opaco en credito: NEUTRAL."
+    },
+    {
+      "activo": "NU",
+      "direccion": "NEUTRAL",
+      "conviccion": 2,
+      "razonamiento": "NO ANALIZABLE con estos inputs. Las cinco metricas estan en 'datos insuficientes' salvo un unico punto aislado de loan_to_deposit (0.1844) que no constituye tendencia. Cobertura trimestral via XBRL practicamente nula para este emisor, como se esperaba de un digital EM. No voy a extrapolar una lectura de ciclo brasileno/unsecured desde un dato suelto. El Synthesizer debe tratar a NU como cobertura cero desde el banking desk."
+    }
+  ],
+  "contradicciones": [
+    "BAC - la mas importante del panel: loan_to_deposit sube casi monotonamente 10 trimestres (+11.2%, 0.5462 -> 0.6074) mientras provision_for_credit_losses cae -20.6% y cost_of_risk toca el minimo de la serie (0.001001). El libro crece y la cobertura baja al mismo tiempo. O el riesgo de originacion es genuinamente mejor que hace 10 trimestres, o el reconocimiento va atrasado respecto del crecimiento. Bandera roja de Mayo.",
+    "BAC - la mejora de eficiencia era de ingreso, no de costos: el efficiency_ratio salta de 0.5902 a 0.6583 (+680bps) en un solo trimestre, el mayor deterioro puntual del panel, y ocurre justo con el NII en maximo historico de la serie (1.645e10). Si el ingreso record no alcanza para sostener el ratio, la base de costos esta corriendo mas rapido que la franquicia.",
+    "C - el P&L sostenido por liberacion de credito: 4 trimestres consecutivos de cost_of_risk bajando y 3 de provisiones bajando, en el banco con el cost_of_risk estructuralmente mas alto del panel (0.003 vs 0.001 de BAC), mientras la eficiencia se deteriora 2 trimestres consecutivos hasta 0.6965, la peor del grupo. Reducir el colchon donde el riesgo es mayor, con los costos empeorando, es exactamente el patron que precede a una normalizacion abrupta de provisiones.",
+    "DIVERGENCIA JPM vs resto: JPM reprovisiona (2 trimestres consecutivos al alza, cost_of_risk 0.001659 -> 0.00176) mientras BAC, C y WFC siguen liberando. Siguiendo la regla de divergencia: o JPM esta siendo conservador de mas, o los otros tres estan provisionando tarde. Dado que JPM suele liderar el ciclo de reconocimiento, inclino la lectura hacia lo segundo -- pero 2 trimestres no bastan para afirmarlo.",
+    "SECTOR - unanimidad peligrosa en NII: los 6 bancos con datos suben NII (+5% a +89%) y ninguno muestra compresion. Toda la industria esta apalancada al mismo factor macro (estructura de tasas / curva +0.8). Es una apuesta correlacionada: no hay diversificacion de motor de ingreso en el panel. Si la pata de NII gira, los universales quedan expuestos con la eficiencia ya deteriorada.",
+    "GS/MS - provisiones 'subiendo' (+30.5% y +21.2%) en direccion opuesta a los universales, pero el dato no es comparable: GS tiene un -2.123e9 anomalo en la serie que contamina el calculo de tendencia, y MS opera con cost_of_risk de 2-5 puntos basicos. No leo deterioro de credito en investment banks desde estos numeros; leo ruido sobre bases triviales.",
+    "C - inconsistencia de cobertura temporal: su serie termina 3 trimestres antes que la de JPM/BAC/WFC/GS/MS. Comparar a C con el resto al cierre de CY2026Q3 es comparar periodos distintos. Cualquier conclusion relativa sobre Citi en este memo esta desfasada y asi debe tratarse."
+  ],
+  "eventos_clave": [
+    "JPM: tercer trimestre consecutivo de provisiones al alza. Si 2.743e9 sube de nuevo, la racha pasa de ruido a tendencia y el regimen vira de EXPANSION-ACELERANDO a EXPANSION-DESACELERANDO.",
+    "BAC: el par loan_to_deposit / provision. Si el LTD marca un tercer trimestre consecutivo al alza con la provision todavia en minimos, se confirma acumulacion de riesgo no reconocido y bajo a SHORT tactico.",
+    "BAC y JPM: reversion o persistencia del salto de efficiency_ratio (0.5902->0.6583 y 0.4763->0.544). Un trimestre podria ser estacional o de cargos puntuales; dos consecutivos lo vuelven deterioro estructural de la base de costos.",
+    "C: recuperar los 2-3 trimestres faltantes de la serie. Mirar especificamente si el cost_of_risk rompe la racha de 4 trimestres bajando y si la eficiencia supera 0.70.",
+    "NII sectorial: el primer trimestre con NII plano o en caida en 2 o mas universales simultaneamente marca el pico del ciclo de margen y deja expuesta la eficiencia deteriorada.",
+    "WFC: cualquier reporte que permita reconstruir cost_of_risk y loan_to_deposit -- hoy es el punto ciego mas grande del panel entre los universales.",
+    "Validacion macro cruzada: hy_spread (hoy 3.51%) y sahm_rule (hoy 0.00). Mientras ambos sigan donde estan, las provisiones bajando son informacion valida y no negacion. Si el hy_spread se abre y las provisiones siguen cayendo, la lectura se invierte.",
+    "DATO FALTANTE que condiciona todo lo anterior: no tengo ROTCE, NIM ni CET1/Tier1 (LIMITATIONS #14/#16/#17, requieren parse de 10-K y no estan en XBRL). Sin NIM no puedo separar cuanto del alza de NII es volumen (apetito, consistente con el LTD de BAC) y cuanto es margen (tasas). Sin CET1 no puedo evaluar si el crecimiento del libro de BAC esta respaldado por capital. El Synthesizer debe ponderar mis senales sabiendo que faltan esas tres piezas."
+  ],
+  "invalidadores": [
+    "Dos o mas universales con cost_of_risk subiendo 2 trimestres consecutivos: invalida EXPANSION y obliga a reclasificar a CONTRACCION incipiente, con todas las senales LONG a revision inmediata.",
+    "hy_spread por encima de 5.0% o sahm_rule por encima de 0.50: se rompe el soporte macro GOLDILOCKS y las provisiones bajando dejan de ser 'sin deterioro visible' para pasar a ser reconocimiento tardio. Invalida particularmente la lectura benigna de BAC y C.",
+    "loan_to_deposit de BAC plano o bajando 2 trimestres consecutivos: se corta el motor de apetito que sostiene la clasificacion ACELERANDO; el regimen pasaria a EXPANSION-ESTABLE y la bandera roja de BAC se desactiva parcialmente.",
+    "NII cayendo en 3 o mas bancos del panel: pico del ciclo de margen confirmado. Las tesis LONG sobre GS y MS, que dependen casi enteramente de la pendiente del NII y la eficiencia, perderian su fundamento principal.",
+    "C reportando cost_of_risk al alza en el primer trimestre que recupere: confirmaria que la racha de 4 trimestres bajando era provisionamiento tardio y no mejora genuina de credito -- pasaria C a SHORT.",
+    "Reversion del efficiency_ratio de los universales a los minimos previos (BAC a ~0.59, JPM a ~0.48) en el proximo reporte: invalidaria mi lectura de deterioro estructural de costos y permitiria subir conviccion en JPM y BAC.",
+    "Aparicion de serie trimestral completa para WFC o NU: cualquiera de las dos cambia materialmente el mapa y obliga a reescribir esas senales, hoy emitidas como NEUTRAL por ausencia de datos y no por conviccion analitica."
+  ],
+  "modelo": "claude-opus-5"
+}
