@@ -1,0 +1,97 @@
+{
+  "fecha": "2026-12-07",
+  "regimen": {
+    "clasificacion": "GOLDILOCKS",
+    "confianza": 58,
+    "razonamiento": "El bloque de crecimiento sigue sólido: unemployment en 4.0% (FRED:UNRATE, 36 días), sahm_rule en -0.03 (FRED:SAHMREALTIME) — lejos del umbral de recesión de +0.50 — y jobless_claims en 181.000 (FRED:ICSA), aunque con es_fresco=false y 9 días de antigüedad, lo que obliga a descontar esa señal. El bloque de inflación está anclado en el mercado: breakeven_5y5y en 2.13% (FRED:T5YIFR, fresco) por debajo del objetivo implícito, y la curva 10Y-3M positiva en +0.78% (calculado:10Y-3M) con yield_3m en 4.23% y yield_10y en 5.01%. El crédito no muestra estrés: hy_spread en 3.55% (FRED:BAMLH0A0HYM2) es un nivel de régimen expansivo. Sin embargo, bajo GOLDILOCKS hay dos tensiones que impiden darle confianza alta: (1) tips_yield_10y en 2.90% (FRED:DFII10) es un nivel real extremadamente restrictivo que históricamente no convive mucho tiempo con múltiplos de equity elevados; (2) michigan_inflation_exp en 4.7% (FRED:MICH) contradice frontalmente el breakeven de 2.13% — las encuestas de hogares ven inflación, el mercado de bonos no. Además, el vix en 23.26 (yfinance:^VIX) está por encima del rango típico de un Goldilocks limpio, mientras el hy_spread sigue ajustado: divergencia equity-vol vs crédito. Por eso acepto la clasificación GOLDILOCKS pero la etiqueto como 'Goldilocks con tasas reales punitivas', no como Goldilocks de libro."
+  },
+  "senales": [
+    {
+      "activo": "SPY",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "El soporte principal es el crédito: hy_spread en 3.55% (FRED:BAMLH0A0HYM2, 3 días) no valida ningún escenario de recesión ni de stress de financiamiento; históricamente SPY no entra en drawdown sostenido con HY por debajo de 4%. A eso se suma el bloque laboral: unemployment 4.0% y sahm_rule -0.03. SPY cotiza en 721.14 (yfinance:SPY). El freno es doble: vix en 23.26 (yfinance:^VIX) indica que el mercado está pagando protección por encima de lo normal, y tips_yield_10y en 2.90% más yield_10y en 5.01% (confirmado por yield_10y_mkt en 5.004) comprimen el equity risk premium. Long sí, pero con tamaño reducido y preferencia por el índice amplio sobre el crecimiento largo-duración.",
+      "dato_clave": "hy_spread = 3.55% (FRED:BAMLH0A0HYM2)"
+    },
+    {
+      "activo": "QQQ",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "QQQ en 644.16 (yfinance:QQQ) es la pata más vulnerable del mercado a tips_yield_10y en 2.90% (FRED:DFII10): es el activo con mayor duración implícita y la tasa real descuenta brutalmente flujos lejanos. Las noticias del día refuerzan el sesgo: rotación fuera de AI (Yahoo Finance: 'la burbuja no estalla, se desinfla'), Oracle acercándose a un death cross (Benzinga) y la investigación abierta sobre Nvidia (CNBC). Con vix en 23.26 la vol ya está pagando ese riesgo. No tengo evidencia de deterioro macro para ir short — el régimen sigue siendo GOLDILOCKS y hy_spread 3.55% no acompaña una tesis bajista — pero tampoco justificación para sobreponderar: posición neutral, underweight relativo contra SPY.",
+      "dato_clave": "tips_yield_10y = 2.90% (FRED:DFII10)"
+    },
+    {
+      "activo": "GLD",
+      "direccion": "LONG",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 6,
+      "razonamiento": "GLD en 346.38 (yfinance:GLD) sostenido a pesar de tips_yield_10y en 2.90% (FRED:DFII10) y dxy en 104.68 (yfinance:DX-Y.NYB) es una divergencia relevante: en el modelo clásico, oro fuerte con tasas reales a 2.9% y dólar firme no debería ocurrir. La lectura es que el bid proviene de demanda estructural (reservas oficiales / cobertura fiscal-geopolítica) y no de tasas. La brecha michigan_inflation_exp 4.7% (FRED:MICH) vs breakeven_5y5y 2.13% (FRED:T5YIFR) es exactamente el tipo de desacuerdo que el oro suele arbitrar. Riesgo claro: si las tasas reales suben más desde 2.90%, el carry negativo termina imponiéndose. Convicción moderada, no alta.",
+      "dato_clave": "GLD 346.38 resiliente con tips_yield_10y en 2.90%"
+    },
+    {
+      "activo": "TLT",
+      "direccion": "NEUTRAL",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 5,
+      "razonamiento": "TLT en 80.63 (yfinance:TLT) con yield_10y en 5.01% (FRED:DGS10) y yield_10y_mkt en 5.004 (yfinance:^TNX) ofrece el mejor carry nominal del ciclo, y con breakeven_5y5y en 2.13% la compensación real de 2.90% (tips_yield_10y) es históricamente generosa. Pero el catalizador no existe: la curva 10Y-3M se está empinando a +0.78% (calculado:10Y-3M) con yield_3m en 4.23%, lo que sugiere presión de term premium / oferta, no de expectativas de política. Con sahm_rule en -0.03 y unemployment en 4.0% no hay deterioro laboral que fuerce al tramo largo a la baja. Acumular valor sí, posicionarse direccionalmente no: NEUTRAL con sesgo a comprar debilidad si yield_10y supera 5.25%.",
+      "dato_clave": "yield_curve = +0.78% con yield_10y en 5.01% (bear steepening)"
+    },
+    {
+      "activo": "DXY",
+      "direccion": "LONG",
+      "horizonte": "SEMANAL",
+      "conviccion": 5,
+      "razonamiento": "dxy en 104.68 (yfinance:DX-Y.NYB) está respaldado por el diferencial de tasas: yield_10y 5.01% y yield_3m 4.23% (FRED) son niveles que ningún G10 iguala, y usdjpy en 160.30 (yfinance:USDJPY=X, confirmado por usdjpy_mkt idéntico) refleja un carry trade aún vivo. eurusd en 1.0874 (yfinance:EURUSD=X) es consistente con dólar firme. El límite de la señal: a 160.30 el USD/JPY entra en zona donde históricamente aparece riesgo de intervención/verbal del MoF japonés, lo que hace asimétrico el riesgo de un long dólar contra yen. Por eso horizonte corto y convicción media; no agregaría exposición por encima de 162 en USD/JPY.",
+      "dato_clave": "usdjpy = 160.30 (yfinance:USDJPY=X)"
+    },
+    {
+      "activo": "USO",
+      "direccion": "NEUTRAL",
+      "horizonte": "SEMANAL",
+      "conviccion": 2,
+      "razonamiento": "Convicción insuficiente. No hay ningún dato de crudo, inventarios ni spreads energéticos en el JSON recibido — no puedo emitir una dirección sin inventar valores. Lo único relevante es cualitativo: el reporte de AP sobre el F-16 derribado en Medio Oriente por 'targeting incorrecto' de otra aeronave estadounidense introduce una prima geopolítica potencial que no puedo cuantificar con los datos disponibles. Posición: sin señal.",
+      "dato_clave": "ausencia de datos de energía en el JSON"
+    }
+  ],
+  "tesis_principal": "El régimen de hoy es un GOLDILOCKS defendible pero incómodo. El lado del crecimiento está limpio: unemployment en 4.0% (FRED:UNRATE), sahm_rule en -0.03 (FRED:SAHMREALTIME) — es decir, la tasa de desempleo está por debajo de su mínimo móvil, no por encima — y jobless_claims en 181.000 (FRED:ICSA), un nivel de pleno empleo, aunque con es_fresco=false y 9 días de retraso, lo que me obliga a bajar el peso de esa última lectura. El lado de la inflación está anclado donde importa para el precio de los activos: breakeven_5y5y en 2.13% (FRED:T5YIFR, descargado hoy) dice que el mercado de bonos no teme un desanclaje. Y el canal de transmisión del riesgo está abierto: hy_spread en 3.55% (FRED:BAMLH0A0HYM2) es un spread de expansión, no de estrés. Con cero señales de riesgo y cero de inflación en el régimen pre-calculado, el default es estar largo riesgo.\n\nLa incomodidad viene de tres divergencias que el score de régimen no captura. Primera: tips_yield_10y en 2.90% (FRED:DFII10). Esa es una tasa real genuinamente punitiva; combinada con yield_10y en 5.01% (FRED:DGS10, confirmado por yield_10y_mkt 5.004 en yfinance:^TNX) y una curva 10Y-3M empinándose a +0.78% (calculado) desde un yield_3m de 4.23%, el patrón es bear steepening: el tramo largo exige más prima, y eso suele ser fiscal/oferta, no expectativa de crecimiento. Segunda: michigan_inflation_exp en 4.7% (FRED:MICH, dato de octubre, 67 días) contra breakeven_5y5y de 2.13% — una brecha de 257 puntos básicos entre lo que creen los hogares y lo que cotiza el mercado. Uno de los dos está equivocado, y la resolución mueve toda la curva. Tercera: vix en 23.26 (yfinance:^VIX) con hy_spread en 3.55%. La vol de equity está cara y el crédito está tranquilo; esa desincronización suele resolverse con el crédito convergiendo al equity, no al revés, cuando el detonante es idiosincrático. Hoy el detonante es idiosincrático y visible: la rotación fuera de AI (Yahoo Finance), Oracle acercándose a un death cross (Benzinga) y la investigación del DOJ sobre Nvidia (CNBC), donde el propio Attorney General Blanche dice que no hay evidencia de delito pero la investigación continúa — un titular que quita cola izquierda extrema pero mantiene el overhang.\n\nLa implementación: largo riesgo sí, pero con el peso en el índice amplio y no en la duración larga del Nasdaq. SPY en 721.14 y QQQ en 644.16 (yfinance) no corren el mismo riesgo frente a una tasa real de 2.90%. El oro es la pieza más interesante del tablero: GLD en 346.38 sostenido pese a dxy en 104.68 (yfinance:DX-Y.NYB) y pese al carry negativo que impone una tasa real de 2.9% — eso solo se explica por demanda estructural no sensible a precio, y es una señal que respeto. En FX, el carry sigue mandando: usdjpy en 160.30 (yfinance:USDJPY=X), usdbrl en 5.687, usdmxn en 19.82, usdcny en 6.6656 y eurusd en 1.0874 dibujan un dólar firme sostenido por el diferencial de 5.01%/4.23%. Pero USD/JPY a 160 es el termómetro de fragilidad del sistema: si ese par se da vuelta con violencia, el desarme de carry se transmite a todo lo largo —equity, EM, crédito— en cuestión de días, y entonces el hy_spread de 3.55% deja de ser un ancla y pasa a ser un punto de partida. Los bonos largos (TLT en 80.63) son valor sin catalizador: hay carry, no hay trigger mientras el empleo aguante.",
+  "invalidadores": [
+    "hy_spread (FRED:BAMLH0A0HYM2) rompiendo por encima de 4.50% desde el 3.55% actual: eso invalida el pilar central del Goldilocks y obliga a cortar todo el riesgo largo (SPY, QQQ) de inmediato.",
+    "Desarme del carry trade: usdjpy (yfinance:USDJPY=X) cayendo de forma desordenada por debajo de 155 desde 160.30, sea por intervención del MoF/BoJ o por sorpresa hawkish japonesa. Agosto 2024 mostró que esto golpea equity global antes de aparecer en cualquier dato macro, e invalidaría tanto el LONG DXY como el LONG SPY.",
+    "yield_10y (FRED:DGS10) superando 5.25%-5.35% con tips_yield_10y (FRED:DFII10) rompiendo por encima de 3.10%: una venta de bonos impulsada por tasa real mata simultáneamente el LONG QQQ, el LONG GLD y la valuación de SPY. Es el escenario de mayor correlación cruzada.",
+    "sahm_rule (FRED:SAHMREALTIME) girando desde -0.03 hacia +0.30 o superior en la próxima publicación, o unemployment (FRED:UNRATE) saltando de 4.0% a 4.3%+: pasa el régimen de GOLDILOCKS a DESACELERACIÓN y da vuelta la señal de TLT de NEUTRAL a LONG con convicción alta.",
+    "Convergencia de michigan_inflation_exp (4.7%) sobre breakeven_5y5y (2.13%) en lugar de lo contrario — es decir, un CPI/PCE que confirme la visión de los hogares: eso movería el régimen a STAGFLATION y rompería la tesis de equity, salvo la pata de GLD.",
+    "Escalada en Medio Oriente a partir del incidente reportado por AP (F-16 derribado por targeting incorrecto): shock de oferta de crudo que reactivaría breakevens y reforzaría el sesgo stagflacionario."
+  ],
+  "alertas": [
+    "DIVERGENCIA CRÍTICA DE INFLACIÓN: michigan_inflation_exp en 4.7% (FRED:MICH) vs breakeven_5y5y en 2.13% (FRED:T5YIFR). Brecha de ~257bp entre la percepción de hogares y el precio de mercado. Además el dato de Michigan tiene 67 días (octubre) — su utilidad como señal actual es limitada.",
+    "TASA REAL EXTREMA: tips_yield_10y en 2.90% (FRED:DFII10) es un nivel de restricción monetaria severa que no es compatible indefinidamente con un régimen clasificado como GOLDILOCKS. Es la fisura más grande en el score de régimen de 0 señales de riesgo.",
+    "DESINCRONIZACIÓN VOL vs CRÉDITO: vix en 23.26 (yfinance:^VIX) elevado mientras hy_spread se mantiene en 3.55%. El equity está pagando por un riesgo que el crédito no reconoce — típicamente concentración AI, consistente con los headlines de rotación de Oracle/Nvidia.",
+    "BEAR STEEPENING: la yield_curve se normalizó a +0.78% (calculado:10Y-3M) pero vía suba del tramo largo (yield_10y 5.01%), no vía baja del corto (yield_3m 4.23%). Esto señala prima de término/oferta fiscal, no mejora de expectativas — es una normalización de peor calidad.",
+    "USD/JPY en 160.30 (yfinance:USDJPY=X): zona históricamente asociada a riesgo de intervención verbal o efectiva. Es el single point of failure de la liquidez global.",
+    "RIESGO ESTRUCTURAL DE MICROESTRUCTURA: el lanzamiento de trading overnight en bolsas de EE.UU. (AP News) implica ventanas de liquidez delgada donde gaps y stop-outs pueden amplificarse. Ajustar tamaño de posiciones apalancadas."
+  ],
+  "datos_insuficientes": [
+    "jobless_claims (FRED:ICSA): es_fresco=false, 9 días de antigüedad (publicación 2026-11-28). Reduce la confianza en la lectura en tiempo real del mercado laboral — es el indicador de mayor frecuencia y está rancio.",
+    "cpi (FRED:CPIAUCSL, 337.476) y pce_core (FRED:PCEPILFE, 131.312): ambos con fecha de publicación 2026-10-01 y 67 días de antigüedad. Además son niveles de índice, no variaciones interanuales, por lo que no puedo derivar momentum inflacionario actual sin inventar un cálculo.",
+    "michigan_inflation_exp (FRED:MICH, 4.7%): 67 días de antigüedad — la divergencia con el breakeven podría haberse cerrado parcialmente sin que lo veamos.",
+    "No hay ningún dato de petróleo/energía en el JSON: la señal USO queda sin fundamento cuantitativo (convicción insuficiente, 2/10).",
+    "No hay datos de posicionamiento, flujos, earnings ni estructura temporal del VIX: la señal sobre QQQ se apoya en tasas reales y headlines, no en medidas directas de posicionamiento en AI.",
+    "No hay yield_2y ni tasa de política: no puedo evaluar con precisión cuánto easing/tightening está descontado para la próxima reunión."
+  ],
+  "eventos_clave": [
+    "[CNBC] 'No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says' — Quita la cola izquierda extrema (sin cargos imputados) pero mantiene el overhang regulatorio sobre el mayor peso del índice. Impacto directo en QQQ (644.16, yfinance) y es parte de por qué vix está en 23.26 mientras hy_spread permanece en 3.55%: el riesgo es idiosincrático-tech, no sistémico-crediticio. Refuerza la señal NEUTRAL en QQQ frente a LONG en SPY.",
+    "[Yahoo Finance] 'The bubble is not bursting, it's deflating: Wall Street strategists weigh in on a volatile AI trade' — Describe exactamente el patrón que vemos en los datos: desinflado ordenado del múltiplo (vix 23.26 elevado) sin contagio al funding (hy_spread 3.55%). Mientras el crédito no se mueva, esto es rotación y no fin de ciclo; es el argumento central para mantener el LONG SPY con tamaño reducido en lugar de ir short.",
+    "[Benzinga] 'Oracle Stock Edges Toward a Death Cross: Will Earnings Help to Turn the Tide?' — Confirmación técnica de la rotación fuera de capex AI en un nombre de alta duración. Con tips_yield_10y en 2.90% (FRED:DFII10), los nombres de flujos lejanos son los primeros en romperse; es el caso de estudio del mecanismo que justifica infraponderar QQQ vs SPY.",
+    "[Associated Press] 'F-16 crashed in the Mideast after incorrect targeting by another US aircraft' — Riesgo geopolítico latente con transmisión directa vía crudo. No puedo cuantificarlo (no hay datos de energía en el JSON), pero es un invalidador explícito: un shock de oferta reactivaría breakeven_5y5y desde 2.13% y validaría la lectura de michigan_inflation_exp (4.7%), virando el régimen hacia STAGFLATION.",
+    "[Associated Press] 'US stock markets to launch overnight trading late Sunday' — Cambio de microestructura de mercado. Extiende el horario a sesiones de liquidez delgada dirigidas a inversores extranjeros. Riesgo operativo concreto: mayor probabilidad de gaps en SPY/QQQ fuera de horario tradicional y potencial amplificación de cualquier evento en USD/JPY (160.30), que cotiza 24h, hacia el equity americano."
+  ],
+  "confianza_general": 58,
+  "metadata": {
+    "timestamp": "2026-12-07T23:58:26.165515",
+    "datos_usados": 24,
+    "datos_totales": 25,
+    "validacion_ok": true
+  }
+}
