@@ -1,0 +1,88 @@
+{
+  "fecha": "2026-12-08",
+  "regimen": {
+    "clasificacion": "REFLACION",
+    "confianza": 62,
+    "razonamiento": "Discrepo parcialmente del régimen pre-calculado (GOLDILOCKS). El lado de crecimiento sí es sólido: unemployment 4.0% (FRED:UNRATE, 37d), sahm_rule en -0.03 (FRED:SAHMREALTIME) — lejos del umbral recesivo de 0.50 — y jobless_claims 181.000 (FRED:ICSA) aunque con 10 días de antigüedad y es_fresco=false. El crédito no muestra estrés: hy_spread 3.63% (FRED:BAMLH0A0HYM2), nivel históricamente tight, y la curva está positiva en +0.75% (calculado:10Y-3M), sin inversión. Pero el lado de inflación NO es benigno: michigan_inflation_exp 4.7% (FRED:MICH) es una expectativa de consumidor muy elevada, el yield_10y está en 5.01% (FRED:DGS10) con tips_yield_10y de 2.89% (FRED:DFII10) — un real yield extremadamente restrictivo — y el mercado está descontando una SUBA de tasas el miércoles según [CoinDesk]. Un banco central que sube tasas con desempleo en 4.0% describe reflación/sobrecalentamiento, no Goldilocks. Lo que impide llamarlo STAGFLATION es que el crecimiento y el empleo siguen firmes y el breakeven_5y5y está anclado en 2.13% (FRED:T5YIFR), es decir el mercado de bonos no valida el pánico inflacionario del consumidor. Esa divergencia 4.7% vs 2.13% es la tensión central del día y limita mi confianza a 62."
+  },
+  "senales": [
+    {
+      "activo": "TLT",
+      "direccion": "SHORT",
+      "horizonte": "MENSUAL",
+      "conviccion": 7,
+      "razonamiento": "yield_10y en 5.01% (FRED:DGS10) y yield_10y_mkt 5.004% (yfinance:^TNX) confirman el nivel en tiempo real. El real yield tips_yield_10y 2.89% (FRED:DFII10) implica que la parte larga sigue repreciando término/oferta más que inflación, porque breakeven_5y5y está contenido en 2.13% (FRED:T5YIFR). Con el mercado posicionado para un hike el miércoles ([CoinDesk]) y yield_3m en 4.26% (FRED:DTB3), la presión es a aplanar desde el lado corto o a seguir empinando por term premium — ninguno de los dos escenarios es bueno para TLT en 80.38 (yfinance:TLT). Sin señal recesiva que rescate la duración: sahm_rule -0.03.",
+      "dato_clave": "tips_yield_10y = 2.89% (FRED:DFII10)"
+    },
+    {
+      "activo": "QQQ",
+      "direccion": "SHORT",
+      "horizonte": "SEMANAL",
+      "conviccion": 6,
+      "razonamiento": "QQQ en 649.73 (yfinance:QQQ) enfrenta la peor combinación para activos de duración larga: tasa de descuento con yield_10y 5.01% (FRED:DGS10) y vix en 21.83 (yfinance:^VIX), nivel ya fuera de zona de complacencia. El catalizador idiosincrático es gobernanza en Nvidia: [Bloomberg] reporta demanda de accionistas al board por reinstalar a Jensen Huang y [Yahoo Finance] señala que la probabilidad de su salida es casi un coin flip, con el Nasdaq ya cayendo más de 1% según [MarketWatch]/[CoinDesk]. Riesgo-evento binario concentrado en el mayor peso del índice. Convicción limitada a 6 porque hy_spread 3.63% no muestra contagio sistémico.",
+      "dato_clave": "vix = 21.83 (yfinance:^VIX)"
+    },
+    {
+      "activo": "SPY",
+      "direccion": "NEUTRAL",
+      "horizonte": "SEMANAL",
+      "conviccion": 5,
+      "razonamiento": "Señales contradictorias. A favor: hy_spread 3.63% (FRED:BAMLH0A0HYM2) indica liquidez y apetito de riesgo intactos, unemployment 4.0% y sahm_rule -0.03 descartan recesión inminente, curva positiva +0.75%. En contra: SPY 724.36 (yfinance:SPY) con vix 21.83 y yield_10y 5.01% es una valuación que compite directamente con el cash a 4.26% (yield_3m). El evento Fed del miércoles es binario y no tengo dato duro de su resultado — solo el reporte de [MarketWatch]/[CoinDesk] de que el mercado se prepara para una suba. No tomo direccional hasta después del FOMC.",
+      "dato_clave": "hy_spread = 3.63% (FRED:BAMLH0A0HYM2)"
+    },
+    {
+      "activo": "GLD",
+      "direccion": "LONG",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 6,
+      "razonamiento": "Anomalía notable: GLD en 344.61 (yfinance:GLD) se sostiene en zona alta PESE a un real yield de 2.89% (tips_yield_10y), que históricamente debería aplastar al oro. Cuando el oro ignora un real yield de casi 3%, la demanda marginal no es financiera sino estructural (reservas de bancos centrales / cobertura de debasement). Con michigan_inflation_exp en 4.7% (FRED:MICH) y un DXY en 104.74 (yfinance:DX-Y.NYB) que no está en extremo de fortaleza, mantengo sesgo largo como cobertura del escenario en que la Fed no logra anclar expectativas. Convicción 6 y no más: si el real yield sube de 2.89%, la tesis se tensiona rápido.",
+      "dato_clave": "gold = 344.61 con tips_yield_10y = 2.89% (divergencia)"
+    },
+    {
+      "activo": "DXY",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "DXY en 104.74 (yfinance:DX-Y.NYB) con yield_3m 4.26% (FRED:DTB3) y expectativa de hike el miércoles ([CoinDesk]) sostiene el diferencial de tasas a favor del dólar. EURUSD en 1.0867 (yfinance:EURUSD=X) y usdjpy en 160.75 (yfinance:USDJPY=X) confirman la presión. El riesgo asimétrico es el yen: 160.75 es zona donde históricamente aparece intervención/retórica del MoF japonés, y un unwind del carry sería un shock de volatilidad global. Por eso no subo la convicción más allá de 6 y prefiero expresar largo USD contra EUR, no contra JPY.",
+      "dato_clave": "usdjpy = 160.754 (yfinance:USDJPY=X)"
+    }
+  ],
+  "tesis_principal": "El sistema clasifica el día como GOLDILOCKS con 0 señales de riesgo y 0 de inflación, y entiendo por qué: el crédito está tight con hy_spread en 3.63% (FRED:BAMLH0A0HYM2), el empleo es sólido con unemployment 4.0% (FRED:UNRATE) y sahm_rule en -0.03 (FRED:SAHMREALTIME), los jobless_claims en 181.000 (FRED:ICSA, es_fresco=false, 10 días) son bajos, y la curva 10Y-3M está positiva en +0.75% (calculado). Pero una lectura literal de esos umbrales ignora el hecho más importante del tablero: el yield_10y está en 5.01% (FRED:DGS10, confirmado por yield_10y_mkt 5.004% en yfinance:^TNX) con un real yield tips_yield_10y de 2.89% (FRED:DFII10). Un costo real del dinero cercano al 3% a diez años no es Goldilocks: es una política monetaria y un term premium que están apretando activamente la economía. Y el mercado, según [MarketWatch] y [CoinDesk], se prepara para una SUBA de tasas el miércoles. Una Fed que sube con desempleo en 4.0% solo tiene una justificación: inflación. Por eso reclasifico el régimen como REFLACIÓN.\n\nLa tensión analítica del día está entre dos medidas de inflación que se contradicen: michigan_inflation_exp en 4.7% (FRED:MICH, publicado 2026-10-01, 68 días de antigüedad) versus breakeven_5y5y en 2.13% (FRED:T5YIFR, de ayer). El consumidor espera inflación alta; el mercado de bonos dice que la Fed va a ganar la pelea. Históricamente el breakeven es la señal superior, pero es exactamente ese 2.13% anclado lo que le da a la Fed permiso para subir sin temor a romper algo — es decir, la señal 'benigna' es la que habilita el ajuste restrictivo. No puedo calcular inflación interanual con lo que tengo: cpi 337.476 y pce_core 131.312 son niveles de índice al 2026-10-01 sin serie histórica en el JSON, así que cualquier afirmación sobre la tasa de inflación actual sería inventada. Convicción insuficiente en ese eje específico.\n\nEn activos, esto se traduce en: corto duración (TLT 80.38, yfinance:TLT) porque no hay ni señal recesiva ni expectativa de corte que la rescate; corto táctico en QQQ 649.73 (yfinance:QQQ) por la combinación de tasa de descuento al 5.01% más riesgo de gobernanza concentrado en Nvidia — [Bloomberg] reporta una demanda de accionistas contra el board por reinstalar a Jensen Huang tras las revelaciones, y [Yahoo Finance] pone sus odds de salida casi en 50/50 ante un deadline de filing; neutral en SPY 724.36 (yfinance:SPY) porque el crédito tight y el empleo firme compensan la valuación; y largo oro con GLD en 344.61 (yfinance:GLD), que resiste de forma anómala un real yield de 2.89%. En FX, DXY 104.74 y EURUSD 1.0867 apoyan el largo dólar por diferencial, pero el verdadero cisne es usdjpy en 160.754 (yfinance:USDJPY=X): a ese nivel el carry trade global está estirado, y con vix ya en 21.83 (yfinance:^VIX) un unwind del yen sería el mecanismo por el cual un mercado de crédito aparentemente sano se convierte en un evento de liquidez en 48 horas. El hy_spread en 3.63% no te avisa antes; se mueve después.",
+  "invalidadores": [
+    "Que la Fed NO suba el miércoles o entregue un guidance dovish: colapsaría la tesis short TLT y short QQQ, y revertiría el largo DXY. El reporte de [CoinDesk] de que el mercado 'se prepara para un hike' es expectativa, no dato confirmado en el JSON.",
+    "Que hy_spread (hoy 3.63%, FRED:BAMLH0A0HYM2) se amplíe por encima de ~4.50-5.00%: invalidaría el neutral en SPY y convertiría el short QQQ en short índice amplio, además de forzar un largo TLT por flight-to-quality.",
+    "Intervención del MoF/BoJ con usdjpy en 160.754 (yfinance:USDJPY=X) o una suba sorpresiva del BoJ: un unwind del carry rompe simultáneamente el largo DXY, el short QQQ (por la vía de un spike de vix) y la correlación de GLD. Es el riesgo de mayor convexidad del tablero.",
+    "Que el real yield tips_yield_10y (2.89%, FRED:DFII10) suba otros 30-40bp: invalida el largo GLD, que hoy se sostiene en 344.61 a pesar de ese nivel y no gracias a él.",
+    "Que sahm_rule (-0.03) salte hacia 0.50 o que jobless_claims superen ~250k en las próximas publicaciones: el régimen pasaría de REFLACIÓN a DESACELERACIÓN y habría que invertir la señal de duración por completo. El dato de claims ya está rancio (es_fresco=false, 10 días)."
+  ],
+  "alertas": [
+    "DIVERGENCIA CRÍTICA: michigan_inflation_exp 4.7% (FRED:MICH) vs breakeven_5y5y 2.13% (FRED:T5YIFR). Gap de ~257bp entre expectativa del consumidor y precio de mercado. Una de las dos está muy equivocada y la resolución mueve toda la curva.",
+    "ANOMALÍA ORO/REAL YIELD: GLD 344.61 sostenido con tips_yield_10y en 2.89%. La relación histórica inversa está rota — señal de demanda no financiera (reservas oficiales / cobertura soberana) que conviene monitorear.",
+    "USDJPY 160.754: zona de riesgo de intervención. Con vix ya en 21.83, el sistema tiene menos colchón para absorber un unwind de carry que lo que sugiere el hy_spread de 3.63%.",
+    "El régimen pre-calculado reporta 0 señales de inflación y 0 de riesgo, pero yield_10y 5.01% + real yield 2.89% + expectativa de hike son incompatibles con esa lectura. Posible falso negativo del clasificador por umbrales que no incorporan el nivel de tasas reales.",
+    "RIESGO IDIOSINCRÁTICO CONCENTRADO: [Bloomberg] reporta litigio de accionistas contra el board de Nvidia y [Yahoo Finance] sitúa la probabilidad de salida de Huang cerca del 50%. Para QQQ en 649.73 esto es riesgo de un solo nombre con peso sistémico.",
+    "ESTRUCTURAL: [NBC News] reporta inicio de trading 23 horas/día, 5 días/semana en mercados US. Menor profundidad de liquidez en horario nocturno puede amplificar gaps en eventos macro — relevante con el FOMC del miércoles."
+  ],
+  "datos_insuficientes": [
+    "jobless_claims (FRED:ICSA): es_fresco=false, 10 días de antigüedad, valor 181.000. Reduzco su peso en la evaluación del momentum del mercado laboral.",
+    "cpi (337.476) y pce_core (131.312): son niveles de índice al 2026-10-01 (68 días). Sin serie histórica en el JSON no puedo calcular variación interanual ni mensual — no hago ninguna afirmación sobre la tasa de inflación actual. Convicción insuficiente en ese eje.",
+    "michigan_inflation_exp (4.7%): publicado 2026-10-01, 68 días. Aunque marcado es_fresco=true, es un dato de hace más de dos meses; el 4.7% puede no reflejar la expectativa actual.",
+    "No hay dato de la decisión ni del dot plot de la Fed en el JSON — la expectativa de hike proviene exclusivamente de prensa ([MarketWatch], [CoinDesk]), no de un indicador verificable.",
+    "No hay precio de USO/petróleo en el JSON, por lo que no emito señal sobre energía pese a ser central en un régimen reflacionario.",
+    "No hay datos de PMI, ISM ni ventas minoristas para confirmar el lado 'crecimiento' del cuadrante más allá del empleo."
+  ],
+  "eventos_clave": [
+    "[CoinDesk] 'Markets are bracing for a Fed rate hike on Wednesday, with the Nasdaq down more than 1%' — Es el evento dominante de la semana. Valida el reclasificar el régimen de GOLDILOCKS a REFLACIÓN: una Fed que sube con unemployment en 4.0% (FRED:UNRATE) está combatiendo inflación, no desempleo. Refuerza short TLT (80.38) y largo DXY (104.74).",
+    "[MarketWatch] 'Dow off nearly 300 points, S&P 500 and Nasdaq lower as selloff in Nvidia, Tesla stocks hurt tech' — Explica por qué vix está en 21.83 (yfinance:^VIX) pese a que hy_spread sigue tight en 3.63%: el estrés es de equity/posicionamiento, no todavía de crédito. Sostiene el short QQQ táctico semanal.",
+    "[Bloomberg] 'Nvidia Board Sued by Investor for Rehiring Huang After Affairs' — Riesgo de gobernanza en el mayor peso de QQQ (649.73). Un conflicto de board en el nombre que lideró el ciclo AI puede forzar desapalancamiento en el trade más concurrido del mercado, independientemente del macro.",
+    "[Yahoo Finance] 'Jensen Huang's odds of exiting Nvidia again are nearly a coin flip as a key Nvidia filing deadline looms' — Evento binario con fecha. Convierte al short QQQ en una posición de horizonte semanal con stop ajustado, no en una tesis estructural.",
+    "[NBC News] 'Wall Street begins trading 23 hours a day, 5 days a week' — Cambio de microestructura. Con el FOMC del miércoles y usdjpy en 160.754, el riesgo de gaps y de ejecución en horarios de baja liquidez aumenta materialmente para cualquier posición direccional apalancada."
+  ],
+  "confianza_general": 61,
+  "metadata": {
+    "timestamp": "2026-12-08T22:01:46.315606",
+    "datos_usados": 24,
+    "datos_totales": 25,
+    "validacion_ok": true
+  }
+}
