@@ -1,0 +1,85 @@
+{
+  "fecha": "2026-12-11",
+  "regimen_macro_aplicado": "REFLACION",
+  "contexto_tecnico_global": "El mercado esta en modo defensivo: VIX spot 26.23 por encima del VIX 3M 25.83 (vix_term_struct = BACKWARDATION), lo que indica stress agudo y obliga a recortar exposicion risk-on. El VRP esta en -35.65, profundamente negativo: la volatilidad realizada supera a la implicita, senal bearish para equities y confirmacion de que el mercado esta pagando de menos por el seguro relativo al movimiento efectivo. En options flow, el VIX 9D (28.34) cotiza 2.50 puntos POR ENCIMA del VIX 6M (25.84), es decir spread negativo (<0) = backwardation completa a lo largo de todo el espectro temporal, con el miedo inmediato dominando al estructural; en paralelo el VIX IV percentile (1-year) esta en 94.1, historicamente muy alto (fear elevado, zona contrarian en el limite). La divergencia clave: el breadth muestra 70.0% de nombres sobre su 200DMA (pct_sobre_200), condicion de mercado amplio, pero SPY (-4.04% vs dma200) y QQQ (-7.66% vs dma200) estan ambos BAJO_DMA; eso significa que la debilidad esta concentrada en los pesos pesados del indice mientras la mediana del mercado aguanta, patron tipico de rotacion hacia real assets consistente con el regimen REFLACION.",
+  "senales": [
+    {
+      "activo": "USO",
+      "direccion": "LONG",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 8,
+      "razonamiento": "Unico activo con setup completo: precio 136.33 SOBRE_DMA (+2.45% vs dma200 de 133.07), momentum_12m de +93.27% y momentum_ajust de 1.81, por encima del umbral de 1.5 de Barroso & Santa-Clara que define momentum fuerte con alta conviccion. La contra es la vol_12m de 51.53, la mas alta del panel, lo que exige sizing reducido por unidad de riesgo.",
+      "indicador_clave": "momentum_ajust 1.81 con cruce SOBRE_DMA",
+      "interaccion_macro": "REFLACION es el regimen donde commodity momentum es la estrategia preferida (Cooper et al. 2004 condicionado por regimen). La senal se mantiene a tamano completo del presupuesto de riesgo asignado a commodities, aunque la BACKWARDATION del VIX y el VRP -35.65 justifican entrar escalonado y no de una sola vez."
+    },
+    {
+      "activo": "DXY",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 7,
+      "razonamiento": "Precio 105.64 SOBRE_DMA, +5.14% sobre su dma200 de 100.48, con momentum_12m de +6.94% y vol_12m baja de 5.32, lo que da un momentum_ajust de 1.305. Esta en la banda 0.5-1.5 (ambigua alta) pero muy cerca del umbral fuerte, y la baja volatilidad hace la tendencia mas confiable que la de cualquier otro activo del panel.",
+      "indicador_clave": "momentum_ajust 1.305 con vol_12m de solo 5.32",
+      "interaccion_macro": "Dolar fuerte en REFLACION es inusual y actua como contrapeso: el long DXY funciona como hedge natural del long USO y explica parcialmente la destruccion de GLD. No sobredimensionar: si el dolar sigue firme, el momentum de commodities enfrenta un techo."
+    },
+    {
+      "activo": "SPY",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "Regla universal de Tudor Jones: precio 703.50 BAJO_DMA (-4.04% vs dma200 de 733.13) = zona prohibida para LONG, sin excepciones. Pero el momentum_ajust de 0.222 (momentum_12m +3.42% / vol_12m 15.38) esta en la banda ambigua -0.5 a +1.5, por lo que tampoco habilita SHORT. El breadth de 70.0% sobre 200DMA sostiene al mercado por debajo de la superficie.",
+      "indicador_clave": "cruce_dma = BAJO_DMA con momentum_ajust neutro (0.222)",
+      "interaccion_macro": "En REFLACION el equity momentum generico no es la pata preferida del libro; el capital rota a commodities y carry. Mantener flat en indice y expresar el riesgo via USO."
+    },
+    {
+      "activo": "QQQ",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 5,
+      "razonamiento": "El mas debil del complejo equity: -7.66% BAJO_DMA (632.60 vs dma200 685.10), casi el doble de deterioro que SPY. El momentum_ajust es 0.053 (momentum_12m +1.27% sobre vol_12m 23.96), practicamente cero, lo que no alcanza el umbral de -0.5 para habilitar SHORT estructural. Sesgo bajista pero sin senal accionable.",
+      "indicador_clave": "pct_sobre_dma -7.66% con momentum_ajust colapsado a 0.053",
+      "interaccion_macro": "REFLACION penaliza duracion de earnings: tasas e inflacion al alza comprimen multiplos de crecimiento. El sesgo es bajista pero el VIX IV percentile de 94.1 advierte que shortear tech con el miedo ya en percentil 94 es entrar tarde."
+    },
+    {
+      "activo": "GLD",
+      "direccion": "NEUTRAL",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 6,
+      "razonamiento": "Tendencia rota de forma severa: 338.14 contra dma200 de 397.63, -14.96% BAJO_DMA, la mayor desviacion negativa del panel, con momentum_12m de -13.09%. El momentum_ajust de -0.435 queda apenas por encima del umbral de -0.5, por lo que tecnicamente es NEUTRAL y no SHORT, ademas la vol_12m de 30.05 hace caro operar en contra de una extension de -15%.",
+      "indicador_clave": "pct_sobre_dma -14.96% (sobreextension bajista) vs momentum_ajust -0.435 (zona ambigua)",
+      "interaccion_macro": "Conflicto explicito: REFLACION normalmente favorece real assets, pero el oro no lo esta confirmando y el DXY en +5.14% sobre su 200DMA explica la presion. La regla de 200DMA manda sobre la narrativa macro: no se compra oro bajo su media de 200 dias por mas reflacionario que sea el regimen. Expresar real assets via USO, no via GLD."
+    },
+    {
+      "activo": "TLT",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "Precio 81.55 practicamente clavado en su dma200 de 81.97 (-0.51%, BAJO_DMA pero marginal), con momentum_12m de -3.27% y vol_12m 9.98, dando momentum_ajust de -0.328: zona ambigua. Es un filo de cuchillo tecnico, cualquier senal direccional aqui es ruido.",
+      "indicador_clave": "pct_sobre_dma -0.51% (cruce al filo) con momentum_ajust -0.328",
+      "interaccion_macro": "REFLACION es estructuralmente bearish duracion (crecimiento e inflacion al alza), lo que inclina el sesgo a SHORT, pero la proximidad extrema a la 200DMA no da punto de entrada con riesgo definido. Esperar confirmacion de cruce bajista limpio."
+    }
+  ],
+  "alertas_tecnicas": [
+    "BACKWARDATION COMPLETA DE LA CURVA VIX: spot 26.23 > 3M 25.83 y VIX 9D 28.34 > VIX 6M 25.84 (spread -2.50). Stress en todo el espectro temporal, no solo un evento puntual. Protocolo: reducir risk-on agregado.",
+    "VIX IV percentile en 94.1 (percentil anual muy alto) simultaneo con VRP de -35.65. La combinacion es inusual: el miedo ya esta caro en terminos absolutos pero la vol realizada igual lo supera. Shortear volatilidad aqui es peligroso; comprar panico tambien lo es hasta que el VRP se de vuelta a positivo.",
+    "DIVERGENCIA BREADTH vs INDICE: 70.0% de nombres sobre su 200DMA mientras SPY (-4.04%) y QQQ (-7.66%) estan bajo la suya. La debilidad esta concentrada en mega-caps; el mercado medio aguanta. Esto es rotacion, no liquidacion generalizada.",
+    "GLD sobreextendido a la baja: -14.96% bajo su 200DMA con vol_12m de 30.05. Riesgo de rebote tecnico violento contra cualquier short; por eso la senal es NEUTRAL y no SHORT.",
+    "USO con momentum_12m de +93.27% y vol_12m de 51.53: momentum parabolico. Barroso & Santa-Clara advierten precisamente sobre el crash risk del momentum en estados de vol alta. Es LONG, pero con sizing escalado por volatilidad, no nominal.",
+    "DXY LONG (+5.14% sobre 200DMA) y USO LONG (+2.45%) coexistiendo es una combinacion historicamente tensa. Si el dolar acelera, el trade de crudo es el primero en sufrir.",
+    "TLT a -0.51% de su 200DMA: cruce potencialmente inminente en cualquier direccion. Monitorear para confirmacion del regimen REFLACION."
+  ],
+  "invalidadores_tecnicos": [
+    "USO cierra BAJO su dma200 de 133.07: se elimina el unico LONG de alta conviccion del libro y colapsa la tesis de commodity momentum del regimen REFLACION.",
+    "DXY pierde los 100.48 (dma200) o el momentum_ajust cae por debajo de 0.5: se invalida el long dolar y obliga a reevaluar GLD al alza.",
+    "SPY recupera y cierra sostenidamente SOBRE los 733.13 (dma200) formando CRUCE_ALCISTA: la senal NEUTRAL de equity pasa a habilitada para LONG y el libro debe reponderar hacia riesgo.",
+    "VIX term structure vuelve a CONTANGO_NORMAL (spot < 3M y VIX 9D < VIX 6M) junto con VRP girando a positivo: se levanta la restriccion de risk-on y se puede subir sizing en todas las senales direccionales.",
+    "Breadth cae por debajo de 30% desde el 70.0% actual: la divergencia se resuelve a la baja, el mercado pasa a oversold masivo y todas las senales NEUTRAL de equity deben revisarse como SHORT tactico (o contrarian buy solo si el regimen migra a DESACELERACION).",
+    "GLD recupera su dma200 de 397.63 con momentum_ajust girando sobre +0.5: se reactiva el real-asset trade completo propio de REFLACION y se agrega exposicion a metales."
+  ],
+  "confianza_general": 64,
+  "metadata": {
+    "timestamp": "2026-12-11T03:44:54.227288",
+    "modelo": "claude-opus-5",
+    "activos_analizados": 6,
+    "regimen_macro": "REFLACION"
+  }
+}
