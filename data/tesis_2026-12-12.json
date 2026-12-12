@@ -1,0 +1,92 @@
+{
+  "fecha": "2026-12-12",
+  "regimen": {
+    "clasificacion": "GOLDILOCKS",
+    "confianza": 55,
+    "razonamiento": "El bloque de crecimiento es inequívocamente sólido: jobless_claims en 193.000 (FRED:ICSA, 7 días), unemployment en 4.0% (FRED:UNRATE) y sahm_rule en -0.03 (FRED:SAHMREALTIME), es decir sin ninguna señal de recesión incipiente. El crédito confirma: hy_spread en 3.76% (FRED:BAMLH0A0HYM2) es un nivel de expansión, no de stress. La curva está positiva en +0.68% (calculado:10Y-3M, 0 días), consistente con el fin de la inversión y un ciclo todavía vivo. Las expectativas de inflación de mercado están ancladas: breakeven_5y5y en 2.09% (FRED:T5YIFR). Eso valida la etiqueta GOLDILOCKS del régimen pre-calculado. PERO bajo la confianza a 55 por tres contradicciones: (1) tips_yield_10y en 2.80% (FRED:DFII10) es un nivel de tasa real extremadamente restrictivo, incompatible con un Goldilocks estable; (2) michigan_inflation_exp en 4.7% (FRED:MICH, publicado 2026-10-01, 72 días de antigüedad — dato válido pero rezagado) muestra expectativas del consumidor muy por encima del breakeven de mercado, una divergencia que normalmente precede a regímenes de STAGFLATION; (3) vix en 23.25 (yfinance:^VIX) no es un nivel de Goldilocks — es un mercado con miedo. Las noticias explican la divergencia: Bloomberg reporta un selloff por 'AI funding concerns and prospects for further Federal Reserve tightening', y Trump atacando públicamente a la Fed por subir tasas. Un régimen macro benigno con política monetaria endureciéndose es exactamente donde Goldilocks se rompe."
+  },
+  "senales": [
+    {
+      "activo": "QQQ",
+      "direccion": "SHORT",
+      "horizonte": "SEMANAL",
+      "conviccion": 6,
+      "razonamiento": "QQQ en 640.57 (yfinance:QQQ) enfrenta el peor combo posible para activos de duración larga en equity: tips_yield_10y en 2.80% (FRED:DFII10) comprime múltiplos de forma mecánica, y el catalizador idiosincrático de la tesis AI se está deteriorando — Bloomberg reporta que la red eléctrica de Texas pospone 18 proyectos de AI en una auditoría mandada por Abbott, y que las acciones asiáticas caen por 'AI funding concerns'. vix en 23.25 (yfinance:^VIX) confirma que el mercado ya está pagando por protección. La convicción no es mayor porque el macro subyacente (claims 193k, hy_spread 3.76) no valida un colapso: esto es una corrección de valuación/narrativa, no de ciclo, y el carry trade sigue financiando (usdjpy 161.56).",
+      "dato_clave": "tips_yield_10y = 2.80% (FRED:DFII10)"
+    },
+    {
+      "activo": "SPY",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 5,
+      "razonamiento": "SPY en 705.29 (yfinance:SPY) está atrapado entre un macro bueno y un descuento malo. A favor: hy_spread en 3.76% (FRED:BAMLH0A0HYM2) no muestra ningún deterioro de crédito, jobless_claims en 193.000 (FRED:ICSA) y unemployment 4.0% (FRED:UNRATE) sostienen las ganancias, y Costco batió estimaciones (Investor's Business Daily) señalando consumo intacto. En contra: vix 23.25 y la amenaza de más tightening de la Fed con tasas reales en 2.80%. Sin una señal direccional dominante, convicción insuficiente para tomar lado; preferible expresar el view vía el spread SPY-vs-QQQ (largo value/equal-weight implícito, corto growth) que vía beta direccional.",
+      "dato_clave": "hy_spread = 3.76% (FRED:BAMLH0A0HYM2)"
+    },
+    {
+      "activo": "DXY",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 7,
+      "razonamiento": "dxy en 105.49 (yfinance:DX-Y.NYB) con yield_3m en 4.25% (FRED:DTB3) y yield_10y en 4.93% (FRED:DGS10) ofrece el carry nominal y real más alto del G10. Bloomberg titula explícitamente 'Dollar Jumps' por expectativas de más tightening de la Fed. eurusd en 1.0762 (yfinance:EURUSD=X) y usdjpy en 161.56 (yfinance:USDJPY=X) confirman la fortaleza generalizada. El riesgo principal es político, no macro: el ataque de Trump a la Fed ('insane', Yahoo Finance) introduce una prima de independencia del banco central que puede golpear al dólar si escala. Convicción 7 porque la señal de tasas es clara y los datos son frescos (1 día).",
+      "dato_clave": "usdjpy = 161.56 (yfinance:USDJPY=X)"
+    },
+    {
+      "activo": "TLT",
+      "direccion": "LONG",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 5,
+      "razonamiento": "TLT en 81.78 (yfinance:TLT) descuenta un escenario de tasas altas por mucho tiempo. Con tips_yield_10y en 2.80% (FRED:DFII10) y breakeven_5y5y anclado en 2.09% (FRED:T5YIFR), el bono largo ofrece una tasa real históricamente atractiva. Bloomberg ya reporta que 'bonds rallied on haven demand' en la sesión asiática, y la curva en +0.68% (calculado:10Y-3M) dejó de empinar desde el lado equivocado. Riesgo asimétrico: si el equity sigue cayendo por el shock de AI, TLT es el hedge natural. Convicción limitada a 5 porque la Fed está subiendo tasas según las noticias, michigan_inflation_exp en 4.7% (FRED:MICH, 72 días) sugiere que las expectativas del consumidor no están ancladas, y yield_10y_mkt en 4.883% (yfinance:^TNX) vs yield_10y 4.93% (FRED:DGS10) muestra un movimiento de solo ~5bp — el rally de refugio es todavía marginal.",
+      "dato_clave": "tips_yield_10y = 2.80% (FRED:DFII10)"
+    },
+    {
+      "activo": "GLD",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 4,
+      "razonamiento": "GLD en 340.79 (yfinance:GLD) enfrenta señales contradictorias que impiden convicción alta. En contra: tasas reales en 2.80% (tips_yield_10y, FRED:DFII10) son el peor entorno de costo de oportunidad para un activo sin rendimiento, y dxy en 105.49 (yfinance:DX-Y.NYB) presiona a la baja. A favor: vix 23.25 (yfinance:^VIX) y el conflicto abierto Trump-Fed (Yahoo Finance) que erosiona la credibilidad institucional, más michigan_inflation_exp en 4.7% (FRED:MICH). Que el oro se sostenga en estos niveles con tasas reales en 2.80% es en sí mismo una anomalía alcista estructural, pero no hay catalizador táctico claro. Convicción insuficiente para direccional.",
+      "dato_clave": "tips_yield_10y = 2.80% vs GLD sostenido en 340.79"
+    }
+  ],
+  "tesis_principal": "El régimen de hoy es un GOLDILOCKS con una grieta en el cimiento. El lado del crecimiento no admite discusión: jobless_claims en 193.000 (FRED:ICSA) es un nivel de pleno empleo histórico, unemployment en 4.0% (FRED:UNRATE), sahm_rule en -0.03 (FRED:SAHMREALTIME) — ni rastro de la regla de recesión — y hy_spread en 3.76% (FRED:BAMLH0A0HYM2) confirma que el mercado de crédito, el canario más confiable, no detecta nada. La curva se normalizó a +0.68% (calculado:10Y-3M, 0 días de antigüedad). Las expectativas de inflación de mercado están ancladas en 2.09% (breakeven_5y5y, FRED:T5YIFR). Sobre el papel, este es el cuadrante de Dalio de crecimiento alto / inflación contenida, el mejor del mundo para activos de riesgo.\n\nLa grieta está en el precio del dinero. tips_yield_10y en 2.80% (FRED:DFII10) es una tasa real punitiva: con yield_10y en 4.93% (FRED:DGS10) y yield_3m en 4.25% (FRED:DTB3), la Fed está aplicando freno sobre una economía que ya no se está desacelerando. Y según Bloomberg, el mercado está descontando 'further Federal Reserve tightening' — el presidente Trump atacó públicamente a la Fed llamando a su política de tasas 'insane' (Yahoo Finance), lo que confirma que las subas son reales y no una proyección. Esto resuelve la divergencia central del día: ¿por qué vix está en 23.25 (yfinance:^VIX) si el macro es benigno? Porque el shock no viene del ciclo, viene de la tasa de descuento y del desarme de una narrativa de valuación. El gatillo es AI: Bloomberg reporta que Texas pospuso 18 proyectos de AI en una auditoría y que las acciones asiáticas se desplomaron por preocupaciones de financiamiento de AI. QQQ en 640.57 (yfinance:QQQ) es el epicentro; SPY en 705.29 (yfinance:SPY) es el daño colateral. Es una compresión de múltiplos, no una contracción de ganancias — y esa distinción define el posicionamiento: corto duración-equity, no corto beta.\n\nEn divisas, el diferencial de tasas manda. dxy en 105.49 (yfinance:DX-Y.NYB), eurusd en 1.0762 (yfinance:EURUSD=X) y sobre todo usdjpy en 161.56 (yfinance:USDJPY=X) dibujan un carry trade yen todavía plenamente operativo y financiando riesgo global. Esta es la vulnerabilidad sistémica número uno de la tesis: el nivel de 161.56 es el mismo tipo de extremo que, al revertirse de golpe, produjo el desarme de agosto 2024. Mientras el yen esté débil, el selloff de AI se mantiene contenido y local; si el yen se aprecia violentamente, el selloff se vuelve de liquidez y correlacionado. En emergentes, usdcny en 6.6762 (yfinance:USDCNY=X, 0 días) muestra un yuan notablemente fuerte que contrasta con el dólar firme contra el G10, usdmxn exactamente en 20.00 (yfinance:USDMXN=X) y usdbrl en 5.7755 (yfinance:USDBRL=X) — sin señales de stress de financiamiento EM, lo que refuerza que esto no es todavía un evento macro. La advertencia que no puedo ignorar: michigan_inflation_exp en 4.7% (FRED:MICH, publicado 2026-10-01, 72 días de antigüedad) contra un breakeven_5y5y de 2.09% es una brecha de 261bp entre lo que espera el consumidor y lo que descuenta el mercado. Si la Fed está subiendo tasas, es porque mira el primer número. Ese es el camino desde GOLDILOCKS hacia STAGFLATION, y por eso la confianza en el régimen es 55 y no 85.",
+  "invalidadores": [
+    "USD/JPY rompiendo por debajo de ~155 desde 161.56 (yfinance:USDJPY=X) en menos de dos semanas: sería desarme de carry trade y convertiría la corrección de AI en un evento de liquidez global correlacionado — invalida el short QQQ táctico (pasaría a ser corto todo) y mata el long DXY.",
+    "hy_spread saliendo de 3.76% hacia >4.75% (FRED:BAMLH0A0HYM2): el crédito es el árbitro del régimen. Si se amplía, GOLDILOCKS se cae y la clasificación pasa a DESACELERACION, invalidando cualquier exposición larga a equity y reforzando fuertemente el long TLT.",
+    "Jobless claims saltando sustancialmente por encima de 193.000 (FRED:ICSA) en dos o tres semanas consecutivas, o sahm_rule cruzando desde -0.03 hacia +0.30 (FRED:SAHMREALTIME): invalida el pilar de crecimiento de toda la tesis.",
+    "breakeven_5y5y desanclándose desde 2.09% hacia >2.50% (FRED:T5YIFR), convergiendo hacia el michigan_inflation_exp de 4.7% (FRED:MICH): confirmaría STAGFLATION, invalidaría el long TLT y cambiaría GLD de NEUTRAL a LONG con convicción alta.",
+    "Una Fed que pivotea a dovish o un recorte sorpresivo bajo presión política (Trump llamando la política 'insane', Yahoo Finance): colapsaría tips_yield_10y desde 2.80% (FRED:DFII10), invalidaría el short QQQ y el long DXY de forma inmediata y violenta.",
+    "Resolución positiva del shock de AI (los 18 proyectos de Texas desbloqueados, guidance de capex reafirmado): el short QQQ en 640.57 queda sin catalizador y el rebote sería agresivo dado el VIX en 23.25."
+  ],
+  "alertas": [
+    "ANOMALÍA CENTRAL: tips_yield_10y en 2.80% (FRED:DFII10) es una tasa real restrictiva de forma extrema. Que la economía (claims 193k, unemployment 4.0%) aguante esto sin crujir es notable — o la tasa neutral subió estructuralmente, o el daño está rezagado y aún no apareció en los datos.",
+    "DIVERGENCIA DE EXPECTATIVAS: michigan_inflation_exp 4.7% (FRED:MICH) vs breakeven_5y5y 2.09% (FRED:T5YIFR) = brecha de 261bp. Consumidor y mercado de bonos viven en dos mundos distintos. Nota: el dato de Michigan tiene 72 días de antigüedad, lo que reduce su peso táctico pero no su señal estructural.",
+    "VIX en 23.25 (yfinance:^VIX) con hy_spread en 3.76% (FRED:BAMLH0A0HYM2) es una desconexión clásica equity-vs-crédito. Históricamente el crédito tiene razón, pero si el VIX se sostiene sobre 25 varios días sin que el crédito ceda, es el equity el que está anticipando algo que el crédito aún no precia.",
+    "USD/JPY en 161.56 (yfinance:USDJPY=X) es zona de riesgo de intervención/desarme. Es el single point of failure de todo el posicionamiento de riesgo global.",
+    "USD/MXN exactamente en 19.9995 (yfinance:USDMXN=X) — pegado al nivel psicológico de 20.00. Niveles redondos como imán suelen preceder movimientos de ruptura.",
+    "USD/CNY en 6.6762 (yfinance:USDCNY=X) implica un yuan fuerte simultáneo con un DXY en 105.49. Esa combinación es inusual y merece seguimiento: o hay gestión activa del fixing, o hay flujos hacia China que el consenso no está viendo.",
+    "Boeing recortando ~500 empleos (5% de su división comercial, Fox Business) — anécdota aislada por ahora, pero el tipo de dato que precede a un giro en ICSA. Monitorear si se suman más anuncios corporativos.",
+    "Riesgo regulatorio/geopolítico idiosincrático en semis: testimonio clasificado de Jensen Huang enfureciendo al House Intel Committee (WIRED). Headline risk no modelable para NVDA y, por extensión, para QQQ."
+  ],
+  "datos_insuficientes": [
+    "USO / petróleo: no hay ningún indicador de crudo en el JSON. No puedo emitir señal sobre energía — convicción insuficiente. Esto también degrada mi capacidad de evaluar el canal de inflación de materias primas.",
+    "CPI: solo tengo el nivel del índice (337.196, FRED:CPIAUCSL) sin serie histórica, por lo que NO puedo calcular la variación interanual. Mi lectura de inflación se apoya en breakeven_5y5y y michigan_inflation_exp, no en inflación realizada.",
+    "PCE core: mismo problema — 131.312 (FRED:PCEPILFE) es un nivel de índice sin tasa de variación calculable, y tiene 72 días de antigüedad (publicado 2026-10-01). Es el indicador que la Fed realmente mira y estoy efectivamente ciego a él.",
+    "michigan_inflation_exp (4.7%, FRED:MICH) y pce_core tienen 72 días de antigüedad. Marcados es_fresco=true por el sistema, pero operativamente son rezagados — reduzco el peso de ambos en la clasificación del régimen.",
+    "No hay datos de Fed Funds rate ni de expectativas de tasa de política (futuros OIS). Toda la inferencia sobre 'más tightening' proviene de headlines de Bloomberg y Yahoo Finance, no de datos de mercado en el JSON. Esta es la debilidad más grande del análisis de hoy.",
+    "Sin datos de posicionamiento, flujos, breadth de mercado ni earnings/guidance. El short QQQ se basa en valuación y narrativa, no en datos de flujo confirmados."
+  ],
+  "eventos_clave": [
+    "[Bloomberg] 'Asian Stocks to Slide on AI Jitters, Dollar Jumps: Markets Wrap' — es el evento organizador del día. Explica simultáneamente el vix en 23.25, la presión sobre QQQ en 640.57 y la fortaleza del dxy en 105.49. El artículo cita explícitamente 'prospects for further Federal Reserve tightening' como co-causa, lo que valida que la tasa real de 2.80% (tips_yield_10y) no es un piso sino un punto de partida al alza. También menciona 'bonds rallied on haven demand', consistente con yield_10y_mkt en 4.883% (yfinance:^TNX) por debajo del yield_10y oficial de 4.93% (FRED:DGS10).",
+    "[Bloomberg] 'Texas Grid Postpones 18 AI Projects in Abbott-Mandated Audit' — este es el dato duro detrás del 'AI jitter', y es el más importante del día para QQQ. El cuello de botella del capex de AI deja de ser chips y pasa a ser energía y permisos. Afecta directamente la credibilidad del guidance de capex de hyperscalers y de toda la cadena de valor de data centers. Es el catalizador específico que justifica el short QQQ táctico sobre un short SPY genérico.",
+    "[Yahoo Finance] 'Trump blames Fed for steep stock market sell-off, calls Fed interest rate policy insane' — confirma que la Fed efectivamente subió tasas esta semana, lo que da contexto al yield_3m de 4.25% (FRED:DTB3) y a la tasa real de 2.80%. Impacto de segundo orden más peligroso que el primero: la presión política abierta sobre la Fed introduce una prima de riesgo de independencia del banco central. Alcista estructural para GLD en 340.79 y, si escala, el principal riesgo bajista para el long DXY en 105.49.",
+    "[Investor's Business Daily] 'Costco Earnings Rise Above Views On Surging Sales' — contrapeso directo a la narrativa de selloff. Comps en alza confirman que el consumidor estadounidense sigue gastando, coherente con jobless_claims en 193.000 (FRED:ICSA) y unemployment en 4.0% (FRED:UNRATE). Es la razón principal por la que mantengo SPY en NEUTRAL y no en SHORT: el ciclo de ganancias no se está rompiendo, solo el múltiplo de un sector.",
+    "[Fox Business] 'Boeing to lay off hundreds of workers' — ~500 despidos dentro de una reducción del 5% de la división comercial. Impacto directo mínimo sobre un ICSA de 193.000 (FRED:ICSA), pero es el tipo de señal de margen que hay que acumular: si se suman más anuncios en las próximas semanas, el pilar de crecimiento de esta tesis GOLDILOCKS empieza a erosionarse y el trade correcto rota de 'short QQQ' a 'long TLT con tamaño'.",
+    "[WIRED] 'Jensen Huang's Classified Testimony Enrages Members of House Intel Committee' — riesgo regulatorio sobre exportación de semiconductores. Headline risk puro, no cuantificable, pero añade una cola izquierda específica al complejo de semis dentro de QQQ en 640.57 que no está reflejada en ningún indicador del JSON."
+  ],
+  "confianza_general": 58,
+  "metadata": {
+    "timestamp": "2026-12-12T03:35:12.779414",
+    "datos_usados": 25,
+    "datos_totales": 25,
+    "validacion_ok": true
+  }
+}
