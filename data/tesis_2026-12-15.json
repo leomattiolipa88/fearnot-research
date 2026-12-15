@@ -1,0 +1,97 @@
+{
+  "fecha": "2026-12-15",
+  "regimen": {
+    "clasificacion": "GOLDILOCKS",
+    "confianza": 58,
+    "razonamiento": "El quadrant de crecimiento sigue del lado positivo: desempleo en 4.0% (unemployment, pub. 2026-11-01), Sahm Rule en -0.03 (sahm_rule) — es decir, cero señal de recesión incipiente — y jobless claims en 193.000 (jobless_claims), aunque ese dato tiene 10 días y está marcado es_fresco=false, por lo que lo pondero menos. Del lado inflacionario, las expectativas de mercado están ancladas: breakeven 5y5y en 2.09% (breakeven_5y5y, dato de ayer). Eso valida la etiqueta GOLDILOCKS del régimen pre-calculado. PERO bajo confianza del 90 al 58 por tres razones concretas: (1) el yield real a 10 años está en 2.79% (tips_yield_10y) con el nominal en 4.88% (yield_10y) — eso es una condición financiera restrictiva, no un entorno de liquidez goldilocks; (2) el VIX en 24.61 (vix) es inconsistente con un régimen benigno y contrasta con el HY spread en 3.80% (hy_spread), que sigue comprimido — divergencia vol/crédito; (3) las expectativas de inflación del consumidor están en 4.70% (michigan_inflation_exp, 75 días de antigüedad) contra 2.09% del breakeven de mercado — un gap de 261bps que es la semilla de un escenario stagflacionario si el consumidor tiene razón. El CPI se reporta como nivel de índice 337.196 (cpi) y el PCE core como 131.312 (pce_core): son niveles, no tasas, así que NO puedo derivar la inflación interanual de este JSON y no voy a inventarla. La curva 10Y-3M en +0.62% (yield_curve) está positiva y con pendiente moderada, consistente con expansión tardía más que con recesión."
+  },
+  "senales": [
+    {
+      "activo": "SPY",
+      "direccion": "NEUTRAL",
+      "horizonte": "SEMANAL",
+      "conviccion": 5,
+      "razonamiento": "SPY en 697.43 (spy) viene de dos semanas consecutivas de caída (-3.2% en S&P según CNBC). El soporte macro existe: sin señal de recesión (sahm_rule -0.03, unemployment 4.0%) y crédito sano con HY spread en 3.80% (hy_spread) — históricamente, drawdowns de equity sin ampliación de spreads suelen ser correcciones, no quiebres de régimen. Pero el VIX en 24.61 (vix) y un yield real de 2.79% (tips_yield_10y) comprimen múltiplos. Señales cruzadas = NEUTRAL, no se cobra por adivinar el rebote.",
+      "dato_clave": "hy_spread = 3.80% (crédito no confirma el estrés del VIX 24.61)"
+    },
+    {
+      "activo": "QQQ",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 4,
+      "razonamiento": "QQQ en 631.80 (qqq) es el activo de mayor duración del tablero y el más sensible al yield real de 2.79% (tips_yield_10y) y al nominal de 4.88% (yield_10y / 4.859% en yield_10y_mkt). Con USDJPY en 161.79 (usdjpy), el funding del carry que ha apalancado al growth largo está en su punto más estirado, y el tankan japonés más fuerte en 25 años (FT) aumenta la probabilidad de un BoJ hawkish. El sesgo es negativo pero no tengo datos de flujos, posicionamiento ni earnings en este JSON: convicción insuficiente para un SHORT explícito.",
+      "dato_clave": "tips_yield_10y = 2.79%"
+    },
+    {
+      "activo": "GLD",
+      "direccion": "LONG",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 6,
+      "razonamiento": "GLD en 335.36 (gold) sostiene niveles altos PESE a un yield real de 2.79% (tips_yield_10y) y un DXY de 105.98 (dxy). Ese comportamiento rompe la relación inversa tradicional oro/tasas reales, lo que implica un bid estructural (reservas de bancos centrales / cobertura fiscal-geopolítica) que no se apaga con tasas. Con VIX en 24.61 (vix), G20 en Florida discutiendo comercio y Ucrania (AP) y un actor estatal chino comprometiendo 81 servidores del gobierno de EE.UU. (CyberSecurityNews), la prima geopolítica tiene soporte. Convicción 6 y no más porque un movimiento del real yield por encima de 3% sería un viento en contra severo.",
+      "dato_clave": "gold = 335.36 sosteniéndose con tips_yield_10y = 2.79%"
+    },
+    {
+      "activo": "TLT",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 4,
+      "razonamiento": "TLT en 82.34 (tlt) con el 10Y en 4.88% (yield_10y) y breakeven 5y5y en 2.09% (breakeven_5y5y) ofrece un carry real históricamente atractivo. Pero no hay catalizador de duración: sin recesión a la vista (sahm_rule -0.03, unemployment 4.0%) y con la curva ya positiva en +0.62% (yield_curve), el riesgo es un bear steepening por prima de término. Tensión genuina entre valuación (comprar) y catalizador (ausente) = NEUTRAL honesto.",
+      "dato_clave": "yield_curve = +0.62% con yield_10y = 4.88%"
+    },
+    {
+      "activo": "DXY",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 5,
+      "razonamiento": "DXY en 105.98 (dxy) con EURUSD en 1.0739 (eurusd) y un diferencial de tasas favorable (yield_10y 4.88%, yield_3m 4.26%) apoya al dólar. Pero USDJPY en 161.79 (usdjpy, usdjpy_mkt — mismo valor, confirmado) es el punto de fragilidad: el tankan más optimista en 25 años (FT) es precisamente el input que el BoJ necesita para subir tasas, y un unwind del carry yen es el mecanismo que colapsa al DXY desde arriba. Llamativo además USDCNY en 6.698 (usdcny) — yuan notablemente fuerte —, lo que resta impulso al índice dólar vía Asia. Largo dólar aquí es cobrar centavos delante de una apisonadora.",
+      "dato_clave": "usdjpy = 161.79"
+    },
+    {
+      "activo": "USO",
+      "direccion": "NEUTRAL",
+      "horizonte": "SEMANAL",
+      "conviccion": 1,
+      "razonamiento": "No hay ningún dato de petróleo, WTI, Brent ni USO en el JSON recibido. Convicción insuficiente. No voy a inferir precio de crudo desde el DXY ni desde los breakevens.",
+      "dato_clave": "ninguno disponible"
+    }
+  ],
+  "tesis_principal": "El tablero describe una economía que todavía crece pero que opera bajo una tasa real punitiva. Por el lado del ciclo real, nada está roto: desempleo en 4.0% (unemployment), Sahm Rule en -0.03 (sahm_rule) — negativo, o sea desempleo por debajo de su mínimo reciente de 3 meses — y claims en 193.000 (jobless_claims, 10 días de antigüedad, es_fresco=false). La curva 10Y-3M en +0.62% (yield_curve), con el 3M en 4.26% (yield_3m) y el 10Y en 4.88% (yield_10y), está positivamente inclinada: la des-inversión ya ocurrió y el mercado no está descontando recesión inmediata. Las expectativas inflacionarias de mercado están ancladas en 2.09% (breakeven_5y5y). Formalmente, eso es GOLDILOCKS y acepto la clasificación del régimen pre-calculado.\n\nEl problema es la composición de ese 4.88% nominal. Con breakeven en 2.09%, el yield real a 10 años es 2.79% (tips_yield_10y) — es decir, el costo real del dinero a largo plazo está en territorio que históricamente destruye múltiplos de activos de larga duración. Nada en estos datos sugiere que ese 2.79% venga de expectativas de inflación (están ancladas): viene de prima de término, oferta de Treasuries y/o expectativa de tasa neutral más alta. Esa es la razón mecánica por la que SPY en 697.43 (spy) y QQQ en 631.80 (qqq) vienen de dos semanas negativas (Dow -3.5%, S&P -3.2% según CNBC) con el VIX en 24.61 (vix). La pieza tranquilizadora es que el HY spread sigue en 3.80% (hy_spread): el crédito no valida el miedo del equity. Mientras ese número no se mueva hacia 4.50%+, esto es una corrección de valuación, no un evento de liquidez. La divergencia VIX 24.61 vs HY 3.80% es la tensión central del día y es lo que me impide pasar a risk-off.\n\nLa segunda tensión está en las divisas. USDJPY en 161.79 (usdjpy, confirmado por usdjpy_mkt en el mismo nivel) es el nivel donde el carry trade global financia todo lo demás, y el FT reporta el tankan del BoJ con la racha de optimismo más larga en 25 años — exactamente el tipo de dato que habilita una normalización monetaria japonesa. Un BoJ hawkish contra un USDJPY en 161.79 es el riesgo de cola más concreto del tablero, porque un unwind del carry golpea simultáneamente QQQ, DXY (105.98) y los activos EM, donde USDMXN está en 19.759 (usdmxn) y USDBRL en 5.764 (usdbrl), ambos en niveles de carry cómodo. Agrego una alerta de calibración: el Michigan de expectativas de inflación está en 4.70% (michigan_inflation_exp) contra 2.09% del breakeven — 261bps de desacuerdo entre el hogar y el mercado de bonos. Si el hogar tiene razón, este régimen no es GOLDILOCKS sino la antesala de STAGFLATION, y el oro en 335.36 (gold) sosteniéndose contra un real yield de 2.79% sugiere que hay dinero institucional apostando a esa segunda lectura. Por eso el único LONG con convicción del día es GLD, y el resto del libro es neutral con sesgo defensivo.",
+  "invalidadores": [
+    "HY spread (hoy 3.80%) se amplía por encima de 4.50%: eso convierte la corrección de equity en un evento de crédito y obliga a pasar a risk-off, vendiendo SPY/QQQ y comprando TLT (82.34) agresivamente.",
+    "El BoJ sube tasas o interviene y USDJPY (161.79) rompe por debajo de 155: unwind del carry trade global. Invalida el NEUTRAL en DXY (105.98) hacia SHORT y fuerza a reducir toda la exposición de duración larga en equity.",
+    "El yield real a 10 años (tips_yield_10y, 2.79%) supera 3.10%: ahí el LONG GLD deja de tener sentido y la tesis de 'corrección de valuación contenida' en equities se rompe hacia algo más profundo.",
+    "El próximo dato de empleo lleva el Sahm Rule (hoy -0.03) por encima de +0.20 o las claims (193k, dato rancio) superan 260k: se cae el pilar de crecimiento del régimen GOLDILOCKS y la clasificación pasa a DESACELERACIÓN.",
+    "El breakeven 5y5y (2.09%) se desancla hacia 2.50%+ convergiendo hacia el Michigan de 4.70%: el régimen muta a STAGFLATION, lo que invalidaría el NEUTRAL en TLT hacia SHORT y reforzaría GLD.",
+    "Escalada comercial o geopolítica concreta en el G20 de Florida (AP) o represalia por el incidente cibernético chino: USDCNY (6.698) se dispara hacia 7.00+ y se activa un shock de riesgo EM."
+  ],
+  "alertas": [
+    "DIVERGENCIA VIX/CRÉDITO: VIX en 24.61 (vix) es nivel de estrés, pero HY spread en 3.80% (hy_spread) es nivel de complacencia. Uno de los dos está mal preciado. El crédito suele tener razón, pero el HY tiene 4 días de antigüedad vs VIX de 1 día — el spread podría no haber capturado aún la caída de la semana pasada.",
+    "GAP DE EXPECTATIVAS INFLACIONARIAS: Michigan en 4.70% (michigan_inflation_exp) vs breakeven 5y5y en 2.09% (breakeven_5y5y) = 261bps de desacuerdo. Es el mayor riesgo de mis-clasificación del régimen. Además el Michigan tiene 75 días de antigüedad.",
+    "YIELD REAL EN 2.79% (tips_yield_10y) con la economía todavía creciendo: condición financiera restrictiva que no se refleja aún en el crédito. Es el canal de transmisión más probable de deterioro en los próximos 1-2 trimestres.",
+    "USDCNY en 6.698 (usdcny) es un yuan inusualmente fuerte dado un DXY de 105.98 (dxy). O hay gestión activa del fixing o hay flujos hacia China que no estoy viendo en este dataset. No tengo datos para distinguir.",
+    "ORO EN 335.36 (gold) resistiendo un real yield de 2.79%: ruptura de la correlación histórica. Señal de demanda no sensible a tasas (bancos centrales / cobertura fiscal). Es alcista para GLD pero también es un indicador de desconfianza estructural en el soberano USD.",
+    "DISCREPANCIA MENOR DE TASAS: yield_10y en 4.88% (FRED, 4 días) vs yield_10y_mkt en 4.859% (yfinance, 1 día). Diferencia de 2bps, no material, pero uso el dato de mercado como referencia operativa."
+  ],
+  "datos_insuficientes": [
+    "jobless_claims (193.000): es_fresco=false, 10 días de antigüedad. Reduce mi capacidad de confirmar el pilar de crecimiento en tiempo real.",
+    "No hay ningún dato de petróleo/USO/WTI en el JSON. La señal de USO queda en convicción insuficiente.",
+    "cpi (337.196) y pce_core (131.312) vienen como niveles de índice, no como tasas interanuales. No puedo calcular la inflación corriente con este JSON y no la voy a estimar.",
+    "michigan_inflation_exp (4.70%) y pce_core tienen 75 días de antigüedad; cpi y unemployment tienen 44 días. En un punto de inflexión de régimen, 44-75 días es una eternidad.",
+    "No hay datos de liquidez sistémica (M2, reservas Fed, RRP), ni de posicionamiento/flujos, ni de earnings. El análisis de liquidez se apoya solo en hy_spread y vix.",
+    "No hay tasas de política monetaria explícitas (Fed Funds, BoJ): la lectura del carry trade se infiere de yield_3m (4.26%) y usdjpy (161.79)."
+  ],
+  "eventos_clave": [
+    "[CNBC] 'Stock futures rise following a losing week for traders' — Dow -3.5% y S&P -3.2% en la semana, segunda caída semanal consecutiva. Contextualiza SPY en 697.43 (spy) y el VIX en 24.61 (vix): el mercado está corrigiendo valuación contra un yield real de 2.79% (tips_yield_10y), no descontando recesión — el HY spread en 3.80% (hy_spread) lo confirma.",
+    "[Financial Times] 'Japan Inc reports most bullish sentiment in three decades' — el tankan del BoJ encadena la racha de optimismo más larga en 25 años. Impacto directo: es el insumo que habilita una subida del BoJ con USDJPY en 161.79 (usdjpy). Es el riesgo de cola número uno del tablero porque un unwind del carry yen golpea simultáneamente QQQ (631.80), DXY (105.98) y los EM carry (usdmxn 19.759, usdbrl 5.764).",
+    "[Associated Press] 'Trump's Florida G20 summit' — agenda sobre gobernanza de IA, comercio y Ucrania. Riesgo binario de titulares comerciales sobre USDCNY (6.698) y sobre la prima geopolítica que sostiene al oro en 335.36 (gold) pese a tasas reales de 2.79%.",
+    "[CyberSecurityNews] 'Hackers Exploit NemesIIS Flaw via ARTEX to Access 80+ U.S. Govt Servers in 13 Hours' — actor chino-parlante compromete 81 servidores del gobierno de EE.UU. Refuerza el bid defensivo/geopolítico sobre GLD (335.36) y añade riesgo de escalada en la relación con China justo durante el G20, con el yuan en 6.698 (usdcny).",
+    "[Axios] 'Unions warn Dems weighing 2028 campaigns: Don't ban data centers' — el capex de IA, motor del QQQ en 631.80 (qqq), entra formalmente en la disputa política. Riesgo regulatorio de mediano plazo sobre el componente de crecimiento del índice; sin impacto en el horizonte semanal."
+  ],
+  "confianza_general": 58,
+  "metadata": {
+    "timestamp": "2026-12-15T07:53:11.951152",
+    "datos_usados": 24,
+    "datos_totales": 25,
+    "validacion_ok": true
+  }
+}
