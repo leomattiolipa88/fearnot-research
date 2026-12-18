@@ -1,0 +1,99 @@
+{
+  "fecha": "2026-12-18",
+  "regimen": {
+    "clasificacion": "GOLDILOCKS",
+    "confianza": 62,
+    "razonamiento": "El eje de crecimiento es inequívocamente sólido: jobless_claims en 181.000 (FRED:ICSA, 6 días, fresco) es un nivel de pleno empleo, unemployment en 4.0% (FRED:UNRATE) y sahm_rule en -0.03 (FRED:SAHMREALTIME) descartan señal de recesión. El eje de inflación está anclado por mercado: breakeven_5y5y en 2.15% (FRED:T5YIFR, 1 día) está por debajo del umbral de alarma. La liquidez es benigna: hy_spread en 3.89% (FRED:BAMLH0A0HYM2) no muestra estrés crediticio y la curva está positiva en +0.62% (calculado 10Y-3M). Eso justifica la etiqueta GOLDILOCKS. Sin embargo, bajo confianza desde el 85+ que daría el modelo mecánico por una incomodidad concreta: el tips_yield_10y en 2.81% (FRED:DFII10) es un rendimiento real extraordinariamente alto y el yield_10y_mkt en 4.985% (yfinance:^TNX) está por encima del yield_10y de FRED de 4.90% (2 días), es decir, la parte larga sigue vendiéndose HOY. Un Goldilocks con tasa real de 2.81% no es un Goldilocks de manual: es crecimiento nominal fuerte convivendo con prima por plazo creciente. Además michigan_inflation_exp en 4.7% (FRED:MICH) contradice frontalmente el breakeven de 2.15%, pero ese dato tiene es_fresco=false (78 días de antigüedad), así que le asigno peso bajo y lo señalo como riesgo latente de reclasificación hacia REFLACION."
+  },
+  "senales": [
+    {
+      "activo": "SPY",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "El binomio crecimiento-crédito apoya: jobless_claims 181.000 (FRED:ICSA), unemployment 4.0% (FRED:UNRATE), sahm_rule -0.03 y hy_spread 3.89% (FRED:BAMLH0A0HYM2) sin señales de deterioro. SPY en 725.81 (yfinance). El freno para no ir más alto en convicción es el costo de capital: yield_10y_mkt 4.985% (yfinance:^TNX) y tips_yield_10y 2.81% (FRED:DFII10) comprimen múltiplos, y vix 18.35 (yfinance:^VIX) no es un nivel de complacencia sino de mercado nervioso. Largo direccional, no apalancado.",
+      "dato_clave": "hy_spread 3.89% — el crédito no valida ningún escenario de riesgo sistémico"
+    },
+    {
+      "activo": "QQQ",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 5,
+      "razonamiento": "QQQ en 673.58 (yfinance) es el activo de mayor duración del tablero y el más sensible a tips_yield_10y en 2.81% (FRED:DFII10). Con el 10Y de mercado en 4.985% (yfinance:^TNX) por encima del cierre FRED de 4.90%, la presión de descuento sigue activa. A esto se suma riesgo regulatorio idiosincrático: el testimonio de Lutnick sobre controles de exportación de chips a China (CNBC) introduce varianza en el complejo semis que ningún indicador del JSON captura. Prefiero neutral y expresar el riesgo vía SPY antes que vía QQQ.",
+      "dato_clave": "tips_yield_10y 2.81% — tasa real restrictiva penaliza duración de equity"
+    },
+    {
+      "activo": "GLD",
+      "direccion": "LONG",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 6,
+      "razonamiento": "GLD en 334.32 (yfinance) sosteniéndose con tips_yield_10y en 2.81% (FRED:DFII10) es una anomalía informativa: históricamente una tasa real de ese nivel debería aplastar al oro. Que no lo haga sugiere demanda estructural (reservas / cobertura de prima por plazo) independiente del canal de tasas reales. Refuerza la tesis el debilitamiento sostenido del yen (usdjpy 161.63, yfinance) y la señal de que los bancos centrales europeos están cerrando el ciclo de subas (WSJ), lo que limita el recorrido alcista de tasas globales ex-US.",
+      "dato_clave": "gold 334.32 resistiendo pese a tips_yield_10y 2.81%"
+    },
+    {
+      "activo": "TLT",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 4,
+      "razonamiento": "TLT en 80.36 (yfinance) está en zona deprimida y el carry real de 2.81% (tips_yield_10y) es históricamente atractivo, pero no hay catalizador: el yield_10y_mkt 4.985% (yfinance:^TNX) está por encima del yield_10y de FRED 4.90% (2 días de antigüedad), o sea la venta continúa hoy. Con jobless_claims en 181.000 y sahm_rule en -0.03 no existe el deterioro macro que haría rallear la parte larga. La curva en +0.62% se está empinando por el lado equivocado (tasas largas arriba, no cortas abajo). Convicción baja deliberadamente: comprar duración acá es apostar contra el momentum sin evidencia de debilidad cíclica.",
+      "dato_clave": "yield_10y_mkt 4.985% vs yield_10y FRED 4.90% — presión alcista intradía"
+    },
+    {
+      "activo": "DXY",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "DXY en 106.36 (yfinance:DX-Y.NYB) con yield_3m en 4.28% (FRED:DTB3) y 10Y en 4.985% ofrece un diferencial de tasas difícil de competir. El titular del WSJ sobre el BoE manteniendo y el BCE entregando probablemente su última suba refuerza la divergencia: eurusd en 1.0687 (yfinance) es consistente con esa lectura. El eslabón frágil es usdjpy 161.63 (yfinance), nivel históricamente asociado a riesgo de intervención del MoF japonés — por eso no subo la convicción por encima de 6.",
+      "dato_clave": "diferencial de tasas con yield_3m 4.28% + BCE/BoE cerrando ciclo (WSJ)"
+    },
+    {
+      "activo": "USO",
+      "direccion": "NEUTRAL",
+      "horizonte": "SEMANAL",
+      "conviccion": 1,
+      "razonamiento": "Convicción insuficiente. No hay ningún indicador de precio de crudo, inventarios ni energía en el JSON recibido. Cualquier dirección sobre USO sería invención. Abstención explícita.",
+      "dato_clave": "sin dato disponible"
+    }
+  ],
+  "tesis_principal": "El tablero describe una economía estadounidense que se niega a desacelerar. Jobless_claims en 181.000 (FRED:ICSA, 6 días) es un registro de mercado laboral ajustado, unemployment en 4.0% (FRED:UNRATE, 47 días) y sahm_rule en -0.03 (FRED:SAHMREALTIME) no dejan espacio para una narrativa de recesión inminente. El crédito valida: hy_spread en 3.89% (FRED:BAMLH0A0HYM2, 2 días) no es un nivel de estrés. Y las expectativas de inflación de mercado están ancladas: breakeven_5y5y en 2.15% (FRED:T5YIFR, 1 día). Sobre el papel, eso es GOLDILOCKS: crecimiento sólido con inflación contenida, cuadrante verde de Dalio, 0 señales de riesgo y 0 señales inflacionarias en el régimen precalculado.\n\nPero el precio del dinero cuenta una historia más incómoda. El tips_yield_10y está en 2.81% (FRED:DFII10): es una tasa real punitiva, el tipo de nivel que históricamente antecede accidentes en activos apalancados antes de aparecer en los datos macro. El yield_10y de FRED está en 4.90% (2 días) pero el yield_10y_mkt de mercado marca 4.985% (yfinance:^TNX) HOY — la parte larga se sigue vendiendo. Con el yield_3m en 4.28% (FRED:DTB3), la curva en +0.62% se está empinando por bear-steepening: no es el mercado anticipando recortes, es el mercado exigiendo más prima por plazo. TLT en 80.36 es el reflejo de eso. La contradicción central del día: un régimen etiquetado Goldilocks donde el activo libre de riesgo rinde casi 5% nominal y 2.81% real. Eso no es equilibrio, es tensión no resuelta. El vix en 18.35 (yfinance:^VIX) lo confirma: no es un mercado complaciente, es un mercado que paga seguro.\n\nEn divisas, la jerarquía es clara y direccional. DXY en 106.36 (yfinance:DX-Y.NYB), eurusd en 1.0687 — el titular del WSJ sobre el BoE manteniendo tasas y el BCE cerrando ciclo explica por qué el diferencial favorece al dólar. El punto de máxima fragilidad del sistema es usdjpy en 161.63 (yfinance): el carry trade yen está estirado al extremo, y es precisamente el canal por el que una sorpresa de política monetaria japonesa se transmitiría violentamente al Nasdaq. Los EM aguantan sin drama (usdbrl 5.668, usdmxn 20.061, usdcny 6.695), lo cual es coherente con hy_spread en 3.89%: no hay contagio. Posicionamiento: largo riesgo con moderación vía SPY (725.81), neutral en QQQ (673.58) por sensibilidad a tasa real, largo GLD (334.32) como cobertura de prima por plazo dado que resiste pese al 2.81% real, largo DXY por diferencial, y neutral en TLT hasta ver debilidad macro real o quiebre bajo 4.90% en el 10Y. Nota de honestidad: michigan_inflation_exp en 4.7% (FRED:MICH) contradice el breakeven de 2.15%, pero tiene 78 días y es_fresco=false, por lo que no construyo tesis sobre ese dato — solo lo monitoreo.",
+  "invalidadores": [
+    "Que el yield_10y_mkt (hoy 4.985%, yfinance:^TNX) supere y consolide sobre 5.25%: el bear-steepening dejaría de ser ruido y pasaría a ser un shock de descuento que invalida los largos en SPY y QQQ simultáneamente.",
+    "Que usdjpy (161.63) revierta violentamente bajo 155 por intervención del MoF o giro del BoJ: sería un unwind del carry trade global, el canal más probable de un drawdown de QQQ sin que ningún dato macro US se haya deteriorado previamente.",
+    "Que hy_spread (3.89%, FRED:BAMLH0A0HYM2) se amplíe por encima de 4.75%: es el único indicador de este set que valida la ausencia de estrés sistémico; si rompe, todo el andamiaje GOLDILOCKS cae y la señal correcta pasa a ser LONG TLT / SHORT equity.",
+    "Que jobless_claims (181.000) suba por encima de 240.000 en dos lecturas consecutivas o que sahm_rule (-0.03) cruce +0.50: eso reclasifica el régimen a DESACELERACION y revierte la señal de TLT de NEUTRAL a LONG con convicción alta.",
+    "Que breakeven_5y5y (2.15%, FRED:T5YIFR) supere 2.60% y converja hacia la lectura rancia de michigan_inflation_exp (4.7%): el régimen pasaría a STAGFLATION si ocurre junto con deterioro laboral, y mataría la señal larga en SPY.",
+    "Que los controles de exportación de chips (testimonio de Lutnick, CNBC) se endurezcan con medidas concretas sobre envíos a China: riesgo idiosincrático de QQQ no capturado por ningún indicador del JSON."
+  ],
+  "alertas": [
+    "ANOMALÍA PRINCIPAL: tips_yield_10y en 2.81% (FRED:DFII10) es un rendimiento real muy restrictivo que convive con un régimen etiquetado GOLDILOCKS y 0 señales de riesgo. Tasas reales de ese nivel históricamente preceden dislocaciones en activos apalancados antes de aparecer en el dato macro. Es la tensión no resuelta del día.",
+    "DIVERGENCIA DE FUENTES: yield_10y de FRED marca 4.90% (publicado 2026-12-16) mientras yield_10y_mkt marca 4.985% (yfinance:^TNX, hoy). La curva calculada de +0.62% usa el dato FRED; con el dato de mercado el steepening es aún mayor (~+0.70%). La venta en la parte larga está en curso.",
+    "usdjpy en 161.63 (yfinance) es territorio de riesgo de intervención. Carry trade yen en máxima extensión — principal fuente de riesgo de cola para equity global que no se ve en ningún indicador de riesgo doméstico US.",
+    "CONTRADICCIÓN DE EXPECTATIVAS DE INFLACIÓN: michigan_inflation_exp 4.7% vs breakeven_5y5y 2.15%. Gap de 255 pbs entre expectativas de consumidores y de mercado. El dato Michigan tiene es_fresco=false (78 días) por lo que le asigno peso bajo, pero si se confirma en la próxima publicación es un riesgo de reclasificación de régimen.",
+    "vix en 18.35 (yfinance:^VIX) es inconsistente con un GOLDILOCKS puro. En regímenes Goldilocks genuinos el VIX suele operar bajo 15. El mercado está pagando por protección pese a que ningún indicador de crédito o laboral lo justifica.",
+    "GLD en 334.32 sosteniéndose con tasa real de 2.81% rompe la relación histórica oro/tasas reales. Lectura: demanda estructural no sensible a tasas, posiblemente cobertura de riesgo fiscal/prima por plazo. Confirma la hipótesis de que el bear-steepening es un problema de prima por plazo, no de inflación.",
+    "Riesgo operativo/infraestructura: outage de Thinkorswim atribuido a 'actividad sospechosa' en revisión de ciberseguridad (CNBC). No mueve macro pero es un recordatorio de riesgo de ejecución en plataformas retail."
+  ],
+  "datos_insuficientes": [
+    "michigan_inflation_exp: es_fresco=false, 78 días de antigüedad (FRED:MICH, publicado 2026-10-01). Afecta la confianza en el eje inflación — no puedo validar si el gap con breakeven_5y5y persiste.",
+    "pce_core: 78 días de antigüedad (FRED:PCEPILFE, publicado 2026-10-01). Marcado es_fresco=true pero en la práctica es el indicador de inflación preferido de la Fed con casi 3 meses de rezago. Reduce la confianza en la clasificación del eje inflación.",
+    "cpi: 47 días de antigüedad (FRED:CPIAUCSL, publicado 2026-11-01). Nivel de índice (337.196) sin serie temporal en el JSON — no puedo calcular tasa interanual, por lo que no hago ninguna afirmación sobre el ritmo de inflación realizada.",
+    "unemployment y sahm_rule: 47 días de antigüedad. Uso jobless_claims (6 días) como proxy de alta frecuencia del mercado laboral.",
+    "No hay dato de petróleo/energía (USO, WTI, Brent) — abstención total sobre esa señal.",
+    "No hay datos de PMI, ISM, retail sales ni earnings revisions — la evaluación de crecimiento descansa casi enteramente en el canal laboral.",
+    "No hay serie histórica de ningún indicador: todas las lecturas son puntuales, sin deltas ni momentum. Esto limita estructuralmente la convicción máxima alcanzable."
+  ],
+  "eventos_clave": [
+    "[The Wall Street Journal] Why Europe's Central Banks Are Cooling on Rate Hikes — BoE mantiene y BCE entrega lo que muchos esperan sea la última suba del ciclo. Impacto directo y medible: amplía el diferencial de tasas a favor del dólar, consistente con DXY en 106.36 y eurusd en 1.0687 (yfinance). Es el soporte fundamental de la señal LONG DXY. Secundariamente, limita el recorrido alcista de tasas largas globales, lo que marginalmente apoya GLD en 334.32.",
+    "[CNBC] Lutnick defends Commerce's pace on restricting chip sales to Megaspeed — testimonio ante el Senado sobre chips de IA de Nvidia, controles de exportación y envíos a China. Impacto: riesgo regulatorio binario sobre el complejo semiconductores, que es el motor de QQQ (673.58). Es una de las razones por las que mantengo QQQ en NEUTRAL en lugar de LONG pese al régimen GOLDILOCKS.",
+    "[syracuse.com] Micron plans $25 billion expansion at 2nd site in Central New York, creating 3,000 jobs — capex doméstico masivo en semis. Impacto: refuerza el canal de inversión y es coherente con jobless_claims en 181.000 (FRED:ICSA). Pero también es un argumento marginal a favor de tasas largas más altas: más demanda de capital e inversión intensiva presionan al alza el yield_10y_mkt (4.985%) y el tips_yield_10y (2.81%). Apoya SPY, pero no ayuda a TLT (80.36).",
+    "[CNBC] Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review — interrupción de plataforma de trading retail por posible incidente de ciberseguridad. Impacto macro nulo, impacto de microestructura real: reduce participación retail y puede amplificar movimientos en sesiones de baja liquidez, relevante con vix en 18.35 (yfinance:^VIX) y en semana de vencimientos de fin de año.",
+    "[BBC News] The tech that can see through walls - using just a wi-fi router — señal temática sobre capacidades de sensing con IA. Sin impacto de precio inmediato en ningún indicador del JSON; se registra como contexto de narrativa IA que sostiene el posicionamiento en QQQ (673.58), no como catalizador."
+  ],
+  "confianza_general": 60,
+  "metadata": {
+    "timestamp": "2026-12-18T16:27:38.348390",
+    "datos_usados": 24,
+    "datos_totales": 25,
+    "validacion_ok": true
+  }
+}
