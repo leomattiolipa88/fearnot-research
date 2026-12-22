@@ -1,0 +1,97 @@
+{
+  "fecha": "2026-12-22",
+  "regimen": {
+    "clasificacion": "GOLDILOCKS",
+    "confianza": 62,
+    "razonamiento": "El bloque de crecimiento/empleo valida Goldilocks: unemployment en 4.0% (FRED:UNRATE, 51 días), sahm_rule en -0.03 (FRED:SAHMREALTIME) — lejos del umbral de recesión de +0.50 — y jobless_claims en 181.000 (FRED:ICSA), aunque este último es_fresco=false con 10 días de antigüedad, por lo que lo pondero menos. La liquidez y el crédito confirman: hy_spread en 3.57% (FRED:BAMLH0A0HYM2, 1 día) es un nivel de compresión típico de expansión, y vix en 18.04 (yfinance:^VIX) indica volatilidad contenida aunque no complaciente. La yield_curve está positiva en +0.68% (calculado 10Y-3M) con yield_10y_mkt en 5.007% y yield_3m en 4.30%, es decir una curva con pendiente positiva impulsada por el tramo largo, no por recortes del tramo corto. Las expectativas de inflación de mercado están ancladas: breakeven_5y5y en 2.17% (FRED:T5YIFR). PERO bajo la confianza por tres motivos: (1) tips_yield_10y en 2.84% (FRED:DFII10) es un rendimiento real extraordinariamente restrictivo que no es compatible de forma sostenida con un régimen Goldilocks puro; (2) michigan_inflation_exp en 3.7% (FRED:MICH) diverge fuertemente de los breakevens de mercado; (3) de cpi (337.196, FRED:CPIAUCSL) y pce_core (131.312, FRED:PCEPILFE, 82 días) solo tengo niveles de índice, no variaciones interanuales, por lo que no puedo verificar directamente la desinflación — convicción insuficiente sobre la trayectoria de inflación realizada. El régimen operativo es Goldilocks con un sesgo latente hacia REFLACIÓN/term-premium."
+  },
+  "senales": [
+    {
+      "activo": "SPY",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "Crecimiento sin deterioro (sahm_rule -0.03, unemployment 4.0%) más crédito muy sano (hy_spread 3.57%) es la combinación histórica más favorable para beta de renta variable. SPY en 725.45 (yfinance) con vix en 18.04 y el 4º día consecutivo de alzas según MarketWatch. Limito la convicción a 6 porque yield_10y_mkt en 5.007% y tips_yield_10y en 2.84% son un techo de valuación real: cualquier sorpresa inflacionaria convierte al tramo largo en el principal enemigo del múltiplo.",
+      "dato_clave": "hy_spread 3.57% (FRED:BAMLH0A0HYM2) — el crédito no valida ningún estrés sistémico"
+    },
+    {
+      "activo": "QQQ",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 5,
+      "razonamiento": "QQQ en 664.575 (yfinance) participa del rally, pero es el activo de mayor duración del tablero y tips_yield_10y en 2.84% es un viento de frente directo sobre el descuento de flujos lejanos. Además hay riesgo idiosincrático de titulares: Anthropic -10% en su primer día en el Nasdaq-100 (Yahoo Finance) y la presión de Schumer/Warren para bloquear la adquisición de USD 13.000M de Nvidia (Washington Post). Prefiero expresar el riesgo pro-cíclico vía SPY antes que vía QQQ hasta ver el real yield ceder por debajo de ~2.5%.",
+      "dato_clave": "tips_yield_10y 2.84% (FRED:DFII10, 4 días)"
+    },
+    {
+      "activo": "TLT",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 5,
+      "razonamiento": "TLT en 79.925 (yfinance) refleja yield_10y en 4.98% (FRED:DGS10) / 5.007% en mercado (yfinance:^TNX). El carry y el nivel real (2.84%) son atractivos en términos absolutos, pero falta catalizador: sin deterioro laboral (sahm_rule -0.03, unemployment 4.0%) y con la curva empinándose desde el tramo largo (+0.68%), el movimiento dominante es de prima por plazo, no de expectativas de recorte. Largo duración solo funciona si aparece deterioro macro; hoy no está en los datos. Neutral con sesgo a acumular en debilidad.",
+      "dato_clave": "yield_curve +0.68% (calculado 10Y-3M) empinándose por el tramo largo"
+    },
+    {
+      "activo": "GLD",
+      "direccion": "LONG",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 6,
+      "razonamiento": "GLD en 328.55 (yfinance) sostiene niveles altos PESE a tips_yield_10y en 2.84% y dxy en 106.16 — dos vientos de frente clásicos. Esa resiliencia frente a un real yield restrictivo es la señal: la demanda no es por tasa real sino por prima de plazo/debasement fiscal, consistente con un 10Y en 5.007% con breakeven_5y5y contenido en 2.17% (o sea, la suba de tasas es real/term premium, no inflacionaria). También cubre el escenario de divergencia michigan_inflation_exp 3.7% vs breakeven 2.17%. Convicción moderada porque si el real yield sube aún más el trade se tensiona.",
+      "dato_clave": "GLD 328.55 resistiendo con tips_yield_10y en 2.84%"
+    },
+    {
+      "activo": "DXY",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "dxy en 106.16 (yfinance:DX-Y.NYB) con eurusd en 1.0699 y usdjpy en 161.678. El diferencial de tasas sigue favoreciendo al dólar: yield_3m en 4.30% y yield_10y_mkt en 5.007% ofrecen un carry que ninguna otra moneda del G10 iguala. usdcny en 6.6955, usdmxn en 19.963 y usdbrl en 5.67 muestran EM sin estrés, lo que confirma que la fortaleza del USD es por tasa y no por risk-off (consistente con vix 18.04 y hy_spread 3.57%). Riesgo: usdjpy en 161.68 es zona de intervención/retórica del BoJ.",
+      "dato_clave": "yield_3m 4.30% + usdjpy 161.678 — carry trade intacto"
+    },
+    {
+      "activo": "USO",
+      "direccion": "NEUTRAL",
+      "horizonte": "SEMANAL",
+      "conviccion": 2,
+      "razonamiento": "No hay ningún dato de petróleo, energía ni commodities en el JSON recibido. Convicción insuficiente: no emito dirección sobre USO sin precio ni curva.",
+      "dato_clave": "sin dato disponible en el JSON"
+    }
+  ],
+  "tesis_principal": "El tablero de hoy describe una economía que crece sin romperse y un mercado de bonos que cobra caro por financiarla. El lado real está limpio: unemployment en 4.0% (FRED:UNRATE), sahm_rule en -0.03 (FRED:SAHMREALTIME) y jobless_claims en 181.000 (FRED:ICSA, es_fresco=false, 10 días de antigüedad — señal degradada pero direccionalmente benigna). El lado de la liquidez también: hy_spread en 3.57% (FRED:BAMLH0A0HYM2) es compresión de ciclo medio y vix en 18.04 (yfinance:^VIX) no muestra demanda de cobertura. Sobre esa base, SPY en 725.45 y QQQ en 664.575 encadenan su cuarto día de alzas (MarketWatch). Hasta acá, Goldilocks de manual, y por eso respaldo la clasificación pre-calculada.\n\nLa grieta está en el precio del dinero. yield_10y en 4.98% (FRED:DGS10) y 5.007% en mercado (yfinance:^TNX) contra yield_3m en 4.30% (FRED:DTB3) dan una yield_curve de +0.68%: una curva positiva, sí, pero empinada desde el extremo largo. Y la descomposición es lo relevante: con tips_yield_10y en 2.84% (FRED:DFII10) y breakeven_5y5y en 2.17% (FRED:T5YIFR), el 10Y implica que prácticamente toda la tasa es rendimiento real, no compensación por inflación. Es decir, el mercado no está pidiendo prima por inflación futura — está pidiendo prima por plazo/oferta fiscal. Un real yield de 2.84% es un nivel históricamente restrictivo y es, en mi opinión, la amenaza número uno a este régimen: no mata al ciclo mañana, pero comprime múltiplos de duración larga (de ahí mi neutralidad en QQQ) y erosiona la refinanciación corporativa con rezago de 2-4 trimestres, algo que hy_spread en 3.57% todavía no descuenta en absoluto. TLT en 79.925 es la expresión de ese stress de duración; no lo compro con convicción porque sin deterioro laboral falta catalizador.\n\nEn divisas, la historia es carry puro. dxy en 106.16, eurusd en 1.0699 y sobre todo usdjpy en 161.678 confirman que el funding en yen sigue abierto de par en par: ese es el combustible silencioso del rally de riesgo y, simultáneamente, el tail risk más violento del libro. Que usdcny esté en 6.6955, usdmxn en 19.963 y usdbrl en 5.67 — todos sin señales de estrés — ratifica que la fortaleza del dólar es por diferencial de tasas y no por fuga a calidad. Dos divergencias que vigilo: michigan_inflation_exp en 3.7% (FRED:MICH, dato de 01-nov) contra un breakeven_5y5y de 2.17%, es decir el consumidor percibe mucha más inflación que el mercado; y GLD en 328.55 sosteniéndose pese a un real yield de 2.84% y un dxy de 106.16, lo que leo como demanda estructural por cobertura fiscal/monetaria más que como trade de tasa real. Posicionamiento: long beta medido (SPY), neutral duración (TLT) y en tech (QQQ), long oro y long dólar como coberturas asimétricas del mismo escenario de term premium. Aclaración metodológica: de cpi (337.196) y pce_core (131.312, 82 días, dato de octubre) solo recibí niveles de índice, no tasas interanuales, por lo que no puedo verificar la desinflación realizada y mi lectura de inflación se apoya exclusivamente en expectativas de mercado.",
+  "invalidadores": [
+    "hy_spread rompiendo por encima de ~4.5-5.0% desde el 3.57% actual (FRED:BAMLH0A0HYM2): sería la primera confirmación de que el real yield de 2.84% empezó a morder el crédito y anularía el long SPY.",
+    "Un desanclaje al alza de breakeven_5y5y desde 2.17% hacia 2.5%+ convergiendo con michigan_inflation_exp (3.7%): eso convertiría el régimen de GOLDILOCKS a REFLACIÓN/STAGFLATION y rompería simultáneamente las señales en SPY y TLT.",
+    "Movimiento brusco de usdjpy desde 161.678 hacia 150 o menos (intervención del MoF/BoJ o giro de política): un unwind del carry trade golpearía a QQQ y SPY aunque el macro doméstico siga sano, e invalidaría el long DXY.",
+    "sahm_rule cruzando hacia +0.30/+0.50 desde -0.03 o jobless_claims escalando de forma sostenida por encima de ~230k: cambiaría el régimen a DESACELERACIÓN, invertiría la señal de TLT a LONG con alta convicción y la de SPY a SHORT.",
+    "yield_10y superando sostenidamente ~5.25-5.50% desde 5.007% con tips_yield_10y arriba de 3.0%: aceleración del term premium que rompería la tolerancia del equity y quebraría el escenario Goldilocks por el canal de valuación.",
+    "Escalada regulatoria/antitrust concreta sobre el complejo AI (ver el pedido de Schumer y Warren al DOJ sobre la operación de USD 13.000M de Nvidia): riesgo idiosincrático concentrado que puede arrastrar a QQQ en 664.575 sin cambio alguno en el macro."
+  ],
+  "alertas": [
+    "tips_yield_10y en 2.84% (FRED:DFII10) es el dato más anómalo del set: un rendimiento real de ese nivel coexistiendo con hy_spread de 3.57% es una tensión interna del régimen. O el crédito está subestimando el costo real del capital, o el bono está sobredescontando oferta fiscal. Históricamente converge el crédito hacia el bono, no al revés.",
+    "Divergencia de expectativas de inflación: michigan_inflation_exp 3.7% (FRED:MICH) vs breakeven_5y5y 2.17% (FRED:T5YIFR). Gap de ~150 pb entre el consumidor y el mercado. Vigilar si el consumidor tiene razón.",
+    "usdjpy en 161.678 es zona de riesgo de intervención verbal o efectiva. Toda la estructura de riesgo actual (SPY/QQQ en máximos, vix 18.04, hy_spread 3.57%) depende parcialmente de que ese funding siga barato.",
+    "yield_10y_mkt (5.007%, yfinance:^TNX, hoy) está 2.7 pb por encima de yield_10y (4.98%, FRED:DGS10, del 18-dic): leve discrepancia de fechas, no material, pero el mercado está en el lado alto del rango.",
+    "Anthropic -10% en su primer día dentro del Nasdaq-100 (Yahoo Finance) mientras el índice sube: señal de dispersión interna en el complejo AI. Rally de índice con rotación violenta por debajo de la superficie.",
+    "vix en 18.04 no es complacencia extrema, pero tampoco es cobertura: con equity en máximos, la convexidad para cubrir el escenario de carry unwind está relativamente barata."
+  ],
+  "datos_insuficientes": [
+    "jobless_claims (FRED:ICSA): es_fresco=false, 10 días de antigüedad. Es mi indicador de empleo de mayor frecuencia y está rancio — reduzco su peso en la confirmación del régimen.",
+    "pce_core (FRED:PCEPILFE): 82 días de antigüedad (dato de octubre) y solo nivel de índice (131.312), sin variación interanual. No puedo verificar la métrica preferida de la Fed.",
+    "cpi (FRED:CPIAUCSL): solo nivel de índice (337.196) sin serie previa, imposible calcular inflación interanual o mensual. Toda mi lectura de inflación se apoya en expectativas (breakeven_5y5y, michigan), no en inflación realizada.",
+    "No hay datos de petróleo/commodities en el JSON: no puedo emitir señal fundamentada sobre USO (convicción insuficiente).",
+    "No hay datos de actividad adelantada (ISM/PMI, retail sales, housing) ni de agregados monetarios/balance de la Fed: el diagnóstico de crecimiento descansa casi exclusivamente en el mercado laboral.",
+    "No hay series históricas, solo snapshots puntuales: no puedo medir momentum ni tasa de cambio de ningún indicador, solo niveles."
+  ],
+  "eventos_clave": [
+    "[MarketWatch] 'Dow rises 300 points, S&P 500 and Nasdaq set to climb for 4th day; Anthropic slumps after joining key tech index' — confirma el tono risk-on consistente con hy_spread 3.57% y vix 18.04; SPY 725.45 y QQQ 664.575 operan en la parte alta del rango pese a yield_10y_mkt en 5.007%, lo que señala que el equity está priorizando crecimiento sobre costo del capital.",
+    "[Yahoo Finance] 'Anthropic stock sinks 10% on its first day in the Nasdaq-100' — dispersión intra-índice: el mayor componente nuevo de AI cae 10% mientras el índice sube. Riesgo idiosincrático que refuerza mi NEUTRAL en QQQ frente al LONG en SPY.",
+    "[The Washington Post] 'Top Democrats warn Nvidia's $13 billion deal could cement its AI dominance' — Schumer y Warren piden al DOJ considerar bloquear la adquisición. Riesgo regulatorio directo sobre la mayor concentración de peso del Nasdaq-100; es un invalidador potencial de QQQ independiente de cualquier dato macro del JSON.",
+    "[CBS News] 'Diplomats sounded alarms months before Commerce added suspect firm to official chip smuggling blacklist' — endurecimiento de controles de exportación de semiconductores hacia China. Con usdcny en 6.6955 (sin estrés hoy), es un canal de escalada comercial latente que podría presionar al yuan y al complejo semis.",
+    "[CNBC] 'Trader who made $300 million timing March low makes new bullish S&P 500 bet' — señal de posicionamiento/sentiment: aparece apetito especulativo agresivo al alza en SPY. Lo leo como confirmación del régimen risk-on pero también como advertencia de posicionamiento cargado, lo que justifica mantener la convicción en SPY en 6 y no más alta."
+  ],
+  "confianza_general": 63,
+  "metadata": {
+    "timestamp": "2026-12-22T17:40:02.324571",
+    "datos_usados": 24,
+    "datos_totales": 25,
+    "validacion_ok": true
+  }
+}

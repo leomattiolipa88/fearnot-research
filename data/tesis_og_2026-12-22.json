@@ -1,0 +1,91 @@
+{
+  "fecha": "2026-12-22",
+  "regimen_oil": {
+    "clasificacion": "TIGHT_BACKWARDATED",
+    "confianza": 78,
+    "razonamiento": "La curva manda: WTI calendar 6m en +5.08 USD (BACKWARDATION), es decir ~6% del flat price de 84.37 anualizado a seis meses. Eso no es especulacion, es el mercado pagando prima por el barril prompt y desincentivando el almacenamiento — tightness fisica en el barril disponible hoy. Confirmacion por el lado refino: utilizacion de refinerias en 96.9% (EIA 11-dic) es un nivel operativo de pleno verano corriendo en diciembre, lo que significa demanda de crudo como feedstock maxima y crack 3:2:1 en 33.94 (MUY_FUERTE) que justifica correr al limite. Del lado de la oferta, las noticias son inequivocas: produccion rusa de crudo en minimo de 23 anos por los ataques ucranianos a sus refinerias (no puede procesar ni almacenar lo que no exporta), exportaciones saudies -10% en noviembre segun el reporte sobre los ataques Houthi a puertos y oleoductos, drones contra dos tankers frente a Iraq y un bulk carrier impactado en el Estrecho de Ormuz (UKMTO), mas de 170 ataques a shipping comercial en Mar Negro/Azov desde julio. El Brent-WTI en 6.79 USD (91.16 vs 84.37) es consistente con una prima de riesgo waterborne/freight que no esta en el barril domestico americano. El contrapeso honesto: el inventario de crudo USA en 422.5 MMbbl no esta colapsado y el mercado venia de un minimo de 4 meses, o sea el tightness esta en el barril marino y en el producto, no en el tanque de Cushing. No tengo el 5-year average en mis inputs para cuantificar el desvio.",
+    "clasificacion_confianza_nota": null
+  },
+  "regimen_natgas": {
+    "clasificacion": "BALANCED",
+    "confianza": 52,
+    "razonamiento": "Storage Lower 48 en 3756 Bcf al 11-dic. Es un nivel comodo para mediados de diciembre — entramos al corazon del invierno con colchon, no con escasez. El precio en 3.59 USD/MMBtu es un nivel medio que no grita ni tightness ni glut. El driver dominante del gas en esta ventana es el clima (HDD) y las noticias que tengo no cubren pronosticos de temperatura ni interrupciones de freeze-off; tampoco tengo la curva de futuros de NG para leer estructura (contango de invierno vs verano) ni datos de feedgas a LNG. La unica senal cruzada relevante es que China aumento su dependencia de etano americano por disrupciones de shipping en Medio Oriente, lo cual es marginalmente constructivo para NGL/gas asociado pero no mueve el balance de gas seco domestico. Sin HDD forecast ni dato de draw semanal, cualquier direccional aqui seria opinion, no analisis fisico. BALANCED con confianza baja.",
+    "clasificacion_confianza_nota": null
+  },
+  "regimen_lpg": {
+    "clasificacion": "BALANCED",
+    "confianza": 42,
+    "razonamiento": "DATA LIMITADA — lo digo explicito. Lo unico duro que tengo es propane/propylene inventory USA en 97,216 Mbbl (11-dic), un nivel que entra al invierno con cobertura razonable tras la temporada de build. No tengo Saudi CP de propano/butano, no tengo FEI Asia ni el arb FEI-Mont Belvieu, no tengo freight VLGC, no tengo cargas de exportacion de Golfo de Mexico. Lo que si veo cualitativamente es constructivo del lado demanda: los importes chinos de etano americano se dispararon este ano por las disrupciones de embarques desde Medio Oriente (Rigzone), y los ataques a tankers en Ormuz y frente a Iraq encarecen y desvian el flujo de LPG del Golfo Persico hacia Asia — eso tipicamente abre el arb a favor del barril USA y tensiona freight. Pero sin precios FEI ni freight no puedo convertir eso en una clasificacion TIGHT con conviccion. Me quedo en BALANCED con sesgo alcista latente y confianza explicitamente baja.",
+    "clasificacion_confianza_nota": null
+  },
+  "tesis_principal": "La tesis de la semana es que el mercado de crudo dejo de ser una historia de balance y paso a ser una historia de riesgo de oferta fisica, y el mercado de productos refinados ya estaba tight antes de que eso pasara. Los dos vectores se refuerzan. Por el lado del crudo: backwardation de 5.08 USD a 6 meses, produccion rusa en minimo de 23 anos por destruccion de capacidad de refino, exportaciones saudies -10% en noviembre por ataques Houthi a puertos y oleoducto, drones contra dos tankers en Iraq y un bulk carrier impactado en Ormuz, y 170+ ataques a shipping en Mar Negro desde julio. El mercado venia de un minimo de 4 meses — es decir, estaba descontando glut — y ahora tiene que reconstruir prima de riesgo desde una base baja. Analistas citados ven Brent en rango 88-95; estamos en 91.16, en el medio, lo que sugiere que la prima esta a medio camino de precificarse, no agotada.\n\nPor el lado del producto, que es donde esta el trade mas limpio: utilizacion de refinerias en 96.9% en diciembre — un nivel que normalmente solo se ve en pico de driving season — y aun asi el inventario de destilados esta en 113.3 MMbbl, el mas flaco de las tres categorias en terminos relativos. Refinerias corriendo a tope sin poder construir destilado es la definicion de demanda real que excede capacidad de suministro. El crack 3:2:1 en 33.94 (MUY_FUERTE) es la consecuencia, no la causa. Y hay un driver estructural detras: Ucrania no esta atacando pozos rusos, esta atacando refinerias rusas — eso saca producto terminado del mercado global (diesel/gasoil que Europa y Turquia reciclaban) mientras deja crudo varado. Es un shock asimetrico que ensancha cracks globalmente. Heating oil en 3.4352 USD/gal con invierno por delante y destilado bajo es el activo con mejor relacion senal/ruido del tablero.\n\nEl contexto macro valida el lado demanda: GOLDILOCKS 62% con unemployment 4.0%, Sahm -0.03 y HY spread en 3.57% significa que no hay destruccion de demanda energetica a la vista; el consumo de combustible sigue. El tecnico del fondo es consistente — USO LONG conviccion 8, precio 142.65 sobre DMA200 134.72 (+5.89%), momentum 12m +104.58% — o sea, el crudo ya corrio muchisimo en 12 meses, lo que es a la vez confirmacion de tendencia y advertencia: estamos long en un activo que duplico, con riesgo de reversion violenta ante cualquier desescalada. Por eso mi conviccion en crudo directo es 7, no 9: la asimetria ya no es gratis. Donde si mantengo conviccion alta es en refino (VLO, CRAK, HEATING_OIL), donde el fundamento es fisico-operativo y no depende de que los Houthis sigan disparando. Headwind a monitorear: DXY LONG conviccion 6 (106.16, +5.35% sobre DMA200) — dolar fuerte es viento en contra para commodities en USD y especialmente para VIST (exposicion Argentina/EM).",
+  "senales": [
+    {
+      "activo": "VLO",
+      "direccion": "LONG",
+      "conviccion": 8,
+      "razonamiento": "Pure play de refino con crack 3:2:1 en 33.94 (MUY_FUERTE) y utilizacion sectorial en 96.9% — margen alto Y volumen alto simultaneamente, que es el escenario ideal de P&L para un refinador. VLO en 362.29. La destruccion de capacidad de refino rusa es un shock estructural de capacidad global que beneficia directamente al refino del Golfo de Mexico USA, que ademas tiene acceso a crudo domestico descontado (WTI 84.37 vs Brent 91.16, spread 6.79). Riesgo: si el crudo sigue subiendo mas rapido que el producto, el crack comprime."
+    },
+    {
+      "activo": "XOM",
+      "direccion": "LONG",
+      "conviccion": 6,
+      "razonamiento": "158.65. Integrada con exposicion a ambos lados del trade: upstream se beneficia del crudo en backwardation, downstream del crack en 33.94 con utilizacion 96.9%. El perfil integrado es precisamente lo que uno quiere cuando no sabe si la prima geopolitica persiste — si el crudo cae, los cracks se expanden y el refino compensa. Conviccion moderada porque es un vehiculo diluido: no da exposicion pura a ninguna de las dos dislocaciones que identifique."
+    },
+    {
+      "activo": "CVX",
+      "direccion": "LONG",
+      "conviccion": 6,
+      "razonamiento": "208.095. Misma logica integrada que XOM. Exposicion a crudo con curva backwardated y a margenes de refino en 33.94. Macro GOLDILOCKS sostiene la demanda de combustible. No tengo en mis inputs datos de produccion, breakevens, guidance de capex ni exposicion geografica especifica de CVX, por lo que esta senal se apoya enteramente en el regimen sectorial, no en analisis bottom-up — por eso 6 y no mas."
+    },
+    {
+      "activo": "OXY",
+      "direccion": "LONG",
+      "conviccion": 5,
+      "razonamiento": "52.26. Upstream puro, alta beta al WTI (84.37) y balance historicamente apalancado — amplifica tanto el upside del regimen TIGHT_BACKWARDATED como el downside de cualquier desescalada en Ormuz/Yemen. Sin exposicion a refino, no tiene el hedge natural del crack 33.94 que si tienen XOM/CVX. La nota de Zerohedge sobre falta de bids en la ultima subasta de shale ('None of them bid') sugiere disciplina de capex o escepticismo sobre inventario de calidad en Permian — ambiguo para OXY. Lean direccional debil."
+    },
+    {
+      "activo": "EOG",
+      "direccion": "LONG",
+      "conviccion": 5,
+      "razonamiento": "146.975. Upstream shale, beta al WTI 84.37 y a la backwardation de 5.08. Mismo perfil que OXY pero con balance historicamente mas conservador. El articulo sobre la subasta donde 'none of them bid' pese a equivaler a siete meses de produccion USA apunta a disciplina de capital del shale — estructuralmente alcista para precio del crudo pero ambiguo para volumenes de productores individuales. No tengo datos de produccion, hedging book ni rig count de EOG. Lean debil."
+    },
+    {
+      "activo": "VIST",
+      "direccion": "LONG",
+      "conviccion": 4,
+      "razonamiento": "52.39. Productor con exposicion a Vaca Muerta. Beneficiario indirecto del regimen de crudo tight, pero con dos headwinds concretos en mis inputs: DXY en LONG conviccion 6 (106.16, +5.35% sobre DMA200) es viento en contra para cualquier activo de riesgo EM, y no tengo ningun dato especifico de Argentina — ni produccion, ni evacuacion por Vaca Muerta Sur, ni diferenciales locales, ni regulacion de exportacion. Lean minimo, sostenido solo por el regimen general del crudo."
+    }
+  ],
+  "eventos_clave": [
+    "Produccion de crudo rusa en minimo de 23 anos — los ataques ucranianos a refinerias dejan barriles que Rusia no puede procesar, exportar ni almacenar. Shock asimetrico: retira producto refinado del pool global (alcista cracks) mas que crudo.",
+    "Houthis atacan dos puertos saudies y un oleoducto en represalia por el ataque de Riyadh a Ras Isa; exportaciones saudies cayeron 10% en noviembre segun el reporte. Esto toca al swing producer, es el evento de mayor potencial de cola.",
+    "Drones danan dos tankers frente a la costa de Iraq y un bulk carrier es impactado en el Estrecho de Ormuz (UKMTO). Riesgo de transito en el choke point mas critico del mundo — explica el Brent-WTI en 6.79 USD.",
+    "Crudo rebota desde minimo de 4 meses por las tensiones en Medio Oriente; analistas proyectan Brent en rango 88-95 (estamos en 91.16). La prima de riesgo se esta reconstruyendo desde una base de posicionamiento bajista.",
+    "Importes chinos de etano americano se disparan por disrupciones de embarques desde Medio Oriente (Rigzone) — redireccionamiento estructural de flujos de NGL hacia el barril USA; constructivo para LPG/NGL del Golfo aunque no tengo precios FEI para cuantificarlo.",
+    "Iran nombra nuevo ministro de petroleo (Hamid Bovard) en medio de sanciones USA crecientes; Saddam Haftar consolida el mando militar en el este de Libia. Dos fuentes adicionales de incertidumbre de oferta no precificadas."
+  ],
+  "contradicciones_observadas": "Primera y la mas importante: refinerias corriendo a 96.9% de utilizacion — nivel de pico de verano, en diciembre — y aun asi el destilado esta en 113,340 Mbbl. Maxima produccion domestica posible y el inventario no se construye. Eso NO es disrupcion operacional (la utilizacion es altisima, no baja); es demanda real que excede capacidad. Esa es la dislocacion mas limpia del tablero y apunta directo a HEATING_OIL y VLO.\n\nSegunda: el crudo estaba en minimo de 4 meses mientras la produccion rusa caia a minimos de 23 anos y las exportaciones saudies bajaban 10%. El mercado venia posicionado para glut mientras los fundamentos fisicos se deterioraban. Esa divergencia entre precio y flujo fisico es exactamente el tipo de error que corrige violentamente — y el rebote de esta semana es el inicio de esa correccion, no el final.\n\nTercera: inventario de crudo USA comodo en 422,481 Mbbl conviviendo con backwardation de 5.08 USD a 6 meses. Si el barril domestico estuviera holgado, la curva no pagaria esa prima por el prompt. Lectura: el tightness esta en el barril waterborne (Ormuz, Mar Negro, Golfo Persico) y en el feedstock que las refinerias consumen a 96.9%, no en el tanque americano. El spread Brent-WTI de 6.79 USD lo confirma — el mercado esta pagando por la logistica, no por la molecula.\n\nCuarta, mas incomoda: el momentum 12m de USO en +104.58% implica que el crudo practicamente duplico en un ano. Un regimen TIGHT confirmado por curva y crack, pero con el precio ya habiendo descontado enormemente. La contradiccion es entre el fundamento (sigue tight) y la asimetria del trade (ya no es barato). Por eso ningun signal de crudo directo pasa de 7.\n\nQuinta: natgas storage en 3756 Bcf (comodo) con precio en 3.59 — ni tight ni glut. Es el unico rincon del complejo energetico que no participa del regimen de escasez, lo que tiene sentido fisico: el gas USA es un mercado domestico aislado de Ormuz y del Mar Negro.",
+  "invalidadores": [
+    "Alto el fuego o desescalada verificable entre Arabia Saudita y los Houthis, o cese de ataques a shipping en Ormuz. La prima geopolitica se evaporaria en dias y el Brent volveria a testear el minimo de 4 meses. Monitorear reportes UKMTO diarios. Esto invalida WTI/BRENT/OXY/EOG pero NO invalida HEATING_OIL/VLO/CRAK (cuyo fundamento es capacidad de refino, no riesgo de transito).",
+    "Aplanamiento del WTI calendar 6m de +5.08 hacia +2.00 o, peor, entrada en contango. Es la senal fisica mas confiable de que el tightness prompt se disolvio. Si la curva se aplana mientras el precio sigue alto, el precio esta mintiendo y hay que salir del crudo inmediatamente.",
+    "Crack 3:2:1 comprimiendo desde 33.94 hacia la zona de 22-25, especialmente si viene acompanado de inventario de destilado construyendo por encima de 125,000 Mbbl. Eso mataria la tesis de VLO, CRAK y HEATING_OIL — que son mis convicciones mas altas. Es el invalidador que mas me duele y el que mas vigilo.",
+    "Recuperacion de la capacidad de refino rusa (fin de los ataques ucranianos o reparaciones rapidas) devolviendo producto refinado al mercado global. Deshace el shock asimetrico de destilado.",
+    "Quiebre del regimen macro GOLDILOCKS: jobless claims (actualmente 181.000, aunque con 10 dias de antiguedad) subiendo sostenidamente sobre 250.000, Sahm rule cruzando desde -0.03 hacia +0.50, o HY spread ampliando desde 3.57% sobre 5.00%. Si la demanda macro colapsa, todo el complejo de productos se cae sin importar la oferta — y XLE/XOM/CVX se caen primero por su componente equity con SPY ya bajo DMA200.",
+    "OPEC+ liberando capacidad ociosa o Arabia Saudita restaurando exportaciones a niveles pre-noviembre. No tengo dato de spare capacity disponible en mis inputs, lo que me deja ciego a este riesgo especifico — es mi punto flaco."
+  ],
+  "data_gaps": "Me faltan cosas importantes y las enumero sin maquillaje. (1) 5-year averages de todos los inventarios EIA — sin ellos puedo decir que destilado en 113,340 Mbbl luce ajustado pero no puedo cuantificar el desvio ni afirmar percentiles historicos. Es el gap que mas limita mi confianza en los regimenes. (2) Data EIA al 11-dic, es decir 11 dias de antiguedad al momento de este analisis — todo el rebote geopolitico de este fin de semana es posterior y no esta reflejado en inventarios. (3) LPG casi a ciegas: no tengo Saudi CP de propano/butano, no tengo FEI Asia, no tengo el arb FEI-Mont Belvieu, no tengo freight VLGC ni cargas de exportacion del Golfo. Mi regimen LPG es practicamente un placeholder apoyado en un unico dato de inventario. (4) Natural gas sin pronosticos HDD, sin curva de futuros NG, sin feedgas a LNG, sin produccion seca — de ahi el NEUTRAL conviccion 3. (5) No tengo curva de Brent (solo WTI calendar 6m), ni el spread prompt M1-M2 que es el indicador mas sensible de tightness inmediata. (6) No tengo cracks desagregados (gasolina crack vs destilado crack por separado) — infiero por inventarios que el destilado traccciona pero no lo puedo probar con precio. (7) Cero datos bottom-up de las companias: produccion, hedging books, breakevens, capex guidance, exposicion geografica. Todas mis senales de equity son derivadas del regimen sectorial, no de analisis fundamental de empresa. (8) Sin posicionamiento COT/managed money — critico aqui, porque con momentum 12m de +104.58% en USO el riesgo de crowding es material y no lo puedo medir. (9) Sin freight rates (TD3C, TC2) pese a que el riesgo de transito en Ormuz y Mar Negro es el driver central de la semana. (10) Sin stocks de Cushing, sin rig count, sin spare capacity OPEC.",
+  "advertencias_validacion": [
+    "Senal 1: activo invalido 'WTI'",
+    "Senal 2: activo invalido 'BRENT'",
+    "Senal 3: activo invalido 'HEATING_OIL'",
+    "Senal 5: activo invalido 'CRAK'",
+    "Senal 6: activo invalido 'XLE'",
+    "Senal 11: activo invalido 'GASOLINA'",
+    "Senal 13: activo invalido 'NATGAS'"
+  ],
+  "metadata": {
+    "timestamp": "2026-12-22T17:43:57.778861",
+    "modelo": "claude-opus-5"
+  }
+}
