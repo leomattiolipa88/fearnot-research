@@ -1,0 +1,98 @@
+{
+  "fecha": "2027-01-01",
+  "regimen": {
+    "clasificacion": "REFLACION",
+    "confianza": 68,
+    "razonamiento": "Disiento parcialmente del régimen pre-calculado (GOLDILOCKS). El lado de CRECIMIENTO sí es sólido: jobless_claims en 188.000 (FRED:ICSA, 6 días), unemployment en 4.0% (FRED:UNRATE) y sahm_rule en -0.03 (FRED:SAHMREALTIME), es decir, cero señal de recesión; la curva está positiva en +0.74% (calculado:10Y-3M) y los spreads de crédito están comprimidos en 3.56% (FRED:BAMLH0A0HYM2), consistente con liquidez abundante. Pero el lado de INFLACIÓN no es benigno: michigan_inflation_exp en 3.7% (FRED:MICH), tips_yield_10y (real) en 2.90% (FRED:DFII10) y yield_10y en 5.06% (FRED:DGS10) / 5.20% en el mercado (yfinance:^TNX) describen un banco central que está apretando, no acomodando. El headline de Fox Business confirma CPI +3.7% interanual en noviembre y dos subas de tasas de la Fed (septiembre y diciembre 2026) por el shock energético de la guerra con Irán. Crecimiento arriba + inflación arriba = REFLACIÓN, no Goldilocks. El único ancla que evita clasificar esto como STAGFLATION es breakeven_5y5y en 2.18% (FRED:T5YIFR): el mercado cree que la inflación es un shock de oferta transitorio, no un desanclaje. Nota: cpi (337.196), pce_core (131.71), unemployment y michigan tienen 61 días de antigüedad — son válidos pero estructuralmente rezagados, y el shock de aranceles al cobre + Irán es posterior a esa foto."
+  },
+  "senales": [
+    {
+      "activo": "QQQ",
+      "direccion": "SHORT",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "QQQ en 662.52 (yfinance:QQQ) es el activo de mayor duración del tablero y enfrenta el peor cóctel posible: tasa real de 10 años en 2.90% (FRED:DFII10) y nominal de 5.06%-5.20% (FRED:DGS10 / yfinance:^TNX). Con la Fed subiendo tasas (Fox Business) y un shock de oferta de commodities en curso (copper tariffs, NBC News; oil/Irán, IBD), la compresión de múltiplos es el vector dominante. El contrapeso es que no hay estrés sistémico: hy_spread en 3.56% y vix en 17.69 (yfinance:^VIX) — por eso es un short táctico de compresión de valuación, no de crisis. Convicción limitada a 6 porque el régimen de crecimiento sigue intacto (claims 188k).",
+      "dato_clave": "tips_yield_10y = 2.90%"
+    },
+    {
+      "activo": "SPY",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 5,
+      "razonamiento": "SPY en 723.41 (yfinance:SPY) queda atrapado entre dos fuerzas de signo opuesto: crédito sano (hy_spread 3.56%, FRED:BAMLH0A0HYM2) y empleo fuerte (jobless_claims 188.000, FRED:ICSA) sostienen las ganancias, pero tasas nominales de 5.06%-5.20% y reales de 2.90% castigan el múltiplo. El vix en 17.69 no paga por cubrirse ni compensa por vender volatilidad agresivamente. El tape confirma el empate: CNBC reporta Dow -500 puntos en la última sesión con el S&P 500 cerrando 2026 con menos de 6% de ganancia. Neutral con sesgo a rotar de growth hacia value/energía dentro del índice.",
+      "dato_clave": "hy_spread = 3.56% vs yield_10y = 5.06%"
+    },
+    {
+      "activo": "TLT",
+      "direccion": "SHORT",
+      "horizonte": "SEMANAL",
+      "conviccion": 5,
+      "razonamiento": "TLT en 77.79 (yfinance:TLT) ya descuenta mucho dolor, pero el momentum de corto plazo sigue en contra: yield_10y de mercado en 5.20% (yfinance:^TNX) está 14bp por encima del cierre oficial de FRED en 5.06% (DGS10, publicado 2026-12-30), es decir los bonos siguieron vendiéndose. IBD titula explícitamente 'Oil Prices, Yields Jump On Risk Of Fresh Iran Attacks'. Con la Fed habiendo subido en septiembre y diciembre (Fox Business) y un shock de oferta activo, el riesgo de cola es otro tramo de venta. Advertencia de disciplina: con tasa real en 2.90% y breakeven_5y5y contenido en 2.18%, el short es táctico y tiene mala relación riesgo/retorno más allá de 4-6 semanas; convicción deliberadamente baja (5).",
+      "dato_clave": "yield_10y_mkt = 5.20% vs yield_10y = 5.06%"
+    },
+    {
+      "activo": "GLD",
+      "direccion": "LONG",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 6,
+      "razonamiento": "GLD en 326.88 (yfinance:GLD) se sostiene en máximos PESE a una tasa real de 2.90% (FRED:DFII10) y un dólar fuerte en 107.44 (yfinance:DX-Y.NYB) — esa resiliencia contra dos vientos en contra estructurales es la señal, no el ruido. La demanda marginal es geopolítica/reservas: riesgo de nuevos ataques a Irán (IBD/NBC), Xi llamando a la 'reunificación' de Taiwán (AP) y un alto el fuego Rusia-Ucrania de apenas 48 horas (AP) que subraya lo frágil del escenario. Convicción 6 y no más alta precisamente porque el carry real de 2.90% es un costo de oportunidad brutal si la geopolítica se enfría.",
+      "dato_clave": "gold = 326.88 con tips_yield_10y = 2.90%"
+    },
+    {
+      "activo": "USO",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 4,
+      "razonamiento": "Convicción baja por honestidad metodológica: NO hay ningún precio de crudo ni de energía en el JSON de datos, así que esta señal se apoya exclusivamente en noticias, no en datos verificados. Las fuentes son consistentes (CNBC: 'oil and copper prices are spiking'; IBD: yields y petróleo saltando por riesgo de nuevos ataques a Irán; NBC: Trump considerando más strikes sobre Irán). Lo que sí puedo verificar en el JSON es el efecto de segunda ronda: michigan_inflation_exp en 3.7% (FRED:MICH) y un 10Y en 5.06%-5.20% son coherentes con un shock energético vigente. Posición pequeña, tratada como hedge del libro de equity más que como convicción direccional.",
+      "dato_clave": "michigan_inflation_exp = 3.7% (proxy de pass-through energético)"
+    },
+    {
+      "activo": "DXY",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "DXY en 107.44 (yfinance:DX-Y.NYB) con eurusd en 1.0552 (yfinance:EURUSD=X) y usdjpy en 162.55 (yfinance:USDJPY=X). El diferencial de tasas es el motor: 3M en 4.32% (FRED:DTB3) y 10Y en 5.06% (FRED:DGS10) con una Fed que subió dos veces en 2026 hacen del dólar la moneda de mayor carry del G10. USDJPY en 162.55 confirma que el carry trade financiado en yenes sigue plenamente vivo — mientras esté ahí, la liquidez global se mantiene y el dólar se sostiene. Riesgo asimétrico conocido: una intervención del MoF/BoJ en estos niveles es el clásico detonante de unwind violento.",
+      "dato_clave": "usdjpy = 162.55 + yield_3m = 4.32%"
+    }
+  ],
+  "tesis_principal": "El régimen pre-calculado dice GOLDILOCKS con 0 señales de riesgo y 0 de inflación, y creo que eso es un falso negativo del modelo. Es cierto que el bloque de crecimiento/crédito está impecable: jobless_claims en 188.000 (FRED:ICSA), unemployment en 4.0% (FRED:UNRATE), sahm_rule en -0.03 (FRED:SAHMREALTIME) es decir lejos del umbral recesivo, hy_spread en 3.56% (FRED:BAMLH0A0HYM2) que es territorio de complacencia crediticia, vix en 17.69 (yfinance:^VIX) y una curva positiva de +0.74% (calculado:10Y-3M) que ya desinvirtió por empinamiento de tramo largo, no por recortes. Pero el modelo no está viendo el precio de ese crecimiento: el 10 años está en 5.06% (FRED:DGS10) y 5.20% en el mercado (yfinance:^TNX), y la tasa REAL a 10 años está en 2.90% (FRED:DFII10). Una tasa real de 2.90% no es Goldilocks — es el nivel más restrictivo del ciclo y la variable que va a definir 2027.\n\nLa narrativa que une todo está en las noticias: Fox Business confirma CPI +3.7% interanual en noviembre impulsado por el shock energético de la guerra con Irán, lo que forzó a la Fed a SUBIR tasas en septiembre y diciembre de 2026. Eso explica el 3M en 4.32% (FRED:DTB3), explica un DXY en 107.44 (yfinance:DX-Y.NYB) con eurusd en 1.0552, y explica TLT desplomado en 77.79 (yfinance:TLT). Los datos duros de inflación del JSON — cpi 337.196 y pce_core 131.71 — tienen 61 días de antigüedad (publicación 2026-11-01), por lo que NO capturan el shock más reciente: los aranceles al cobre anunciados por Trump (NBC News) y el salto del petróleo por riesgo de nuevos ataques a Irán (IBD/CNBC). Es decir, el riesgo sobre la inflación de los próximos dos prints es al alza, no a la baja. El ancla que impide llamar a esto STAGFLATION es breakeven_5y5y en 2.18% (FRED:T5YIFR): el mercado de bonos sigue creyendo que es un shock de oferta transitorio, aunque michigan_inflation_exp en 3.7% (FRED:MICH) muestra que el consumidor no comparte ese optimismo — esa brecha de 1.5 puntos entre expectativas de mercado y de hogares es la tensión central del tablero.\n\nLa implicancia operativa: esto es un mercado para estar largo de activos reales y de carry en dólares, y corto de duración — tanto de bonos como de equity de larga duración. Short QQQ (662.52) contra long GLD (326.88) y long DXY es la expresión más limpia del régimen: la tasa real de 2.90% comprime múltiplos de crecimiento, mientras el oro aguanta en máximos pese a ese carry adverso porque la demanda geopolítica es estructural (Irán, Taiwán vía el mensaje de Xi en AP, el alto el fuego de solo 48 horas Rusia-Ucrania en AP). SPY en 723.41 lo dejo neutral: el crédito sano y el empleo fuerte impiden un short de índice agresivo, y el tape ya mostró el ajuste con el Dow cayendo 500 puntos en la última sesión del año (CNBC), dejando al S&P 500 con menos de 6% de ganancia en 2026. Lo que vigilo con paranoia es usdjpy en 162.55: mientras el carry financiado en yenes siga abierto, la liquidez sostiene los spreads en 3.56%; el día que el BoJ/MoF intervenga, el hy_spread y el vix se mueven juntos y hay que bajar todo el riesgo bruto de golpe.",
+  "invalidadores": [
+    "Desescalada con Irán: si no hay nuevos strikes y el petróleo revierte el spike (CNBC/NBC/IBD), el shock de oferta se desarma, el 10Y desde 5.06%-5.20% cae rápido y la tesis se invierte — habría que cerrar short TLT y short QQQ de inmediato.",
+    "Fed pivotea dovish: cualquier señal de fin del ciclo de subas (tras las de septiembre y diciembre, Fox Business) con el 3M cayendo desde 4.32% y la tasa real bajando desde 2.90% valida el GOLDILOCKS pre-calculado y mata el short de duración y el long DXY.",
+    "Intervención BoJ/MoF o suba sorpresiva en Japón: USDJPY en 162.55 revirtiendo violentamente a 150 detonaría un unwind del carry global — long DXY se rompe, hy_spread se abre desde 3.56% y el short QQQ pasa a ser el único trade que funciona pero con correlaciones colapsadas.",
+    "Deterioro laboral: jobless_claims rompiendo por encima de 250.000 desde 188.000 o sahm_rule saltando de -0.03 a >0.50 reclasifica el régimen a DESACELERACIÓN — ahí TLT pasa de short a long agresivo y el crédito (3.56%) se abre con violencia.",
+    "Desanclaje de expectativas: breakeven_5y5y rompiendo 2.50% desde 2.18% convertiría REFLACIÓN en STAGFLATION genuina — el oro aceleraría pero habría que achicar todo el equity, no solo el growth.",
+    "Escalada en Taiwán tras el mensaje de Xi (AP): un evento de este tipo invalida cualquier señal de riesgo constructiva y obliga a cerrar el libro completo."
+  ],
+  "alertas": [
+    "DIVERGENCIA CRÍTICA CON EL MODELO: el régimen pre-calculado reporta 0 señales de inflación y 0 de riesgo, pero el CPI corre al 3.7% interanual (Fox Business) y la Fed subió dos veces en 2026. El clasificador parece estar ciego al shock energético porque cpi (337.196) y pce_core (131.71) tienen 61 días de rezago. Operar el GOLDILOCKS literal sería un error de régimen.",
+    "TASA REAL EN 2.90% (FRED:DFII10): nivel extremadamente restrictivo. Históricamente ese nivel de tasa real tarde o temprano rompe algo — vigilar el sector inmobiliario comercial, donde ya hay evidencia concreta: la torre de oficinas de Seattle vendida por menos de la mitad del precio prepandemia (The Seattle Times, Blackstone pagó USD 612M en 2019).",
+    "COMPLACENCIA EN CRÉDITO: hy_spread en 3.56% con el 10Y en 5.06% y la Fed subiendo es una combinación inestable. El crédito está valuando un escenario que la curva de tasas no valida. Es el indicador más propenso a un repricing abrupto.",
+    "ANOMALÍA FX: usdcny en 6.6543 (yuan notablemente fuerte) convive con un DXY en 107.44 y eurusd en 1.0552. Yuan fuerte contra dólar fuerte es inusual y puede reflejar gestión activa de Pekín — relevante en el contexto de la retórica de Xi sobre Taiwán (AP) y los aranceles al cobre (NBC).",
+    "BRECHA DE TASAS 14bp: yield_10y en 5.06% (FRED, 2026-12-30) vs yield_10y_mkt en 5.20% (yfinance, 2026-12-31). No es un error de dato sino movimiento real posterior al cierre oficial: los bonos siguieron vendiéndose con el salto del petróleo.",
+    "VIX en 17.69 parece bajo para el set de riesgos abiertos (Irán, Taiwán, aranceles, Fed hawkish). La cobertura de cola está barata en términos relativos."
+  ],
+  "datos_insuficientes": [
+    "NO hay ningún precio de petróleo, crudo o energía en el JSON — la señal de USO se basa únicamente en titulares (CNBC, IBD, NBC), por eso su convicción está limitada a 4.",
+    "NO hay precio de cobre en el JSON pese a que los aranceles de Trump (NBC News) son un evento de impacto alto; no puedo cuantificar la magnitud del spike.",
+    "cpi (337.196), pce_core (131.71), unemployment (4.0%), michigan_inflation_exp (3.7%) y sahm_rule (-0.03) tienen 61 días de antigüedad (publicación 2026-11-01). Son formalmente válidos y frescos según el flag, pero NO capturan el shock de commodities de las últimas semanas. Reduzco confianza en toda lectura de inflación corriente.",
+    "No hay datos de PMI, ISM, retail sales ni earnings — la evaluación de crecimiento descansa casi exclusivamente en el mercado laboral (claims 188k) y en los spreads de crédito (3.56%).",
+    "No hay tasa de política monetaria explícita ni precios de futuros de fed funds; el nivel de la Fed se infiere del yield_3m en 4.32% y del titular de Fox Business."
+  ],
+  "eventos_clave": [
+    "[Fox Business] 'Inflation climbed in 2026 as Iran war energy shock pushed gas prices higher' — CPI +3.7% interanual en noviembre, reforzando las subas de tasas de la Fed de septiembre y diciembre. Este es EL evento estructural del tablero: explica el yield_10y en 5.06% (FRED:DGS10), la tasa real en 2.90% (FRED:DFII10), el DXY en 107.44 y el colapso de TLT a 77.79. Invalida la lectura literal de GOLDILOCKS.",
+    "[NBC News] 'Trump shocks markets with new copper tariffs, causing prices to surge' — shock de oferta inducido por política comercial sobre un input industrial central. Es inflación de costos que NO está en el cpi de 337.196 (dato de noviembre, 61 días de rezago). Sesga al alza los próximos prints y refuerza el short de duración.",
+    "[Investor's Business Daily] 'Dow Jones Futures Fall As Oil Prices, Yields Jump On Risk Of Fresh Iran Attacks' — causalidad directa y verificable con el JSON: explica la brecha entre yield_10y de FRED (5.06%) y el de mercado (5.20%, yfinance:^TNX). Es el driver táctico del short TLT y de la prima geopolítica en GLD (326.88).",
+    "[CNBC] 'Dow tumbles 500 points during final session, S&P 500 2026 gain cut to less than 6%' — confirma que el equity ya está absorbiendo el golpe de tasas. Con SPY en 723.41 y vix en apenas 17.69, el ajuste luce ordenado, no de pánico: justifica NEUTRAL en SPY en lugar de SHORT.",
+    "[Associated Press] 'Xi calls on more people in Taiwan to join the reunification cause in New Year message' — riesgo de cola asiático que, junto con un usdcny anómalamente fuerte en 6.6543, sostiene la demanda estructural de oro pese a una tasa real de 2.90% que normalmente lo castigaría.",
+    "[Associated Press] 'Russia and Ukraine enter 2-day New Year ceasefire and swap hundreds more prisoners' — alto el fuego de solo 48 horas: es una tregua simbólica, no una desescalada. No reduce la prima geopolítica en commodities ni en oro; si se extendiera a algo permanente sería bajista energía y bajista GLD.",
+    "[The Seattle Times] 'Downtown Seattle high-rise office tower sells for less than half of prepandemic price' — evidencia microeconómica del daño que una tasa real de 2.90% (FRED:DFII10) hace a activos apalancados de larga duración. Contrasta con el hy_spread de 3.56%: el crédito público no está pricing este estrés."
+  ],
+  "confianza_general": 66,
+  "metadata": {
+    "timestamp": "2027-01-01T18:25:27.034825",
+    "datos_usados": 25,
+    "datos_totales": 25,
+    "validacion_ok": true
+  }
+}

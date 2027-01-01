@@ -1,0 +1,85 @@
+{
+  "fecha": "2027-01-01",
+  "regimen_macro_aplicado": "REFLACION",
+  "contexto_tecnico_global": "El mercado muestra una estructura de volatilidad en CONTANGO_FUERTE (vix_spot 17.69 vs vix_3m 19.80) sin stress agudo, pero el VRP en -86.01 es profundamente negativo, senal de complacencia y sesgo bearish para equities segun Bollerslev et al. El breadth esta en 72.0% de activos sobre 200DMA (pct_sobre_200), es decir mercado amplio, lo que CONTRADICE que SPY (-1.48% vs dma200) y QQQ (-3.72% vs dma200) esten ambos BAJO_DMA: la debilidad esta concentrada en los pesos pesados del indice, no en la tropa, una divergencia clasica de rotacion desde megacap growth hacia ciclicos/commodities, coherente con REFLACION. En options flow, el spread VIX 9D vs VIX 6M es de -6.65 (vix_9d 15.28 vs vix_6m 21.93), o sea 6.65 puntos de contango a favor del plazo largo: miedo estructural MUY superior al inmediato, alguien paga caro por cobertura a 6 meses mientras el tape de corto plazo esta dormido. El VIX IV percentile (1-year) en 51.8 lo ubica en zona normal, sin fear elevado ni complacencia extrema; esa divergencia (percentil neutral pero spread 9D-6M >5) indica que el mercado NO teme un shock inminente pero si descuenta deterioro en el horizonte trimestral - consistente con tomar riesgo en real assets de corto plazo y no en duracion de equity beta.",
+  "senales": [
+    {
+      "activo": "USO",
+      "direccion": "LONG",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 9,
+      "razonamiento": "Setup tecnico de maxima calidad: CRUCE_ALCISTA reciente de la 200DMA (precio 136.25 vs dma200 135.34, +0.68%), la senal mas fuerte del framework de Tudor Jones, combinada con momentum_12m de +97.01% y momentum_ajust de 1.858, muy por encima del umbral de +1.5 de Barroso & Santa-Clara. La vol_12m de 52.22 es alta y obliga a sizing ajustado por volatilidad, pero el ratio momentum/vol sigue siendo el mejor del universo. Cruce fresco + momentum fuerte = maxima conviccion.",
+      "indicador_clave": "cruce_dma = CRUCE_ALCISTA con momentum_ajust 1.858",
+      "interaccion_macro": "REFLACION es el regimen optimo para commodity momentum (Cooper et al.): full sizing habilitado. El unico matiz es que DXY fuerte (+6.39% sobre dma200) suele ser headwind para crudo; aqui el momentum de USO lo esta absorbiendo, lo que refuerza que el driver es oferta/demanda real y no puro efecto dolar."
+    },
+    {
+      "activo": "DXY",
+      "direccion": "LONG",
+      "horizonte": "MENSUAL",
+      "conviccion": 7,
+      "razonamiento": "Precio 107.44 claramente SOBRE_DMA, +6.39% sobre la dma200 de 100.99 - zona habilitada para LONG. momentum_12m +9.32% con vol_12m de apenas 5.41 da un momentum_ajust de 1.723, sobre el umbral de 1.5. Es la senal mas limpia por baja volatilidad del universo. Resto conviccion porque +6.39% sobre la media ya implica cierta sobreextension y el trade esta maduro, no es un cruce fresco.",
+      "indicador_clave": "momentum_ajust 1.723 con vol_12m minima (5.41)",
+      "interaccion_macro": "En REFLACION un dolar fuerte es atipico y tensiona la tesis de commodities; la senal tecnica es valida pero la trato como trade tactico mensual, no estructural, porque el regimen reflacionario historicamente termina debilitando al USD. Sirve ademas como hedge natural contra el riesgo largo en USO."
+    },
+    {
+      "activo": "TLT",
+      "direccion": "SHORT",
+      "horizonte": "TRIMESTRAL",
+      "conviccion": 7,
+      "razonamiento": "Doble confirmacion bajista: precio 77.79 BAJO_DMA (-4.32% vs dma200 de 81.30), zona prohibida para LONG sin excepciones, y momentum_ajust de -0.639, por debajo del umbral de -0.5 que habilita SHORT. momentum_12m -6.50% con vol_12m contenida en 10.17, o sea tendencia bajista persistente y ordenada, no un shock puntual.",
+      "indicador_clave": "BAJO_DMA + momentum_ajust -0.639 (ambas condiciones de SHORT cumplidas)",
+      "interaccion_macro": "REFLACION es el regimen mas hostil para duracion nominal: presion inflacionaria empuja yields al alza. El regimen amplifica la senal tecnica en lugar de atenuarla. Es el short de mayor coherencia macro-tecnica del libro."
+    },
+    {
+      "activo": "GLD",
+      "direccion": "SHORT",
+      "horizonte": "MENSUAL",
+      "conviccion": 6,
+      "razonamiento": "Tecnicamente roto: precio 326.88 contra dma200 de 387.86, -15.72% por debajo, la mayor desviacion negativa del universo. momentum_12m -17.52% y momentum_ajust -0.588, bajo el umbral de -0.5 que habilita SHORT. Contrapeso: vol_12m de 29.81 es elevada y -15.72% bajo la media es nivel de sobreextension bajista donde los rebotes tecnicos son violentos, por eso conviccion 6 y no mas.",
+      "indicador_clave": "pct_sobre_dma -15.72% con momentum_ajust -0.588",
+      "interaccion_macro": "Tension explicita: REFLACION normalmente favorece real assets como oro, pero el framework de trend-following en real assets exige precio sobre 200DMA y aqui esta -15.72% debajo. Mando la regla de Tudor Jones sobre la intuicion macro. El DXY fuerte (momentum_ajust 1.723) explica buena parte de la debilidad del oro; si el dolar gira, esta senal se invalida rapido."
+    },
+    {
+      "activo": "SPY",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 5,
+      "razonamiento": "Precio 723.41 justo BAJO_DMA (-1.48% vs dma200 734.29): zona prohibida para LONG por regla universal, pero el momentum_ajust de 0.457 esta en la banda ambigua (-0.5 a +1.5), sin habilitar SHORT tampoco. momentum_12m sigue positivo en +7.26% con vol_12m moderada de 15.87. Es literalmente un activo en la linea: -1.48% es ruido de un par de sesiones respecto de la media. Sin senal operable.",
+      "indicador_clave": "pct_sobre_dma -1.48% (indeciso) con momentum_ajust 0.457 en zona ambigua",
+      "interaccion_macro": "REFLACION no privilegia equity momentum (prefiere commodities y carry), y el VRP de -86.01 suma sesgo bearish. Me mantengo flat hasta que el precio resuelva el empate con la dma200 en una direccion u otra.",
+      "interaccion_macro_extra": null
+    },
+    {
+      "activo": "QQQ",
+      "direccion": "NEUTRAL",
+      "horizonte": "MENSUAL",
+      "conviccion": 5,
+      "razonamiento": "Precio 662.52 BAJO_DMA (-3.72% vs dma200 688.14), rotura mas profunda que SPY, lo que confirma que la debilidad se concentra en growth/megacap. momentum_ajust de apenas 0.344 (momentum_12m +8.40% sobre vol_12m 24.45) esta en plena zona ambigua: el momentum nominal positivo no sobrevive al ajuste por volatilidad. Sin LONG por estar bajo la 200DMA y sin SHORT por momentum no negativo.",
+      "indicador_clave": "momentum_ajust 0.344 (momentum nominal desaparece al ajustar por vol_12m 24.45)",
+      "interaccion_macro": "REFLACION perjudica especificamente a duracion larga de equity (tech), por tasas al alza - ver TLT con momentum_ajust -0.639. Sesgo direccional negativo, pero el framework no autoriza SHORT hasta que momentum_ajust perfore -0.5. Si QQQ sigue cediendo y el ratio cruza ese nivel, paso a SHORT."
+    }
+  ],
+  "alertas_tecnicas": [
+    "CRUCE_ALCISTA fresco en USO (136.25 vs dma200 135.34): es la unica senal de entrada de libro del universo y tiene vida util corta - los cruces recientes son la configuracion de mayor expectativa, pero +0.68% sobre la media deja margen minimo de error.",
+    "DIVERGENCIA BREADTH vs INDICES: 72.0% de activos sobre 200DMA (pct_sobre_200) mientras SPY y QQQ estan ambos BAJO_DMA. La debilidad esta en los pesos pesados, no en el mercado amplio. Esto es rotacion sectorial, no distribucion generalizada - consistente con REFLACION.",
+    "VRP en -86.01, profundamente negativo: volatilidad implicita muy barata frente a la realizada. Senal bearish para equities y, operativamente, implica que comprar proteccion (puts/VIX calls) esta estructuralmente barato aqui.",
+    "DIVERGENCIA EN OPTIONS FLOW: VIX IV percentile en 51.8 (zona neutral) pero spread VIX 9D vs VIX 6M de -6.65 puntos (vix_9d 15.28, vix_6m 21.93). El mercado esta tranquilo a 9 dias y nervioso a 6 meses - se esta pagando cobertura lejana mientras el corto plazo duerme. Favorece posiciones tacticas de corto plazo sobre exposicion estructural.",
+    "GLD a -15.72% de su dma200 es nivel de sobreextension bajista con vol_12m de 29.81: el short es correcto pero el riesgo de squeeze violento es material. Sizing reducido obligatorio.",
+    "DXY a +6.39% sobre dma200 esta maduro/sobreextendido; una reversion del dolar dispararia simultaneamente GLD al alza (invalidando el short) y daria combustible extra a USO."
+  ],
+  "invalidadores_tecnicos": [
+    "USO perdiendo la dma200 (cierre sostenido bajo 135.34) convertiria el CRUCE_ALCISTA en whipsaw y obligaria a liquidar el LONG sin discusion, aunque el momentum_12m de +97.01% siga nominalmente positivo.",
+    "SPY o QQQ recuperando y sosteniendose SOBRE la dma200 (734.29 y 688.14 respectivamente) pasaria ambos de NEUTRAL a zona habilitada para LONG y obligaria a revisar el sesgo bearish del VRP negativo.",
+    "DXY perdiendo momentum_ajust por debajo de 1.5 o quebrando su dma200 en 100.99 invalidaria el LONG dolar Y simultaneamente el SHORT GLD, ya que buena parte de la debilidad del oro es efecto dolar.",
+    "TLT recuperando la dma200 de 81.30 o su momentum_ajust subiendo por encima de -0.5 cerraria el SHORT bonos e implicaria que el mercado deja de descontar REFLACION, invalidando la tesis macro-tecnica completa.",
+    "Quiebre del contango: si el spread VIX 9D vs 6M pasa a backwardation (vix_9d sobre vix_6m) o el VIX IV percentile salta sobre 70, se activa stress agudo y hay que recortar todo el risk-on, incluido el LONG USO.",
+    "Breadth cayendo bajo 50% desde el 72.0% actual confirmaria que la debilidad de SPY/QQQ se generaliza y transformaria la lectura de 'rotacion' en 'distribucion', pasando los NEUTRAL de equity a SHORT."
+  ],
+  "confianza_general": 72,
+  "metadata": {
+    "timestamp": "2027-01-01T18:26:33.397944",
+    "modelo": "claude-opus-5",
+    "activos_analizados": 6,
+    "regimen_macro": "REFLACION"
+  }
+}
